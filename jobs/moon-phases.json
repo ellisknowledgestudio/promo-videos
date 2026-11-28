@@ -1,0 +1,206 @@
+{
+ "slug": "moon-phases",
+ "page": "/space/moon-phases/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/space/moon-phases/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Why does the Moon",
+  "seem to change shape?",
+  "Let's find out with",
+  "a free interactive tool",
+  "for ages 7 to 11.",
+  "Move the slider",
+  "through a whole month",
+  "and watch the Moon grow",
+  "from a new Moon",
+  "to a bright full Moon,",
+  "then shrink back again.",
+  "See how much is lit",
+  "on each night of its cycle.",
+  "Tap any of the 8 phases",
+  "to learn its name.",
+  "Waxing crescent,",
+  "first quarter,",
+  "full Moon.",
+  "Waxing means growing.",
+  "Waning means shrinking.",
+  "The Moon doesn't make",
+  "its own light.",
+  "The Sun lights up half of it,",
+  "and we see different amounts",
+  "as it travels round the Earth.",
+  "Then test yourself with",
+  "a 10-question Moon Quiz.",
+  "It's completely free,",
+  "with a printable practice pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  1,
+  4,
+  10,
+  12,
+  14,
+  17,
+  19,
+  24,
+  26,
+  28
+ ],
+ "steps": [
+  {
+   "cap": 5,
+   "plus": -0.5,
+   "scroll": "#day"
+  },
+  {
+   "cap": 5,
+   "plus": 0.4,
+   "click": "#day",
+   "js": "var h=document.getElementById('day'); h.value=4; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 6,
+   "plus": 0.3,
+   "click": "#day",
+   "js": "var h=document.getElementById('day'); h.value=7; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 7,
+   "plus": 0.3,
+   "click": "#day",
+   "js": "var h=document.getElementById('day'); h.value=11; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 9,
+   "plus": 0.2,
+   "click": "#day",
+   "js": "var h=document.getElementById('day'); h.value=15; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "click": "#day",
+   "js": "var h=document.getElementById('day'); h.value=22; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 10,
+   "plus": 1.0,
+   "click": "#day",
+   "js": "var h=document.getElementById('day'); h.value=27; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 11,
+   "plus": 0.0,
+   "point": "#phLit"
+  },
+  {
+   "cap": 11,
+   "plus": 0.8,
+   "click": "#day",
+   "js": "var h=document.getElementById('day'); h.value=18; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 12,
+   "plus": 0.6,
+   "click": "#day",
+   "js": "var h=document.getElementById('day'); h.value=9; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 13,
+   "plus": -0.3,
+   "scroll": "#phases"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "point": "#phases"
+  },
+  {
+   "cap": 15,
+   "plus": 0.0,
+   "click": "#phases button:nth-child(2)"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "click": "#phases button:nth-child(3)"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "click": "#phases button:nth-child(5)"
+  },
+  {
+   "cap": 18,
+   "plus": 0.3,
+   "click": "#phases button:nth-child(4)"
+  },
+  {
+   "cap": 18,
+   "plus": 1.2,
+   "point": "#phText"
+  },
+  {
+   "cap": 19,
+   "plus": 0.3,
+   "click": "#phases button:nth-child(6)"
+  },
+  {
+   "cap": 19,
+   "plus": 1.2,
+   "point": "#phText"
+  },
+  {
+   "cap": 20,
+   "plus": -0.3,
+   "scroll": ".tip"
+  },
+  {
+   "cap": 20,
+   "plus": 0.5,
+   "point": ".tip"
+  },
+  {
+   "cap": 25,
+   "plus": -0.5,
+   "scrollTop": true
+  },
+  {
+   "cap": 25,
+   "plus": 0.2,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 26,
+   "plus": 0.3,
+   "click": "#qChoices button:nth-child(1)"
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "click": "#qNext"
+  },
+  {
+   "cap": 28,
+   "plus": 0.0,
+   "click": "#qChoices button:nth-child(2)"
+  },
+  {
+   "cap": 29,
+   "plus": -0.5,
+   "scrollTop": true
+  },
+  {
+   "cap": 29,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 30,
+   "plus": 0.5,
+   "hide": true
+  }
+ ]
+}
