@@ -1,0 +1,150 @@
+{
+ "slug": "chess-openings-hub",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/openings/",
+ "url_text": "chess.ellisknowledgestudio.com/openings/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Not sure which opening you've just played?",
+  "Let's find out with",
+  "a free chess training tool.",
+  "The openings hub has practical guides",
+  "for club players.",
+  "Filter them for White",
+  "or for Black.",
+  "The guides have line trainers,",
+  "the traps worth knowing",
+  "and a quick quiz.",
+  "Then try the explorer:",
+  "Which opening is this?",
+  "Play moves for both sides.",
+  "Pawn to e4,",
+  "pawn to e5,",
+  "knight to f3,",
+  "knight to c6,",
+  "bishop to b5.",
+  "It's the Ruy Lopez,",
+  "with a link to the full guide.",
+  "Transpositions are recognised too.",
+  "Or click a named book move",
+  "to follow a line.",
+  "Take a move back with undo,",
+  "or flip the board.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  6,
+  9,
+  12,
+  19,
+  22,
+  24
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#guides-h",
+   "block": "start"
+  },
+  {
+   "cap": 5,
+   "plus": 0.3,
+   "click": "#filters li:nth-child(2) button"
+  },
+  {
+   "cap": 6,
+   "plus": 0.3,
+   "click": "#filters li:nth-child(3) button"
+  },
+  {
+   "cap": 7,
+   "plus": 0.2,
+   "click": "#filters li:nth-child(1) button"
+  },
+  {
+   "cap": 8,
+   "plus": 0.2,
+   "point": "#guideGrid article:nth-child(2)"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "scroll": "#explorer"
+  },
+  {
+   "cap": 12,
+   "plus": 0.0,
+   "point": "#exBoard"
+  },
+  {
+   "cap": 13,
+   "plus": 0.2,
+   "click": "#exBoard [data-sq='e4']",
+   "js": "var q=function(s){return document.querySelector(\"#exBoard [data-sq='\"+s+\"']\");};q('e2').click();setTimeout(function(){q('e4').click();},350);"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "click": "#exBoard [data-sq='e5']",
+   "js": "var q=function(s){return document.querySelector(\"#exBoard [data-sq='\"+s+\"']\");};q('e7').click();setTimeout(function(){q('e5').click();},350);"
+  },
+  {
+   "cap": 15,
+   "plus": 0.2,
+   "click": "#exBoard [data-sq='f3']",
+   "js": "var q=function(s){return document.querySelector(\"#exBoard [data-sq='\"+s+\"']\");};q('g1').click();setTimeout(function(){q('f3').click();},350);"
+  },
+  {
+   "cap": 16,
+   "plus": 0.2,
+   "click": "#exBoard [data-sq='c6']",
+   "js": "var q=function(s){return document.querySelector(\"#exBoard [data-sq='\"+s+\"']\");};q('b8').click();setTimeout(function(){q('c6').click();},350);"
+  },
+  {
+   "cap": 17,
+   "plus": 0.2,
+   "click": "#exBoard [data-sq='b5']",
+   "js": "var q=function(s){return document.querySelector(\"#exBoard [data-sq='\"+s+\"']\");};q('f1').click();setTimeout(function(){q('b5').click();},350);"
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "point": "#nameBox"
+  },
+  {
+   "cap": 19,
+   "plus": 0.0,
+   "point": "#guideLink a"
+  },
+  {
+   "cap": 21,
+   "plus": 0.4,
+   "click": "#bookList button[aria-label^='Play Nf6']"
+  },
+  {
+   "cap": 23,
+   "plus": 0.4,
+   "click": "#undoBtn"
+  },
+  {
+   "cap": 24,
+   "plus": 0.3,
+   "click": "#flipBtn"
+  },
+  {
+   "cap": 25,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
