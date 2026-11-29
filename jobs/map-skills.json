@@ -1,0 +1,255 @@
+{
+ "slug": "map-skills",
+ "page": "/geography/map-skills/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/geography/map-skills/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Can your class read a map?",
+  "Let's find out with",
+  "a free interactive tool",
+  "for ages 7 to 11.",
+  "Tap a direction to learn",
+  "the 8 points of the compass.",
+  "North, East,",
+  "South and West,",
+  "plus the points in between.",
+  "Then try the compass quiz,",
+  "with 10 questions",
+  "on directions and turns.",
+  "Next, explore Treasure Island",
+  "with grid references.",
+  "Tap any square on the map",
+  "to see its reference.",
+  "Spot the castle, the beach",
+  "and the treasure.",
+  "Start with letters and numbers,",
+  "then move up to",
+  "4-figure grid references.",
+  "In Map Directions,",
+  "work out which way to go",
+  "from one landmark to another.",
+  "There's even a printable worksheet",
+  "with answers.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  3,
+  8,
+  11,
+  17,
+  20,
+  23,
+  25,
+  26
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.4,
+   "click": "#cBtns .cbtn[data-k=\"1\"]"
+  },
+  {
+   "cap": 5,
+   "plus": 0.6,
+   "click": "#cBtns .cbtn[data-k=\"5\"]"
+  },
+  {
+   "cap": 6,
+   "plus": 0.0,
+   "click": "#cBtns .cbtn[data-k=\"0\"]"
+  },
+  {
+   "cap": 6,
+   "plus": 0.7,
+   "click": "#cBtns .cbtn[data-k=\"2\"]"
+  },
+  {
+   "cap": 7,
+   "plus": 0.0,
+   "click": "#cBtns .cbtn[data-k=\"4\"]"
+  },
+  {
+   "cap": 7,
+   "plus": 0.8,
+   "click": "#cBtns .cbtn[data-k=\"6\"]"
+  },
+  {
+   "cap": 8,
+   "plus": 0.3,
+   "click": "#cBtns .cbtn[data-k=\"3\"]"
+  },
+  {
+   "cap": 8,
+   "plus": 1.2,
+   "click": "#cBtns .cbtn[data-k=\"7\"]"
+  },
+  {
+   "cap": 9,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 9,
+   "plus": 0.1,
+   "click": "#t-cquiz"
+  },
+  {
+   "cap": 10,
+   "plus": 0.2,
+   "click": "#cqChoices button:nth-child(1)"
+  },
+  {
+   "cap": 11,
+   "plus": 0.0,
+   "click": "#cqNext"
+  },
+  {
+   "cap": 11,
+   "plus": 1.0,
+   "click": "#cqChoices button:nth-child(2)"
+  },
+  {
+   "cap": 12,
+   "plus": -0.3,
+   "scrollTop": true
+  },
+  {
+   "cap": 12,
+   "plus": 0.1,
+   "click": "#t-grid"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "scroll": "#gMap"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "click": "#gMap .sq[data-c=\"3\"][data-r=\"3\"]"
+  },
+  {
+   "cap": 15,
+   "plus": 0.2,
+   "click": "#gMap .sq[data-c=\"1\"][data-r=\"2\"]"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "click": "#gMap .sq[data-c=\"2\"][data-r=\"4\"]"
+  },
+  {
+   "cap": 16,
+   "plus": 0.9,
+   "click": "#gMap .sq[data-c=\"6\"][data-r=\"1\"]"
+  },
+  {
+   "cap": 17,
+   "plus": 0.1,
+   "click": "#gMap .sq[data-c=\"6\"][data-r=\"3\"]"
+  },
+  {
+   "cap": 18,
+   "plus": 0.0,
+   "scroll": "#gLevel"
+  },
+  {
+   "cap": 18,
+   "plus": 0.6,
+   "point": "#gLevel"
+  },
+  {
+   "cap": 19,
+   "plus": 0.2,
+   "click": "#gLevel",
+   "js": "var s=document.getElementById('gLevel'); s.value='F'; s.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 20,
+   "plus": 0.3,
+   "scroll": "#gMap"
+  },
+  {
+   "cap": 20,
+   "plus": 1.0,
+   "click": "#gMap .sq[data-c=\"4\"][data-r=\"2\"]"
+  },
+  {
+   "cap": 21,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 21,
+   "plus": 0.1,
+   "click": "#t-dir"
+  },
+  {
+   "cap": 22,
+   "plus": 0.0,
+   "scroll": "#dMap"
+  },
+  {
+   "cap": 22,
+   "plus": 0.9,
+   "scroll": "#dqChoices"
+  },
+  {
+   "cap": 23,
+   "plus": 0.2,
+   "click": "#dqChoices button:nth-child(1)"
+  },
+  {
+   "cap": 24,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 24,
+   "plus": 0.1,
+   "click": "#t-ws"
+  },
+  {
+   "cap": 24,
+   "plus": 1.2,
+   "scroll": "#wsRose"
+  },
+  {
+   "cap": 25,
+   "plus": -0.2,
+   "scroll": "#wsKey"
+  },
+  {
+   "cap": 25,
+   "plus": 0.2,
+   "click": "#wsKey"
+  },
+  {
+   "cap": 25,
+   "plus": 1.0,
+   "scroll": "#wsA"
+  },
+  {
+   "cap": 26,
+   "plus": -0.3,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.2,
+   "click": "#t-compass"
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 28,
+   "plus": 0.5,
+   "hide": true
+  }
+ ]
+}
