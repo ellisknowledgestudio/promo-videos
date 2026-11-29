@@ -1,0 +1,154 @@
+{
+ "slug": "chess-french-defence",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/openings/french-defence/",
+ "url_text": "chess.ellisknowledgestudio.com/openings/french-defence/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Want a fighting reply to e4?",
+  "Try this free",
+  "French Defence opening guide.",
+  "Learn the key ideas,",
+  "typical plans",
+  "and pawn structures.",
+  "Then drill the lines",
+  "in the line trainer:",
+  "the Classical Steinitz,",
+  "the Winawer,",
+  "the Advance",
+  "and the Tarrasch.",
+  "Play Black's moves yourself.",
+  "Pawn to e6,",
+  "pawn to d5,",
+  "and White replies instantly.",
+  "Stuck? Get a hint.",
+  "Spot the trap",
+  "that still catches club players:",
+  "the poisoned pawn on d4,",
+  "which costs Black the queen.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "Pawn to c5.",
+  "Correct!",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  5,
+  11,
+  15,
+  16,
+  20,
+  24
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#overview"
+  },
+  {
+   "cap": 6,
+   "plus": 0.0,
+   "scroll": "#trainer"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "click": "#linePicker li:nth-child(1) button"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(2) button"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(4) button"
+  },
+  {
+   "cap": 11,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(5) button"
+  },
+  {
+   "cap": 12,
+   "plus": 0.0,
+   "point": "#trainBoard"
+  },
+  {
+   "cap": 13,
+   "plus": -0.4,
+   "click": "#trainBoard [data-sq='e7']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.2,
+   "click": "#trainBoard [data-sq='e6']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='d7']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='d5']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.5,
+   "click": "#hintBtn"
+  },
+  {
+   "cap": 17,
+   "plus": -0.3,
+   "scroll": "#traps"
+  },
+  {
+   "cap": 19,
+   "plus": 0.0,
+   "click": "#trapList .trap button"
+  },
+  {
+   "cap": 20,
+   "plus": 0.3,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 20,
+   "plus": 1.2,
+   "click": "#trapEnd"
+  },
+  {
+   "cap": 21,
+   "plus": 0.0,
+   "scroll": "#quiz"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "click": "#quizBoard [data-sq='c7']"
+  },
+  {
+   "cap": 23,
+   "plus": 0.6,
+   "click": "#quizBoard [data-sq='c5']"
+  },
+  {
+   "cap": 25,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
