@@ -7,3 +7,4 @@ openings/caro-kann/
 openings/london-system/
 openings/
 openings/french-defence/
+coordinates-trainer.html
