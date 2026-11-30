@@ -1,0 +1,157 @@
+{
+ "slug": "chess-coordinates-trainer",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/coordinates-trainer.html",
+ "url_text": "chess.ellisknowledgestudio.com/coordinates-trainer.html",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Still counting squares",
+  "to find g5?",
+  "Try this free",
+  "Coordinates Trainer.",
+  "Know every square",
+  "without counting,",
+  "with three quick drills.",
+  "First, find the square.",
+  "A name appears,",
+  "and you click it.",
+  "Race the thirty-second clock",
+  "and build a streak.",
+  "Next, name the square.",
+  "One lights up,",
+  "and you pick its name,",
+  "or type it on your keyboard.",
+  "Then the hardest drill:",
+  "light or dark,",
+  "with the board hidden.",
+  "Is f5 light or dark?",
+  "Light!",
+  "Now flip to Black's side,",
+  "switch the coordinates off,",
+  "and aim for twenty or more",
+  "in thirty seconds.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  3,
+  6,
+  11,
+  15,
+  20,
+  24
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.0,
+   "point": "#board"
+  },
+  {
+   "cap": 6,
+   "plus": 0.0,
+   "point": ".opts"
+  },
+  {
+   "cap": 7,
+   "plus": 0.6,
+   "click": "#start",
+   "js": "window.__o=window.__o||Math.random;var q=[0.4453125, 0.6015625, 0.6640625, 0.1484375];Math.random=function(){return q.length?q.shift():window.__o();};el.click();"
+  },
+  {
+   "cap": 9,
+   "plus": 0.2,
+   "click": "#board [data-sq='e4']"
+  },
+  {
+   "cap": 10,
+   "plus": 0.6,
+   "click": "#board [data-sq='g5']"
+  },
+  {
+   "cap": 11,
+   "plus": 0.5,
+   "click": "#board [data-sq='c6']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.0,
+   "click": "[data-mode='name']"
+  },
+  {
+   "cap": 12,
+   "plus": 1.1,
+   "click": "#start",
+   "js": "window.__o=window.__o||Math.random;var q=[0.5546875, 0.1, 0.5, 0.8, 0.3, 0.6, 0.2, 0.3359375, 0.1, 0.5, 0.8, 0.3, 0.6, 0.2, 0.4140625, 0.1, 0.5, 0.8, 0.3, 0.6, 0.2];Math.random=function(){return q.length?q.shift():window.__o();};el.click();"
+  },
+  {
+   "cap": 14,
+   "plus": 0.3,
+   "click": "#answers [data-ans='d5']"
+  },
+  {
+   "cap": 15,
+   "plus": 0.6,
+   "click": "#answers [data-ans='f3']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.2,
+   "click": "[data-mode='colour']"
+  },
+  {
+   "cap": 17,
+   "plus": 0.3,
+   "click": "#start",
+   "js": "window.__o=window.__o||Math.random;var q=[0.5859375, 0.2578125];Math.random=function(){return q.length?q.shift():window.__o();};el.click();"
+  },
+  {
+   "cap": 20,
+   "plus": 0.1,
+   "click": "#answers [data-ans='light']"
+  },
+  {
+   "cap": 20,
+   "plus": 1.1,
+   "click": "[data-mode='find']"
+  },
+  {
+   "cap": 21,
+   "plus": 0.7,
+   "click": "[data-side='b']"
+  },
+  {
+   "cap": 22,
+   "plus": 0.6,
+   "click": "#coordsBtn"
+  },
+  {
+   "cap": 23,
+   "plus": 0.3,
+   "click": "#start",
+   "js": "window.__o=window.__o||Math.random;var q=[0.4296875, 0.5703125];Math.random=function(){return q.length?q.shift():window.__o();};el.click();"
+  },
+  {
+   "cap": 24,
+   "plus": 0.0,
+   "click": "#board [data-sq='d4']"
+  },
+  {
+   "cap": 24,
+   "plus": 1.2,
+   "click": "#board [data-sq='e5']"
+  },
+  {
+   "cap": 25,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
