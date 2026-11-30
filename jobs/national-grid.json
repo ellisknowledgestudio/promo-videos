@@ -1,0 +1,195 @@
+{
+ "slug": "national-grid",
+ "page": "/electricity/national-grid/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/electricity/national-grid/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "How does electricity reach your plug?",
+  "Let's find out with",
+  "a free interactive tool",
+  "for ages 13 to 16.",
+  "Follow the journey step by step,",
+  "from the power station",
+  "through step-up transformers,",
+  "across the pylons",
+  "and down to 230 volts at home.",
+  "In the Transformer Lab,",
+  "change the turns on each coil",
+  "and watch the output voltage change.",
+  "Then take on the transformer challenges.",
+  "Why use such a high voltage?",
+  "Pick a transmission voltage",
+  "and see how much power",
+  "is wasted heating the cables.",
+  "Practise transformer calculations",
+  "and tap Show me if you're stuck.",
+  "Then test yourself",
+  "with a 10-question quiz.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  3,
+  8,
+  12,
+  16,
+  18,
+  20,
+  21
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.3,
+   "point": "#jNext"
+  },
+  {
+   "cap": 6,
+   "plus": 0.2,
+   "click": "#jNext"
+  },
+  {
+   "cap": 7,
+   "plus": 0.2,
+   "click": "#jNext"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "click": "#jNext"
+  },
+  {
+   "cap": 8,
+   "plus": 1.3,
+   "click": "#jNext"
+  },
+  {
+   "cap": 9,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 9,
+   "plus": 0.1,
+   "click": "#t-tr"
+  },
+  {
+   "cap": 10,
+   "plus": 0.2,
+   "click": "#trNs",
+   "js": "var h=document.getElementById('trNs'); h.value=2000; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 11,
+   "plus": 0.1,
+   "click": "#trNp",
+   "js": "var h=document.getElementById('trNp'); h.value=250; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 11,
+   "plus": 1.3,
+   "click": "#trVp button[data-v=\"11000\"]"
+  },
+  {
+   "cap": 12,
+   "plus": 0.1,
+   "scroll": "#trChal"
+  },
+  {
+   "cap": 12,
+   "plus": 0.7,
+   "click": "#trChal button:nth-child(1)"
+  },
+  {
+   "cap": 13,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 13,
+   "plus": 0.1,
+   "click": "#t-loss"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "click": "#lV button[data-v=\"25000\"]"
+  },
+  {
+   "cap": 15,
+   "plus": 0.1,
+   "click": "#lV button[data-v=\"230\"]"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "scroll": "#lBar"
+  },
+  {
+   "cap": 16,
+   "plus": 1.0,
+   "click": "#lV button[data-v=\"400000\"]"
+  },
+  {
+   "cap": 17,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 17,
+   "plus": 0.1,
+   "click": "#t-calc"
+  },
+  {
+   "cap": 17,
+   "plus": 1.3,
+   "click": "#p-calc button[data-kind=\"ratio\"]"
+  },
+  {
+   "cap": 18,
+   "plus": 0.3,
+   "click": "#cShow"
+  },
+  {
+   "cap": 19,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 19,
+   "plus": 0.1,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 20,
+   "plus": 0.2,
+   "click": "#qOpts button:nth-child(1)"
+  },
+  {
+   "cap": 20,
+   "plus": 1.4,
+   "click": "#qNext"
+  },
+  {
+   "cap": 21,
+   "plus": 0.4,
+   "click": "#qOpts button:nth-child(2)"
+  },
+  {
+   "cap": 22,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 22,
+   "plus": 0.4,
+   "click": "#t-learn"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
