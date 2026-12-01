@@ -1,0 +1,159 @@
+{
+ "slug": "chess-rating-calculator",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/rating-calculator.html",
+ "url_text": "chess.ellisknowledgestudio.com/rating-calculator.html",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Won a tough game",
+  "at the club?",
+  "How many rating points",
+  "is it worth?",
+  "Let's find out with",
+  "the free Rating Calculator.",
+  "Put in your own rating,",
+  "then your opponent's rating",
+  "and your result.",
+  "Beat a player rated seventeen fifty",
+  "and you gain about fourteen points.",
+  "Add a draw,",
+  "then another win,",
+  "and the whole event",
+  "adds up for you.",
+  "See the score",
+  "you were expected to make,",
+  "your new rating,",
+  "and a performance rating",
+  "for the event.",
+  "Every game is broken down,",
+  "line by line.",
+  "Pick the K-factor",
+  "that fits you,",
+  "and read how the maths works.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  3,
+  5,
+  8,
+  10,
+  14,
+  19,
+  21,
+  24
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 6,
+   "plus": 0.3,
+   "click": "#myRating",
+   "js": "el.focus();el.value='1600';el.dispatchEvent(new Event('input',{bubbles:true}));"
+  },
+  {
+   "cap": 7,
+   "plus": 0.6,
+   "click": "#games .game:nth-child(1) input",
+   "js": "el.focus();el.value='1750';el.dispatchEvent(new Event('input',{bubbles:true}));"
+  },
+  {
+   "cap": 8,
+   "plus": 0.5,
+   "click": "#games .game:nth-child(1) .res button[aria-label='Win']"
+  },
+  {
+   "cap": 10,
+   "plus": 0.3,
+   "point": "#change"
+  },
+  {
+   "cap": 11,
+   "plus": 0.0,
+   "click": "#addBtn"
+  },
+  {
+   "cap": 11,
+   "plus": 0.9,
+   "click": "#games .game:nth-child(2) input",
+   "js": "el.focus();el.value='1580';el.dispatchEvent(new Event('input',{bubbles:true}));"
+  },
+  {
+   "cap": 12,
+   "plus": 0.7,
+   "click": "#games .game:nth-child(2) .res button[aria-label='Draw']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.5,
+   "click": "#addBtn"
+  },
+  {
+   "cap": 13,
+   "plus": 1.4,
+   "click": "#games .game:nth-child(3) input",
+   "js": "el.focus();el.value='1640';el.dispatchEvent(new Event('input',{bubbles:true}));"
+  },
+  {
+   "cap": 15,
+   "plus": 0.0,
+   "scroll": ".stats"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "point": "#expected"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "point": "#newRating"
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "point": "#perf"
+  },
+  {
+   "cap": 20,
+   "plus": 0.0,
+   "scroll": "table.bd"
+  },
+  {
+   "cap": 20,
+   "plus": 0.5,
+   "point": "#breakdown"
+  },
+  {
+   "cap": 22,
+   "plus": 0.4,
+   "click": "button[data-k='40']"
+  },
+  {
+   "cap": 24,
+   "plus": 0.0,
+   "scroll": ".info"
+  },
+  {
+   "cap": 25,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
