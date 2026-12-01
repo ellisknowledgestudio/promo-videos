@@ -8,3 +8,4 @@ openings/london-system/
 openings/
 openings/french-defence/
 coordinates-trainer.html
+rating-calculator.html
