@@ -1,0 +1,185 @@
+{
+ "slug": "motors-generators",
+ "page": "/electricity/motors-generators/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/electricity/motors-generators/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "How does an electric motor spin?",
+  "Let's find out with",
+  "a free interactive tool",
+  "for ages 13 to 16.",
+  "Start with the motor effect",
+  "and Fleming's left-hand rule.",
+  "In the Motor Lab,",
+  "turn up the current,",
+  "strengthen the magnet",
+  "and add more turns to the coil.",
+  "Reverse the current",
+  "and the motor spins the other way.",
+  "Then predict the spin yourself.",
+  "In the Generator Lab,",
+  "turn the coil faster",
+  "and watch the voltage",
+  "on the oscilloscope.",
+  "Swap slip rings for a split ring",
+  "to turn the AC output into DC.",
+  "Next, read oscilloscope traces",
+  "to find peak voltage, period and frequency,",
+  "and tap Show me if you're stuck.",
+  "Then test yourself",
+  "with a 10-question quiz.",
+  "It's completely free,",
+  "with a printable practice pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  3,
+  5,
+  11,
+  12,
+  18,
+  21,
+  23,
+  25
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.2,
+   "scroll": ".mg-rule"
+  },
+  {
+   "cap": 5,
+   "plus": 0.2,
+   "point": ".mg-rule"
+  },
+  {
+   "cap": 6,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 6,
+   "plus": 0.1,
+   "click": "#t-motor"
+  },
+  {
+   "cap": 7,
+   "plus": 0.2,
+   "click": "#mI",
+   "js": "var h=document.getElementById('mI'); h.value=5; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 8,
+   "plus": 0.2,
+   "click": "#mB button[data-v=\"0.4\"]"
+  },
+  {
+   "cap": 9,
+   "plus": 0.3,
+   "click": "#mN button[data-v=\"10\"]"
+  },
+  {
+   "cap": 10,
+   "plus": 0.2,
+   "click": "#mRevI"
+  },
+  {
+   "cap": 12,
+   "plus": -0.3,
+   "scroll": "#predNext"
+  },
+  {
+   "cap": 12,
+   "plus": 0.5,
+   "click": "#predOpts button[data-v=\"acw\"]"
+  },
+  {
+   "cap": 13,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 13,
+   "plus": 0.1,
+   "click": "#t-gen"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "click": "#gF",
+   "js": "var h=document.getElementById('gF'); h.value=6; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 15,
+   "plus": 0.1,
+   "scroll": "#gRead"
+  },
+  {
+   "cap": 17,
+   "plus": 0.3,
+   "click": "#gMode button[data-v=\"dc\"]"
+  },
+  {
+   "cap": 19,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 19,
+   "plus": 0.1,
+   "click": "#t-scope"
+  },
+  {
+   "cap": 21,
+   "plus": -0.6,
+   "scroll": "#sShow"
+  },
+  {
+   "cap": 21,
+   "plus": 0.3,
+   "click": "#sShow"
+  },
+  {
+   "cap": 22,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 22,
+   "plus": 0.1,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 23,
+   "plus": 0.2,
+   "click": "#qOpts button:nth-child(1)"
+  },
+  {
+   "cap": 23,
+   "plus": 1.5,
+   "click": "#qNext"
+  },
+  {
+   "cap": 24,
+   "plus": 0.5,
+   "click": "#qOpts button:nth-child(2)"
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.4,
+   "click": "#t-learn"
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
