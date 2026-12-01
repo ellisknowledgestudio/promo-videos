@@ -15,3 +15,4 @@ geography/continents-oceans
 space/moon-phases
 geography/map-skills
 electricity/national-grid
+electricity/motors-generators
