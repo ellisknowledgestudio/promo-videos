@@ -9,3 +9,4 @@ openings/
 openings/french-defence/
 coordinates-trainer.html
 rating-calculator.html
+openings/queens-gambit-declined/
