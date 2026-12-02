@@ -1,0 +1,147 @@
+{
+ "slug": "chess-queens-gambit-declined",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/openings/queens-gambit-declined/",
+ "url_text": "chess.ellisknowledgestudio.com/openings/queens-gambit-declined/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Want a reliable answer to d4?",
+  "Try this free",
+  "Queen's Gambit Declined opening guide.",
+  "Learn the key ideas,",
+  "the freeing breaks",
+  "and the pawn structures.",
+  "Then drill the lines",
+  "in the line trainer:",
+  "the Tartakower,",
+  "the Exchange Variation",
+  "and the bishop f4 lines.",
+  "Play Black's moves yourself.",
+  "Pawn to d5,",
+  "pawn to e6,",
+  "and White replies instantly.",
+  "Stuck? Get a hint.",
+  "Spot the Elephant Trap,",
+  "where White grabs a pawn",
+  "and ends up losing a piece.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "Pawn to e6.",
+  "Correct!",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  5,
+  10,
+  14,
+  15,
+  18,
+  22
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#overview"
+  },
+  {
+   "cap": 6,
+   "plus": 0.0,
+   "scroll": "#trainer"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "click": "#linePicker li:nth-child(1) button"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(3) button"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(4) button"
+  },
+  {
+   "cap": 11,
+   "plus": 0.0,
+   "point": "#trainBoard"
+  },
+  {
+   "cap": 12,
+   "plus": -0.4,
+   "click": "#trainBoard [data-sq='d7']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.2,
+   "click": "#trainBoard [data-sq='d5']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='e7']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='e6']"
+  },
+  {
+   "cap": 15,
+   "plus": 0.5,
+   "click": "#hintBtn"
+  },
+  {
+   "cap": 16,
+   "plus": -0.3,
+   "scroll": "#traps"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "click": "#trapList .trap button"
+  },
+  {
+   "cap": 18,
+   "plus": 0.0,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 18,
+   "plus": 0.9,
+   "click": "#trapEnd"
+  },
+  {
+   "cap": 19,
+   "plus": 0.0,
+   "scroll": "#quiz"
+  },
+  {
+   "cap": 21,
+   "plus": 0.0,
+   "click": "#quizBoard [data-sq='e7']"
+  },
+  {
+   "cap": 21,
+   "plus": 0.6,
+   "click": "#quizBoard [data-sq='e6']"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 24,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
