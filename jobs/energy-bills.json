@@ -1,0 +1,196 @@
+{
+ "slug": "energy-bills",
+ "page": "/electricity/energy-bills/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/electricity/energy-bills/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "What does a kettle cost to run?",
+  "Let's find out with",
+  "a free interactive tool",
+  "for ages 11 to 16.",
+  "Learn about power, kilowatt-hours",
+  "and how energy costs are worked out,",
+  "with step-by-step worked examples.",
+  "In the Appliance Lab,",
+  "tick the appliances in your home",
+  "and set the minutes used each day.",
+  "The table shows the energy",
+  "and the cost per day and per year.",
+  "Swap an old bulb for an LED",
+  "and see what a year would save.",
+  "Next, practise the calculations",
+  "for power, energy and cost,",
+  "and tap Show me if you're stuck.",
+  "Then read an electricity bill",
+  "and fill in the missing numbers.",
+  "Finally, test yourself",
+  "with a 10-question quiz.",
+  "It's completely free,",
+  "with a printable practice pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  3,
+  6,
+  11,
+  13,
+  16,
+  18,
+  20,
+  22
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.2,
+   "scroll": ".eb-formula"
+  },
+  {
+   "cap": 5,
+   "plus": 0.2,
+   "point": ".eb-formula"
+  },
+  {
+   "cap": 6,
+   "plus": 0.1,
+   "scroll": ".eb-work"
+  },
+  {
+   "cap": 7,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 7,
+   "plus": 0.1,
+   "click": "#t-lab"
+  },
+  {
+   "cap": 8,
+   "plus": 0.2,
+   "click": "#cb-shower"
+  },
+  {
+   "cap": 8,
+   "plus": 1.3,
+   "click": "#cb-old"
+  },
+  {
+   "cap": 9,
+   "plus": 0.2,
+   "click": "#min-tv",
+   "js": "var h=document.getElementById('min-tv'); h.value=480; h.dispatchEvent(new Event('input',{bubbles:true}));"
+  },
+  {
+   "cap": 10,
+   "plus": 0.1,
+   "scroll": "#labSummary"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "point": "#totYear"
+  },
+  {
+   "cap": 12,
+   "plus": -0.3,
+   "scroll": "#row-old"
+  },
+  {
+   "cap": 12,
+   "plus": 0.5,
+   "click": "#cb-old"
+  },
+  {
+   "cap": 13,
+   "plus": 0.2,
+   "scroll": "#labSummary"
+  },
+  {
+   "cap": 14,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 14,
+   "plus": 0.1,
+   "click": "#t-calc"
+  },
+  {
+   "cap": 15,
+   "plus": 0.2,
+   "click": ".cb-chal button[data-kind=\"cost\"]"
+  },
+  {
+   "cap": 16,
+   "plus": 0.3,
+   "click": "#cShow"
+  },
+  {
+   "cap": 16,
+   "plus": 1.4,
+   "scroll": "#cWork"
+  },
+  {
+   "cap": 17,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 17,
+   "plus": 0.1,
+   "click": "#t-bill"
+  },
+  {
+   "cap": 18,
+   "plus": 0.1,
+   "scroll": "#bShow"
+  },
+  {
+   "cap": 18,
+   "plus": 0.8,
+   "click": "#bShow"
+  },
+  {
+   "cap": 19,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 19,
+   "plus": 0.1,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 20,
+   "plus": 0.2,
+   "click": "#qOpts button:nth-child(1)"
+  },
+  {
+   "cap": 20,
+   "plus": 1.5,
+   "click": "#qNext"
+  },
+  {
+   "cap": 21,
+   "plus": 0.5,
+   "click": "#qOpts button:nth-child(2)"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 23,
+   "plus": 0.4,
+   "click": "#t-learn"
+  },
+  {
+   "cap": 24,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
