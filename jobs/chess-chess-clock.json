@@ -1,0 +1,145 @@
+{
+ "slug": "chess-chess-clock",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/chess-clock.html",
+ "url_text": "chess.ellisknowledgestudio.com/chess-clock.html",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "No chess clock",
+  "at the club tonight?",
+  "Try this free",
+  "online Chess Clock.",
+  "Pick a time control,",
+  "like ten minutes",
+  "plus five seconds a move.",
+  "Put your phone between you,",
+  "and Black taps to start",
+  "White's clock.",
+  "After each move,",
+  "tap your own side.",
+  "The increment is added",
+  "and your moves are counted.",
+  "Need a break?",
+  "Just press pause.",
+  "Set your own minutes",
+  "and increment,",
+  "for your league's time control.",
+  "Turn Black's clock round",
+  "for two players face to face,",
+  "and hear a beep",
+  "when a flag falls.",
+  "Great for practising",
+  "your time management.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  1,
+  3,
+  6,
+  11,
+  15,
+  18,
+  22,
+  24
+ ],
+ "steps": [
+  {
+   "cap": 2,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 4,
+   "plus": 0.0,
+   "scroll": "#clocks"
+  },
+  {
+   "cap": 5,
+   "plus": 0.2,
+   "click": "#presets button[data-m='10'][data-i='5']"
+  },
+  {
+   "cap": 7,
+   "plus": 0.0,
+   "point": "#clocks"
+  },
+  {
+   "cap": 8,
+   "plus": 0.4,
+   "click": "#sideB"
+  },
+  {
+   "cap": 10,
+   "plus": 0.5,
+   "click": "#sideW"
+  },
+  {
+   "cap": 11,
+   "plus": 0.9,
+   "click": "#sideB"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "point": "#timeW"
+  },
+  {
+   "cap": 13,
+   "plus": 0.2,
+   "click": "#sideW"
+  },
+  {
+   "cap": 13,
+   "plus": 1.3,
+   "point": "#movesW"
+  },
+  {
+   "cap": 15,
+   "plus": 0.1,
+   "click": "#pauseBtn"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "scroll": ".custom"
+  },
+  {
+   "cap": 16,
+   "plus": 0.6,
+   "point": "#cMin"
+  },
+  {
+   "cap": 17,
+   "plus": 0.2,
+   "point": "#cInc"
+  },
+  {
+   "cap": 19,
+   "plus": 0.2,
+   "click": "#rotChk"
+  },
+  {
+   "cap": 21,
+   "plus": 0.6,
+   "point": "#sndChk"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 25,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 27,
+   "plus": 0.5,
+   "hide": true
+  }
+ ]
+}
