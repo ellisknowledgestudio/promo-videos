@@ -17,3 +17,4 @@ geography/map-skills
 electricity/national-grid
 electricity/motors-generators
 electricity/energy-bills
+electricity/resistor-colour-codes
