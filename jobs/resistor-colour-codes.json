@@ -1,0 +1,193 @@
+{
+ "slug": "resistor-colour-codes",
+ "page": "/electricity/resistor-colour-codes/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/electricity/resistor-colour-codes/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Can you read a resistor's stripes?",
+  "Let's find out with",
+  "a free interactive tool",
+  "for ages 11 to 16.",
+  "Learn how the coloured bands",
+  "show a resistor's value.",
+  "Read from the left,",
+  "with gold or silver on the right.",
+  "The colour chart gives every digit,",
+  "multiplier and tolerance.",
+  "Next, build your own resistor",
+  "band by band,",
+  "and watch its value change.",
+  "See the working and tolerance range,",
+  "then switch to five bands",
+  "for more precise resistors.",
+  "In Decode, crack mystery resistors",
+  "and check your answer straight away.",
+  "Finally, test yourself",
+  "with a 10-question quiz.",
+  "It's completely free,",
+  "with a printable practice pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  3,
+  7,
+  9,
+  12,
+  15,
+  17,
+  19,
+  21
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.2,
+   "point": "#exRes"
+  },
+  {
+   "cap": 6,
+   "plus": 0.1,
+   "scroll": "#exSteps"
+  },
+  {
+   "cap": 6,
+   "plus": 0.7,
+   "point": "#exSteps"
+  },
+  {
+   "cap": 8,
+   "plus": 0.1,
+   "scroll": ".rc-chart"
+  },
+  {
+   "cap": 9,
+   "plus": 0.2,
+   "point": ".rc-chart"
+  },
+  {
+   "cap": 10,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 10,
+   "plus": 0.1,
+   "click": "#t-build"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "click": "#pk0",
+   "js": "var h=document.getElementById('pk0'); h.value='Yellow'; h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 11,
+   "plus": 1.2,
+   "click": "#pk1",
+   "js": "var h=document.getElementById('pk1'); h.value='Violet'; h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "click": "#pk2",
+   "js": "var h=document.getElementById('pk2'); h.value='Orange'; h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 13,
+   "plus": 0.1,
+   "scroll": "#bWork"
+  },
+  {
+   "cap": 13,
+   "plus": 0.8,
+   "point": "#bRange"
+  },
+  {
+   "cap": 14,
+   "plus": -0.2,
+   "scroll": "#m5"
+  },
+  {
+   "cap": 14,
+   "plus": 0.4,
+   "click": "#m5"
+  },
+  {
+   "cap": 15,
+   "plus": 0.3,
+   "click": "#pk3",
+   "js": "var h=document.getElementById('pk3'); h.value='Red'; h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 15,
+   "plus": 1.3,
+   "scroll": "#bWork"
+  },
+  {
+   "cap": 16,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 16,
+   "plus": 0.1,
+   "click": "#t-decode"
+  },
+  {
+   "cap": 16,
+   "plus": 1.6,
+   "click": "#dOpts button:nth-child(1)"
+  },
+  {
+   "cap": 17,
+   "plus": 0.8,
+   "click": "#dNext"
+  },
+  {
+   "cap": 17,
+   "plus": 2.0,
+   "click": "#dOpts button:nth-child(2)"
+  },
+  {
+   "cap": 18,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 18,
+   "plus": 0.1,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 18,
+   "plus": 1.3,
+   "click": "#qOpts button:nth-child(1)"
+  },
+  {
+   "cap": 19,
+   "plus": 0.6,
+   "click": "#qNext"
+  },
+  {
+   "cap": 19,
+   "plus": 1.7,
+   "click": "#qOpts button:nth-child(2)"
+  },
+  {
+   "cap": 22,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 22,
+   "plus": 0.4,
+   "click": "#t-learn"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
