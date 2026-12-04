@@ -1,0 +1,164 @@
+{
+ "slug": "plants",
+ "page": "/science/plants/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/science/plants/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "What does each plant part do?",
+  "Let's find out with",
+  "a free interactive tool",
+  "for ages 7 to 11.",
+  "Tap a part of the plant",
+  "to discover its job.",
+  "Leaves make food using sunlight.",
+  "The stem holds the plant up",
+  "and carries water.",
+  "Roots take in water",
+  "and nutrients from the soil,",
+  "and the flower makes seeds",
+  "so new plants can grow.",
+  "They all work together",
+  "to keep the plant alive.",
+  "Next, what do plants need",
+  "to grow well?",
+  "Make a guess,",
+  "then tap each card to check.",
+  "Some things are needed,",
+  "and some are definitely not.",
+  "Each card explains why.",
+  "Then test yourself",
+  "with a 10-question plant quiz,",
+  "and get feedback on every answer.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  3,
+  12,
+  14,
+  16,
+  21,
+  24,
+  25
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.3,
+   "point": "#plantSvg"
+  },
+  {
+   "cap": 6,
+   "plus": 0.1,
+   "click": "#hot-leaves",
+   "js": "document.getElementById('hot-leaves').dispatchEvent(new MouseEvent('click',{bubbles:true}));"
+  },
+  {
+   "cap": 7,
+   "plus": 0.2,
+   "click": "#pb-stem"
+  },
+  {
+   "cap": 9,
+   "plus": 0.2,
+   "click": "#pb-roots"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "click": "#hot-flower",
+   "js": "document.getElementById('hot-flower').dispatchEvent(new MouseEvent('click',{bubbles:true}));"
+  },
+  {
+   "cap": 13,
+   "plus": 0.1,
+   "scroll": "#parts .tip"
+  },
+  {
+   "cap": 13,
+   "plus": 0.8,
+   "point": "#parts .tip"
+  },
+  {
+   "cap": 15,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 15,
+   "plus": 0.1,
+   "click": "#t-needs"
+  },
+  {
+   "cap": 17,
+   "plus": 0.2,
+   "scroll": "#items"
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "click": "#items .item:nth-child(1)"
+  },
+  {
+   "cap": 19,
+   "plus": 0.2,
+   "click": "#items .item:nth-child(2)"
+  },
+  {
+   "cap": 20,
+   "plus": 0.2,
+   "click": "#items .item:nth-child(5)"
+  },
+  {
+   "cap": 21,
+   "plus": 0.3,
+   "click": "#items .item:nth-child(8)"
+  },
+  {
+   "cap": 22,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 22,
+   "plus": 0.1,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 22,
+   "plus": 1.0,
+   "scroll": "#qChoices"
+  },
+  {
+   "cap": 23,
+   "plus": 0.8,
+   "click": "#qChoices button:nth-child(1)"
+  },
+  {
+   "cap": 24,
+   "plus": 0.4,
+   "click": "#qNext"
+  },
+  {
+   "cap": 24,
+   "plus": 1.6,
+   "click": "#qChoices button:nth-child(2)"
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.4,
+   "click": "#t-parts"
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
