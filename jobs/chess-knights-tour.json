@@ -1,0 +1,147 @@
+{
+ "slug": "chess-knights-tour",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/knights-tour.html",
+ "url_text": "chess.ellisknowledgestudio.com/knights-tour.html",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Think you know",
+  "how the knight moves?",
+  "Try this free",
+  "Knight's Tour puzzle.",
+  "Hop the knight",
+  "to every square,",
+  "landing on each one",
+  "exactly once.",
+  "Click a square to start,",
+  "then follow the gold dots,",
+  "two squares one way,",
+  "then one to the side.",
+  "Every square gets a number,",
+  "and you can't land there again.",
+  "Stuck? Ask for a hint,",
+  "or undo a move",
+  "and try another route.",
+  "Start small on five by five,",
+  "then take on",
+  "the full chessboard.",
+  "There's a simple trick too:",
+  "head for the square",
+  "with the fewest ways out.",
+  "Planning a knight's route",
+  "is the same skill",
+  "that finds a fork.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  1,
+  3,
+  7,
+  11,
+  13,
+  16,
+  19,
+  22,
+  25
+ ],
+ "steps": [
+  {
+   "cap": 2,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 4,
+   "plus": 0.0,
+   "scroll": "#board"
+  },
+  {
+   "cap": 8,
+   "plus": 0.3,
+   "click": "#board [data-i=\"0\"]"
+  },
+  {
+   "cap": 9,
+   "plus": 0.3,
+   "click": "#board [data-i=\"7\"]"
+  },
+  {
+   "cap": 10,
+   "plus": 0.5,
+   "click": "#board [data-i=\"4\"]"
+  },
+  {
+   "cap": 12,
+   "plus": 0.2,
+   "point": "#board [data-i=\"0\"]"
+  },
+  {
+   "cap": 14,
+   "plus": 0.5,
+   "click": "#hint"
+  },
+  {
+   "cap": 14,
+   "plus": 1.7,
+   "click": "#board .tip"
+  },
+  {
+   "cap": 15,
+   "plus": 0.5,
+   "click": "#undo"
+  },
+  {
+   "cap": 17,
+   "plus": 0.2,
+   "point": "[data-size=\"5\"]"
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "click": "[data-size=\"8\"]"
+  },
+  {
+   "cap": 19,
+   "plus": 0.2,
+   "click": "#board [data-i=\"0\"]"
+  },
+  {
+   "cap": 19,
+   "plus": 1.3,
+   "click": "#board [data-i=\"17\"]"
+  },
+  {
+   "cap": 20,
+   "plus": 0.0,
+   "scroll": ".info"
+  },
+  {
+   "cap": 21,
+   "plus": 0.2,
+   "point": ".info > div:nth-child(2) strong"
+  },
+  {
+   "cap": 23,
+   "plus": 0.2,
+   "point": ".info > div:nth-child(3) h2"
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 28,
+   "plus": 0.5,
+   "hide": true
+  }
+ ]
+}
