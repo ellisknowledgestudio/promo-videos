@@ -1,0 +1,113 @@
+{
+ "slug": "space-explorer-earth",
+ "page": "/space/explorer/?body=earth",
+ "url_text": "https://classroom.ellisknowledgestudio.com/space/explorer/?body=earth",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "What would you see",
+  "falling from space to Earth?",
+  "Let's find out with",
+  "the free Space Explorer",
+  "for ages 7 to 14.",
+  "Your ship starts in orbit",
+  "around planet Earth.",
+  "Pick a speed.",
+  "At Apollo 10 speed,",
+  "the Moon is over nine hours away.",
+  "At light speed,",
+  "it's just 1.3 seconds!",
+  "Let's fly there and back.",
+  "Zoom to the Moon,",
+  "then all the way home to Earth.",
+  "Welcome back!",
+  "Open the fact file.",
+  "Earth is 12,756 kilometres across,",
+  "and about 15 degrees on average.",
+  "Now dive in!",
+  "Through the thermosphere,",
+  "where auroras glow,",
+  "then the mesosphere,",
+  "where most meteors burn up.",
+  "The stratosphere",
+  "holds the ozone layer,",
+  "and the troposphere",
+  "is where our weather happens,",
+  "all the way down to the surface.",
+  "It's completely free,",
+  "with a printable pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  1,
+  4,
+  11,
+  15,
+  18,
+  28,
+  30
+ ],
+ "steps": [
+  {
+   "cap": 7,
+   "plus": -0.4,
+   "scroll": "#sx-speed"
+  },
+  {
+   "cap": 7,
+   "plus": 0.3,
+   "point": "#sx-speed"
+  },
+  {
+   "cap": 10,
+   "plus": 0.3,
+   "click": "#sx-speed",
+   "js": "var h=document.getElementById('sx-speed'); h.value=7; h.dispatchEvent(new Event('input',{bubbles:true}));"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "click": ".sx-route button:nth-child(2)",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Visit the Moon/.test(x.textContent)})[0];if(b&&(true)){b.click();}else if(n<120){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 14,
+   "plus": 0.0,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Back to Earth/.test(x.textContent)})[0];if(b&&(true)){b.click();}else if(n<120){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 16,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Fact file/.test(x.textContent)})[0];if(b&&(/Earth/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<120){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "scroll": "[data-sx='facts']"
+  },
+  {
+   "cap": 19,
+   "plus": -0.8,
+   "scrollTop": true
+  },
+  {
+   "cap": 19,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Dive in/.test(x.textContent)})[0];if(b&&(/Earth/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<120){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 29,
+   "plus": 0.3,
+   "click": ".sx-route button:last-child",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Back to orbit/.test(x.textContent)})[0];if(b&&(true)){b.click();}else if(n<120){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 31,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
