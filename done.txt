@@ -19,3 +19,4 @@ electricity/motors-generators
 electricity/energy-bills
 electricity/resistor-colour-codes
 space/explorer
+science/plants
