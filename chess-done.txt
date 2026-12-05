@@ -12,3 +12,4 @@ rating-calculator.html
 openings/queens-gambit-declined/
 chess-clock.html
 knights-tour.html
+notation-trainer.html
