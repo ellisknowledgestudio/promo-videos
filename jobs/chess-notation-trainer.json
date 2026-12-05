@@ -1,0 +1,157 @@
+{
+ "slug": "chess-notation-trainer",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/notation-trainer.html",
+ "url_text": "chess.ellisknowledgestudio.com/notation-trainer.html",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Struggle to follow the moves",
+  "in a chess book?",
+  "Try this free",
+  "Notation Trainer.",
+  "Learn to read and write",
+  "chess moves with confidence.",
+  "First, name the move.",
+  "The gold piece moves",
+  "to the outlined square.",
+  "How is it written?",
+  "Knight to f3.",
+  "Every answer comes with",
+  "a short breakdown.",
+  "Next, play the move.",
+  "Read the notation,",
+  "then play it on the board.",
+  "Here, the c-pawn takes on d4.",
+  "Switch to Everything",
+  "for checks, castling,",
+  "promotion and en passant.",
+  "This one means castle kingside.",
+  "Play rounds of ten",
+  "and beat your best score.",
+  "There's a notation key too,",
+  "explaining every symbol.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  3,
+  5,
+  10,
+  12,
+  16,
+  20,
+  24
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.0,
+   "point": "#board"
+  },
+  {
+   "cap": 5,
+   "plus": 0.0,
+   "scroll": ".card"
+  },
+  {
+   "cap": 6,
+   "plus": 0.2,
+   "click": "[data-mode='write']",
+   "js": "for(var i=0;i<40000;i++){el.click();if(document.querySelector(\"#board [data-sq='f3'].to\")&&document.querySelector(\"#board [data-sq='g1'].from\")&&document.getElementById('board').getAttribute('data-fen').indexOf('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w')===0){break;}}"
+  },
+  {
+   "cap": 7,
+   "plus": 0.3,
+   "point": "#board [data-sq='g1']"
+  },
+  {
+   "cap": 8,
+   "plus": 0.3,
+   "point": "#board [data-sq='f3']"
+  },
+  {
+   "cap": 9,
+   "plus": 0.2,
+   "point": "#answers"
+  },
+  {
+   "cap": 10,
+   "plus": 0.2,
+   "click": "#answers [data-ans='Nf3']"
+  },
+  {
+   "cap": 11,
+   "plus": 0.4,
+   "point": "#msg"
+  },
+  {
+   "cap": 13,
+   "plus": 0.2,
+   "click": "[data-mode='read']",
+   "js": "for(var i=0;i<40000;i++){el.click();if(document.getElementById('prompt').textContent==='cxd4'&&document.getElementById('sideTxt').textContent.indexOf('Black')===0){break;}}"
+  },
+  {
+   "cap": 14,
+   "plus": 0.3,
+   "point": "#prompt"
+  },
+  {
+   "cap": 15,
+   "plus": 0.3,
+   "click": "#board [data-sq='c5']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.5,
+   "click": "#board [data-sq='d4']"
+  },
+  {
+   "cap": 17,
+   "plus": 0.4,
+   "click": "[data-level='full']",
+   "js": "for(var i=0;i<40000;i++){el.click();if(document.getElementById('prompt').textContent==='O-O'&&document.getElementById('sideTxt').textContent.indexOf('White')===0){break;}}"
+  },
+  {
+   "cap": 19,
+   "plus": 0.3,
+   "point": "#prompt"
+  },
+  {
+   "cap": 20,
+   "plus": 0.2,
+   "click": "#board [data-sq='e1']"
+  },
+  {
+   "cap": 20,
+   "plus": 1.3,
+   "click": "#board [data-sq='g1']"
+  },
+  {
+   "cap": 21,
+   "plus": 0.4,
+   "point": ".hud"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "scroll": ".key"
+  },
+  {
+   "cap": 24,
+   "plus": 0.0,
+   "point": ".key"
+  },
+  {
+   "cap": 25,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
