@@ -1,0 +1,189 @@
+{
+ "slug": "databases-sql",
+ "page": "/it/databases-sql/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/it/databases-sql/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "How do databases really work?",
+  "Let's find out with",
+  "a free interactive tool",
+  "for ages 14 to 16.",
+  "Tap a key word",
+  "to see it in the Students table.",
+  "A record is one row.",
+  "A field is one column.",
+  "The primary key is unique",
+  "for every record,",
+  "and a foreign key",
+  "links to another table.",
+  "Next, open the Query Builder.",
+  "Choose the parts",
+  "and watch the SQL change.",
+  "Pick the fields to SELECT,",
+  "filter with WHERE,",
+  "and sort with ORDER BY.",
+  "The results update instantly.",
+  "Then predict the result.",
+  "Read the query,",
+  "choose your answer,",
+  "and see what the database returns.",
+  "Finally, test yourself",
+  "with a 10-question quiz.",
+  "It's completely free,",
+  "with a printable practice pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  3,
+  11,
+  18,
+  22,
+  24,
+  26
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0.3,
+   "point": "#tShow"
+  },
+  {
+   "cap": 6,
+   "plus": 0.1,
+   "click": "#tShow button[data-h=\"record\"]"
+  },
+  {
+   "cap": 7,
+   "plus": 0.1,
+   "click": "#tShow button[data-h=\"field\"]"
+  },
+  {
+   "cap": 8,
+   "plus": 0.1,
+   "click": "#tShow button[data-h=\"pk\"]"
+  },
+  {
+   "cap": 10,
+   "plus": 0.2,
+   "click": "#tShow button[data-h=\"fk\"]"
+  },
+  {
+   "cap": 11,
+   "plus": 0.4,
+   "scroll": "#tForms"
+  },
+  {
+   "cap": 12,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 12,
+   "plus": 0.1,
+   "click": "#t-qb"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "scroll": "#qbSql"
+  },
+  {
+   "cap": 15,
+   "plus": 0.1,
+   "click": "#qbFields input[value=\"FirstName\"]"
+  },
+  {
+   "cap": 15,
+   "plus": 1.0,
+   "click": "#qbFields input[value=\"HousePoints\"]"
+  },
+  {
+   "cap": 16,
+   "plus": 0.2,
+   "click": "#qbV",
+   "js": "var s=document.getElementById('qbV');s.value='10B';s.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 17,
+   "plus": 0.2,
+   "click": "#qbDir",
+   "js": "var s=document.getElementById('qbDir');s.value='ASC';s.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "scroll": "#qbRes"
+  },
+  {
+   "cap": 19,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 19,
+   "plus": 0.1,
+   "click": "#t-pr"
+  },
+  {
+   "cap": 20,
+   "plus": 0.2,
+   "scroll": "#pChoices"
+  },
+  {
+   "cap": 21,
+   "plus": 0.3,
+   "click": "#pChoices button:nth-child(1)"
+  },
+  {
+   "cap": 22,
+   "plus": 0.3,
+   "scroll": "#pRes"
+  },
+  {
+   "cap": 23,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 23,
+   "plus": 0.1,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 23,
+   "plus": 1.0,
+   "scroll": "#qChoices"
+  },
+  {
+   "cap": 24,
+   "plus": 0.5,
+   "click": "#qChoices button:nth-child(1)"
+  },
+  {
+   "cap": 24,
+   "plus": 1.8,
+   "click": "#qNext"
+  },
+  {
+   "cap": 25,
+   "plus": 0.6,
+   "click": "#qChoices button:nth-child(2)"
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 27,
+   "plus": 0.4,
+   "click": "#t-tab"
+  },
+  {
+   "cap": 28,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
