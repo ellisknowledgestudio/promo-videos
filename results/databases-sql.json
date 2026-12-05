@@ -1,0 +1,155 @@
+{
+ "slug": "databases-sql",
+ "status": "ok",
+ "tag": "reel-databases-sql-20261205-184034",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-databases-sql-20261205-184034.mp4",
+ "job": "jobs/databases-sql.json",
+ "built": "2026-12-05T18:42:10.939969Z",
+ "captions": [
+  [
+   "How do databases really work?",
+   0.0,
+   1.846
+  ],
+  [
+   "Let's find out with",
+   2.659,
+   3.506
+  ],
+  [
+   "a free interactive tool",
+   3.541,
+   4.876
+  ],
+  [
+   "for ages 14 to 16.",
+   5.05,
+   6.85
+  ],
+  [
+   "Tap a key word",
+   7.953,
+   8.998
+  ],
+  [
+   "to see it in the Students table.",
+   9.067,
+   10.739
+  ],
+  [
+   "A record is one row.",
+   11.18,
+   12.69
+  ],
+  [
+   "A field is one column.",
+   13.131,
+   14.687
+  ],
+  [
+   "The primary key is unique",
+   15.197,
+   16.811
+  ],
+  [
+   "for every record,",
+   16.846,
+   17.786
+  ],
+  [
+   "and a foreign key",
+   18.03,
+   18.971
+  ],
+  [
+   "links to another table.",
+   19.087,
+   20.294
+  ],
+  [
+   "Next, open the Query Builder.",
+   21.374,
+   23.232
+  ],
+  [
+   "Choose the parts",
+   23.557,
+   24.346
+  ],
+  [
+   "and watch the SQL change.",
+   24.393,
+   26.018
+  ],
+  [
+   "Pick the fields to SELECT,",
+   26.401,
+   27.992
+  ],
+  [
+   "filter with WHERE,",
+   28.375,
+   29.478
+  ],
+  [
+   "and sort with ORDER BY.",
+   29.722,
+   31.242
+  ],
+  [
+   "The results update instantly.",
+   31.684,
+   33.564
+  ],
+  [
+   "Then predict the result.",
+   34.609,
+   36.083
+  ],
+  [
+   "Read the query,",
+   36.78,
+   37.639
+  ],
+  [
+   "choose your answer,",
+   37.813,
+   38.8
+  ],
+  [
+   "and see what the database returns.",
+   38.881,
+   40.843
+  ],
+  [
+   "Finally, test yourself",
+   41.981,
+   43.456
+  ],
+  [
+   "with a 10-question quiz.",
+   43.537,
+   45.081
+  ],
+  [
+   "It's completely free,",
+   47.066,
+   48.274
+  ],
+  [
+   "with a printable practice pack to match.",
+   48.39,
+   50.329
+  ],
+  [
+   "Visit Ellis Knowledge Studio",
+   51.525,
+   53.069
+  ],
+  [
+   "and start exploring.",
+   53.15,
+   54.52
+  ]
+ ]
+}
