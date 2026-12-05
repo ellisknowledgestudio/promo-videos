@@ -20,3 +20,4 @@ electricity/energy-bills
 electricity/resistor-colour-codes
 space/explorer
 science/plants
+it/databases-sql
