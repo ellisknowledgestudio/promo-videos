@@ -21,3 +21,4 @@ electricity/resistor-colour-codes
 space/explorer
 science/plants
 it/databases-sql
+electricity/ohms-law
