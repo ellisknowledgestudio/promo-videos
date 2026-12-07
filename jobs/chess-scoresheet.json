@@ -1,0 +1,180 @@
+{
+ "slug": "chess-scoresheet",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/scoresheet.html",
+ "url_text": "chess.ellisknowledgestudio.com/scoresheet.html",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Lost track of the moves",
+  "in your last league game?",
+  "Try this free",
+  "Printable Scoresheet.",
+  "Type in the event,",
+  "the round and the board,",
+  "then both players' names,",
+  "or leave them blank",
+  "to write by hand.",
+  "Everything appears",
+  "on the sheet as you type.",
+  "Choose forty moves,",
+  "sixty,",
+  "or ninety for a long game.",
+  "Then press print",
+  "for a clean A4 page.",
+  "There's space to circle the result",
+  "and for both players to sign.",
+  "Underneath, a quick guide",
+  "to writing your moves,",
+  "like knight to f3,",
+  "captures and castling,",
+  "plus good habits at the board.",
+  "Then play your game back",
+  "on the Analysis Board.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  1,
+  3,
+  8,
+  10,
+  13,
+  17,
+  22,
+  24
+ ],
+ "steps": [
+  {
+   "cap": 2,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 4,
+   "plus": 0.0,
+   "click": "#inEvent",
+   "js": "el.focus();var t='Winter Congress';var i=0;var iv=setInterval(function(){i++;el.value=t.slice(0,i);el.dispatchEvent(new Event('input'));if(i>=t.length){clearInterval(iv);}},55);"
+  },
+  {
+   "cap": 5,
+   "plus": 0.0,
+   "click": "#inRound",
+   "js": "el.focus();var t='3';var i=0;var iv=setInterval(function(){i++;el.value=t.slice(0,i);el.dispatchEvent(new Event('input'));if(i>=t.length){clearInterval(iv);}},55);"
+  },
+  {
+   "cap": 5,
+   "plus": 1.0,
+   "click": "#inBoard",
+   "js": "el.focus();var t='2';var i=0;var iv=setInterval(function(){i++;el.value=t.slice(0,i);el.dispatchEvent(new Event('input'));if(i>=t.length){clearInterval(iv);}},55);"
+  },
+  {
+   "cap": 6,
+   "plus": 0.0,
+   "click": "#inWhite",
+   "js": "el.focus();var t='Sam Carter';var i=0;var iv=setInterval(function(){i++;el.value=t.slice(0,i);el.dispatchEvent(new Event('input'));if(i>=t.length){clearInterval(iv);}},55);"
+  },
+  {
+   "cap": 6,
+   "plus": 1.1,
+   "click": "#inBlack",
+   "js": "el.focus();var t='Jo Bennett';var i=0;var iv=setInterval(function(){i++;el.value=t.slice(0,i);el.dispatchEvent(new Event('input'));if(i>=t.length){clearInterval(iv);}},55);"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "scroll": ".sh-fields"
+  },
+  {
+   "cap": 9,
+   "plus": 0.5,
+   "point": ".sh-fields"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "click": "button[data-moves='40']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.1,
+   "click": "button[data-moves='60']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "click": "button[data-moves='90']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "point": "#printBtn"
+  },
+  {
+   "cap": 15,
+   "plus": 0.2,
+   "scroll": "#cols"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "scroll": ".sh-foot"
+  },
+  {
+   "cap": 16,
+   "plus": 0.6,
+   "point": ".sh-foot .res"
+  },
+  {
+   "cap": 17,
+   "plus": 0.3,
+   "point": ".sh-foot .f"
+  },
+  {
+   "cap": 18,
+   "plus": 0.0,
+   "scroll": ".info > div:nth-child(1)"
+  },
+  {
+   "cap": 19,
+   "plus": 0.2,
+   "point": ".info > div:nth-child(1) li"
+  },
+  {
+   "cap": 22,
+   "plus": 0.0,
+   "scroll": ".info > div:nth-child(2)"
+  },
+  {
+   "cap": 22,
+   "plus": 0.6,
+   "point": ".info > div:nth-child(2) li"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "scroll": ".info > div:nth-child(3)"
+  },
+  {
+   "cap": 24,
+   "plus": 0.0,
+   "point": ".info a[href='analysis-board.html']"
+  },
+  {
+   "cap": 25,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 27,
+   "plus": 0.5,
+   "hide": true
+  }
+ ]
+}
