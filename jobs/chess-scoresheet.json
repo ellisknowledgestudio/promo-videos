@@ -103,7 +103,7 @@
   },
   {
    "cap": 13,
-   "plus": 0.3,
+   "plus": 0.5,
    "click": "button[data-moves='90']"
   },
   {
