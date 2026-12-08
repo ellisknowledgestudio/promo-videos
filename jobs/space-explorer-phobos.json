@@ -1,0 +1,108 @@
+{
+ "slug": "space-explorer-phobos",
+ "page": "/space/explorer/?body=phobos",
+ "url_text": "https://classroom.ellisknowledgestudio.com/space/explorer/?body=phobos",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "How long would it take",
+  "to fly from Mars to Phobos?",
+  "Let's find out with",
+  "the free Space Explorer",
+  "for ages 7 to 14.",
+  "Here's Phobos,",
+  "a lumpy little moon shaped like a potato.",
+  "Pick a speed.",
+  "At Apollo 10 speed,",
+  "the trip from Mars takes",
+  "just 14 minutes!",
+  "Let's hop back to Mars",
+  "and fly out to Phobos.",
+  "Open the fact file.",
+  "Phobos is only about 22 kilometres wide.",
+  "Its gravity is so weak,",
+  "someone weighing 68 kilos on Earth",
+  "would weigh about 68 grams!",
+  "Now dive in!",
+  "There's no air at all,",
+  "so the sky is always black.",
+  "We fall towards Stickney,",
+  "a giant crater 9 kilometres wide,",
+  "nearly half as wide as the whole moon!",
+  "It's completely free,",
+  "with a printable pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  1,
+  4,
+  6,
+  10,
+  12,
+  17,
+  23,
+  25
+ ],
+ "steps": [
+  {
+   "cap": 7,
+   "plus": -0.4,
+   "scroll": "#sx-speed"
+  },
+  {
+   "cap": 7,
+   "plus": 0.3,
+   "point": "#sx-speed"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Back to Mars/.test(x.textContent)})[0];if(b&&(true)){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 12,
+   "plus": 0.0,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Visit Phobos/.test(x.textContent)})[0];if(b&&(/Mars/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 13,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Fact file/.test(x.textContent)})[0];if(b&&(/Phobos/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 14,
+   "plus": 0.0,
+   "scroll": "[data-sx='facts']"
+  },
+  {
+   "cap": 15,
+   "plus": 0.0,
+   "scroll": "[data-sx='facts']"
+  },
+  {
+   "cap": 18,
+   "plus": -0.8,
+   "scrollTop": true
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Dive in/.test(x.textContent)})[0];if(b&&(/Phobos/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 24,
+   "plus": 0.3,
+   "click": ".sx-route button:last-child",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Back to orbit/.test(x.textContent)})[0];if(b&&(true)){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
