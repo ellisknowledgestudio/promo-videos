@@ -1,0 +1,114 @@
+{
+ "slug": "space-explorer-mars",
+ "page": "/space/explorer/?body=mars",
+ "url_text": "https://classroom.ellisknowledgestudio.com/space/explorer/?body=mars",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "How long would it take",
+  "to fly to Mars?",
+  "Let's find out with",
+  "the free Space Explorer",
+  "for ages 7 to 14.",
+  "Here's Mars, the Red Planet,",
+  "a cold, dry desert of rusty rock.",
+  "Pick a speed.",
+  "At Apollo 10 speed,",
+  "the trip from Earth takes 81 days.",
+  "At light speed,",
+  "it's just 4 minutes 22 seconds!",
+  "Let's hop back to Earth",
+  "and fly out to Mars.",
+  "Open the fact file.",
+  "Mars is about half as wide as Earth.",
+  "Its volcano, Olympus Mons,",
+  "is about 40 kilometres tall!",
+  "Now dive in!",
+  "The air is very thin,",
+  "mostly carbon dioxide,",
+  "with red dust that turns the sky pinkish-red.",
+  "We land in Jezero Crater,",
+  "where the Perseverance rover",
+  "landed in 2021.",
+  "It's completely free,",
+  "with a printable pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  1,
+  4,
+  11,
+  13,
+  17,
+  24,
+  26
+ ],
+ "steps": [
+  {
+   "cap": 7,
+   "plus": -0.4,
+   "scroll": "#sx-speed"
+  },
+  {
+   "cap": 7,
+   "plus": 0.3,
+   "point": "#sx-speed"
+  },
+  {
+   "cap": 10,
+   "plus": 0.3,
+   "click": "#sx-speed",
+   "js": "var h=document.getElementById('sx-speed'); h.value=7; h.dispatchEvent(new Event('input',{bubbles:true}));"
+  },
+  {
+   "cap": 12,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Towards the Sun: Earth/.test(x.textContent)})[0];if(b&&(true)){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 13,
+   "plus": 0.0,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Away from the Sun: Mars/.test(x.textContent)})[0];if(b&&(/Earth/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Fact file/.test(x.textContent)})[0];if(b&&(/Mars/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 15,
+   "plus": 0.0,
+   "scroll": "[data-sx='facts']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "scroll": "[data-sx='facts']"
+  },
+  {
+   "cap": 18,
+   "plus": -0.8,
+   "scrollTop": true
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Dive in/.test(x.textContent)})[0];if(b&&(/Mars/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 25,
+   "plus": 0.3,
+   "click": ".sx-route button:last-child",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Back to orbit/.test(x.textContent)})[0];if(b&&(true)){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
