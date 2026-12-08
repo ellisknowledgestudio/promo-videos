@@ -1,0 +1,198 @@
+{
+ "slug": "seasons",
+ "page": "/space/seasons/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/space/seasons/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Why do we have seasons?",
+  "Let's find out with",
+  "a free interactive tool",
+  "for ages 7 to 11.",
+  "Move the slider",
+  "to send the Earth",
+  "round the Sun,",
+  "one month at a time.",
+  "Watch the season change",
+  "from winter to spring,",
+  "summer and autumn.",
+  "The red line is the Earth's axis.",
+  "It always leans the same way.",
+  "See the tilt, the midday Sun",
+  "and the hours of daylight.",
+  "Switch to the south",
+  "and the seasons flip.",
+  "Summer in Australia",
+  "is winter in the UK.",
+  "The half that leans",
+  "towards the Sun",
+  "gets more direct sunlight",
+  "and longer days.",
+  "It's not about distance.",
+  "Then test yourself with",
+  "a 10-question Seasons Quiz.",
+  "It's completely free,",
+  "with a printable practice pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  3,
+  7,
+  10,
+  14,
+  18,
+  23,
+  25,
+  27
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": -0.5,
+   "scroll": "#month"
+  },
+  {
+   "cap": 4,
+   "plus": 0.4,
+   "click": "#month",
+   "js": "var h=document.getElementById('month'); h.value=1; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 5,
+   "plus": 0.2,
+   "click": "#month",
+   "js": "var h=document.getElementById('month'); h.value=2; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 7,
+   "plus": 0.0,
+   "click": "#month",
+   "js": "var h=document.getElementById('month'); h.value=3; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 9,
+   "plus": 0.6,
+   "click": "#month",
+   "js": "var h=document.getElementById('month'); h.value=4; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "click": "#month",
+   "js": "var h=document.getElementById('month'); h.value=6; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 10,
+   "plus": 0.9,
+   "click": "#month",
+   "js": "var h=document.getElementById('month'); h.value=9; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 11,
+   "plus": -0.2,
+   "scroll": "#orbit"
+  },
+  {
+   "cap": 11,
+   "plus": 0.3,
+   "point": "#orbit"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "click": "#month",
+   "js": "var h=document.getElementById('month'); h.value=11; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 13,
+   "plus": -0.4,
+   "scroll": ".facts"
+  },
+  {
+   "cap": 13,
+   "plus": 0.2,
+   "point": "#fTilt"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "point": "#fDay"
+  },
+  {
+   "cap": 15,
+   "plus": -0.5,
+   "scroll": "#orbit"
+  },
+  {
+   "cap": 15,
+   "plus": 0.2,
+   "click": "#hS"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "click": "#month",
+   "js": "var h=document.getElementById('month'); h.value=0; h.dispatchEvent(new Event('input',{bubbles:true})); h.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 17,
+   "plus": 0.9,
+   "point": "#seasonName"
+  },
+  {
+   "cap": 18,
+   "plus": 0.3,
+   "point": "#fOther"
+  },
+  {
+   "cap": 19,
+   "plus": -0.3,
+   "scroll": ".tip"
+  },
+  {
+   "cap": 19,
+   "plus": 0.5,
+   "point": ".tip"
+  },
+  {
+   "cap": 24,
+   "plus": -0.5,
+   "scrollTop": true
+  },
+  {
+   "cap": 24,
+   "plus": 0.2,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 25,
+   "plus": 0.3,
+   "click": "#qChoices button:nth-child(1)"
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "click": "#qNext"
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "click": "#qChoices button:nth-child(2)"
+  },
+  {
+   "cap": 28,
+   "plus": -0.5,
+   "scrollTop": true
+  },
+  {
+   "cap": 28,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 29,
+   "plus": 0.5,
+   "hide": true
+  }
+ ]
+}
