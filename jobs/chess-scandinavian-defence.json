@@ -1,0 +1,146 @@
+{
+ "slug": "chess-scandinavian-defence",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/openings/scandinavian-defence/",
+ "url_text": "chess.ellisknowledgestudio.com/openings/scandinavian-defence/",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "Want a simple answer to e4?",
+  "Try this free",
+  "Scandinavian Defence opening guide.",
+  "Learn the key ideas,",
+  "typical plans",
+  "and pawn structures.",
+  "Then drill six lines",
+  "in the line trainer:",
+  "the queen a5 main line,",
+  "the modern queen d6",
+  "and a fast-development line",
+  "against an early d4.",
+  "Train to move eight,",
+  "or play the full line.",
+  "Play Black's moves yourself.",
+  "Pawn to d5,",
+  "queen takes d5,",
+  "and White replies instantly.",
+  "Now queen to a5,",
+  "safe from the knights.",
+  "Stuck? Get a hint.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "Your queen is attacked.",
+  "Queen to a5.",
+  "Correct!",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  5,
+  11,
+  13,
+  17,
+  19,
+  20,
+  25
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#overview"
+  },
+  {
+   "cap": 6,
+   "plus": 0.0,
+   "scroll": "#trainer"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "click": "#linePicker li:nth-child(1) button"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(3) button"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(6) button"
+  },
+  {
+   "cap": 12,
+   "plus": 0.0,
+   "point": "#stagePicker"
+  },
+  {
+   "cap": 14,
+   "plus": 0.0,
+   "point": "#trainBoard"
+  },
+  {
+   "cap": 15,
+   "plus": -0.4,
+   "click": "#trainBoard [data-sq='d7']"
+  },
+  {
+   "cap": 15,
+   "plus": 0.2,
+   "click": "#trainBoard [data-sq='d5']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='d8']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='d5']"
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "click": "#trainBoard [data-sq='d5']"
+  },
+  {
+   "cap": 18,
+   "plus": 0.7,
+   "click": "#trainBoard [data-sq='a5']"
+  },
+  {
+   "cap": 20,
+   "plus": 0.5,
+   "click": "#hintBtn"
+  },
+  {
+   "cap": 21,
+   "plus": 0.0,
+   "scroll": "#quiz"
+  },
+  {
+   "cap": 24,
+   "plus": 0.0,
+   "click": "#quizBoard [data-sq='d5']"
+  },
+  {
+   "cap": 24,
+   "plus": 0.6,
+   "click": "#quizBoard [data-sq='a5']"
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "scrollTop": true
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
