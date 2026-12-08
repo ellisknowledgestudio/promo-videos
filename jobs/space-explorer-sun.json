@@ -1,0 +1,114 @@
+{
+ "slug": "space-explorer-sun",
+ "page": "/space/explorer/?body=sun",
+ "url_text": "https://classroom.ellisknowledgestudio.com/space/explorer/?body=sun",
+ "voice_id": "VsQmyFHffusQDewmHB5v",
+ "captions": [
+  "How long would it take",
+  "to fly to the Sun?",
+  "Let's find out with",
+  "the free Space Explorer",
+  "for ages 7 to 14.",
+  "Here's the Sun,",
+  "a huge, glowing ball of super-hot gas.",
+  "Pick a speed.",
+  "At Apollo 10 speed,",
+  "the trip from Mercury takes 60 days.",
+  "At light speed,",
+  "it's just 3 minutes 13 seconds!",
+  "Let's hop out to Mercury",
+  "and fly back to the Sun.",
+  "Open the fact file.",
+  "The Sun is about 109 Earths across.",
+  "Its glowing surface is about 5,500 degrees Celsius,",
+  "and its centre is over 15 million!",
+  "Now dive in!",
+  "There's no solid ground,",
+  "the gas just gets thicker and hotter.",
+  "We fall through the chromosphere",
+  "down to the photosphere,",
+  "the glowing layer we see from Earth.",
+  "Its light lights up our daytime sky.",
+  "It's completely free,",
+  "with a printable pack to match.",
+  "Visit Ellis Knowledge Studio",
+  "and start exploring."
+ ],
+ "pauses": [
+  1,
+  4,
+  11,
+  13,
+  17,
+  24,
+  26
+ ],
+ "steps": [
+  {
+   "cap": 7,
+   "plus": -0.4,
+   "scroll": "#sx-speed"
+  },
+  {
+   "cap": 7,
+   "plus": 0.3,
+   "point": "#sx-speed"
+  },
+  {
+   "cap": 10,
+   "plus": 0.3,
+   "click": "#sx-speed",
+   "js": "var h=document.getElementById('sx-speed'); h.value=7; h.dispatchEvent(new Event('input',{bubbles:true}));"
+  },
+  {
+   "cap": 12,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Away from the Sun: Mercury/.test(x.textContent)})[0];if(b&&(true)){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 13,
+   "plus": 0.0,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Towards the Sun: the Sun/.test(x.textContent)})[0];if(b&&(/Mercury/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Fact file/.test(x.textContent)})[0];if(b&&(/The Sun/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 15,
+   "plus": 0.0,
+   "scroll": "[data-sx='facts']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "scroll": "[data-sx='facts']"
+  },
+  {
+   "cap": 18,
+   "plus": -0.8,
+   "scrollTop": true
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "click": ".sx-route",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Dive in/.test(x.textContent)})[0];if(b&&(/The Sun/.test(document.querySelector('[data-sx=place]').textContent))){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 25,
+   "plus": 0.3,
+   "click": ".sx-route button:last-child",
+   "js": "(function f(n){var b=[].slice.call(document.querySelectorAll('.sx-route button')).filter(function(x){return /Back to orbit/.test(x.textContent)})[0];if(b&&(true)){b.click();}else if(n<150){setTimeout(function(){f(n+1)},100);}})(0);"
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
