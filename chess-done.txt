@@ -14,3 +14,4 @@ chess-clock.html
 knights-tour.html
 notation-trainer.html
 capture-counter.html
+openings/scandinavian-defence/
