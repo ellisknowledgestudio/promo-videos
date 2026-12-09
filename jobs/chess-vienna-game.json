@@ -1,0 +1,159 @@
+{
+ "slug": "chess-vienna-game",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/openings/vienna-game/",
+ "url_text": "chess.ellisknowledgestudio.com/openings/vienna-game/",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "captions": [
+  "Want an attacking game with White?",
+  "Try this free",
+  "Vienna Game opening guide.",
+  "Learn the key ideas",
+  "and typical plans.",
+  "Then drill three lines",
+  "in the line trainer:",
+  "the Vienna Gambit main line,",
+  "the gambit accepted,",
+  "and a line against knight to c6.",
+  "Play White's moves yourself.",
+  "Pawn to e4,",
+  "knight to c3,",
+  "then the gambit: pawn to f4.",
+  "Black replies after every move.",
+  "Stuck? Get a hint.",
+  "Then spot the trap:",
+  "queen to g4,",
+  "and the natural queen to f6",
+  "loses to knight to d5.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "Black has played knight to f6.",
+  "Pawn to f4.",
+  "Correct!",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  4,
+  9,
+  14,
+  15,
+  19,
+  24
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#overview"
+  },
+  {
+   "cap": 5,
+   "plus": 0.0,
+   "scroll": "#trainer"
+  },
+  {
+   "cap": 7,
+   "plus": 0.0,
+   "click": "#linePicker li:nth-child(1) button"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(2) button"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(3) button"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "point": "#trainBoard"
+  },
+  {
+   "cap": 11,
+   "plus": -0.4,
+   "click": "#trainBoard [data-sq='e2']"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "click": "#trainBoard [data-sq='e4']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='b1']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='c3']"
+  },
+  {
+   "cap": 13,
+   "plus": 1.0,
+   "click": "#trainBoard [data-sq='f2']"
+  },
+  {
+   "cap": 13,
+   "plus": 1.5,
+   "click": "#trainBoard [data-sq='f4']"
+  },
+  {
+   "cap": 15,
+   "plus": 0.5,
+   "click": "#hintBtn"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "scroll": "#traps"
+  },
+  {
+   "cap": 16,
+   "plus": 0.7,
+   "click": "#trapList .trap button"
+  },
+  {
+   "cap": 18,
+   "plus": 0.3,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 19,
+   "plus": 0.5,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 20,
+   "plus": 0.0,
+   "scroll": "#quiz"
+  },
+  {
+   "cap": 23,
+   "plus": -0.3,
+   "click": "#quizBoard [data-sq='f2']"
+  },
+  {
+   "cap": 23,
+   "plus": 0.3,
+   "click": "#quizBoard [data-sq='f4']"
+  },
+  {
+   "cap": 25,
+   "plus": 0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
