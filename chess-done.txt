@@ -16,3 +16,4 @@ notation-trainer.html
 capture-counter.html
 openings/scandinavian-defence/
 openings/vienna-game/
+openings/petroff-defence/
