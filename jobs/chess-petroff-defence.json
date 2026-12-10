@@ -1,0 +1,187 @@
+{
+ "slug": "chess-petroff-defence",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/openings/petroff-defence/",
+ "url_text": "chess.ellisknowledgestudio.com/openings/petroff-defence/",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "captions": [
+  "Want a reliable reply to e4?",
+  "Try this free",
+  "Petroff Defence opening guide.",
+  "Learn the key ideas",
+  "and typical plans.",
+  "Then drill three lines",
+  "in the line trainer:",
+  "the classical main line,",
+  "the modern knight to c3,",
+  "and the Steinitz with pawn to d4.",
+  "Play Black's moves yourself.",
+  "Pawn to e5,",
+  "knight to f6,",
+  "then pawn to d6 first,",
+  "before taking on e4.",
+  "White replies after every move.",
+  "Stuck? Get a hint.",
+  "Then spot the trap:",
+  "taking on e4 too soon",
+  "runs into queen to e2.",
+  "Retreat the knight,",
+  "and knight to c6, check,",
+  "wins your queen.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "White has taken on e5.",
+  "Pawn to d6.",
+  "Correct!",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  4,
+  9,
+  14,
+  16,
+  22,
+  27
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#overview"
+  },
+  {
+   "cap": 5,
+   "plus": 0.0,
+   "scroll": "#trainer"
+  },
+  {
+   "cap": 7,
+   "plus": 0.0,
+   "click": "#linePicker li:nth-child(1) button"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(2) button"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(3) button"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "point": "#trainBoard"
+  },
+  {
+   "cap": 11,
+   "plus": -0.4,
+   "click": "#trainBoard [data-sq='e7']"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "click": "#trainBoard [data-sq='e5']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='g8']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='f6']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='d7']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='d6']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='f6']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='e4']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.5,
+   "click": "#hintBtn"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "scroll": "#traps"
+  },
+  {
+   "cap": 17,
+   "plus": 0.7,
+   "click": "#trapList .trap button"
+  },
+  {
+   "cap": 19,
+   "plus": 0.3,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 20,
+   "plus": 0.3,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 21,
+   "plus": 0.3,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 22,
+   "plus": 0.2,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 22,
+   "plus": 0.9,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "scroll": "#quiz"
+  },
+  {
+   "cap": 26,
+   "plus": -0.3,
+   "click": "#quizBoard [data-sq='d7']"
+  },
+  {
+   "cap": 26,
+   "plus": 0.3,
+   "click": "#quizBoard [data-sq='d6']"
+  },
+  {
+   "cap": 28,
+   "plus": 0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 29,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
