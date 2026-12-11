@@ -1,0 +1,164 @@
+{
+ "slug": "chess-nimzo-indian-defence",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/openings/nimzo-indian-defence/",
+ "url_text": "chess.ellisknowledgestudio.com/openings/nimzo-indian-defence/",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "captions": [
+  "Want a trusted answer to d4?",
+  "Try this free",
+  "Nimzo-Indian Defence opening guide.",
+  "Learn the key ideas",
+  "and typical plans.",
+  "Then drill three lines",
+  "in the line trainer:",
+  "the Rubinstein main line,",
+  "the Classical with queen to c2,",
+  "and the Sämisch with pawn to a3.",
+  "Play Black's moves yourself.",
+  "Knight to f6,",
+  "pawn to e6,",
+  "then bishop to b4,",
+  "pinning the knight.",
+  "Castle next.",
+  "White replies after every move.",
+  "Stuck? Get a hint.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "White is ready for pawn to e4.",
+  "Bishop to b4.",
+  "Correct!",
+  "Next, White attacks the bishop.",
+  "Take the knight on c3.",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  4,
+  9,
+  14,
+  17,
+  22,
+  24
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0,
+   "scroll": "#overview"
+  },
+  {
+   "cap": 5,
+   "plus": 0,
+   "scroll": "#trainer"
+  },
+  {
+   "cap": 7,
+   "plus": 0,
+   "click": "#linePicker li:nth-child(1) button"
+  },
+  {
+   "cap": 8,
+   "plus": 0,
+   "point": "#linePicker li:nth-child(2) button"
+  },
+  {
+   "cap": 9,
+   "plus": 0,
+   "point": "#linePicker li:nth-child(3) button"
+  },
+  {
+   "cap": 10,
+   "plus": 0,
+   "point": "#trainBoard"
+  },
+  {
+   "cap": 11,
+   "plus": -0.4,
+   "click": "#trainBoard [data-sq='g8']"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "click": "#trainBoard [data-sq='f6']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='e7']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='e6']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='f8']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='b4']"
+  },
+  {
+   "cap": 15,
+   "plus": 0.0,
+   "click": "#trainBoard [data-sq='e8']"
+  },
+  {
+   "cap": 15,
+   "plus": 0.5,
+   "click": "#trainBoard [data-sq='g8']"
+  },
+  {
+   "cap": 17,
+   "plus": 0.5,
+   "click": "#hintBtn"
+  },
+  {
+   "cap": 18,
+   "plus": 0,
+   "scroll": "#quiz"
+  },
+  {
+   "cap": 21,
+   "plus": -0.3,
+   "click": "#quizBoard [data-sq='f8']"
+  },
+  {
+   "cap": 21,
+   "plus": 0.3,
+   "click": "#quizBoard [data-sq='b4']"
+  },
+  {
+   "cap": 23,
+   "plus": -0.2,
+   "click": "#quizNext"
+  },
+  {
+   "cap": 24,
+   "plus": 0.2,
+   "click": "#quizBoard [data-sq='b4']"
+  },
+  {
+   "cap": 24,
+   "plus": 0.8,
+   "click": "#quizBoard [data-sq='c3']"
+  },
+  {
+   "cap": 25,
+   "plus": 0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
