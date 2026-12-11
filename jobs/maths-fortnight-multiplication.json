@@ -1,0 +1,161 @@
+{
+ "slug": "maths-fortnight-multiplication",
+ "page": "/math/column-arithmetic/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/math/column-arithmetic/",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "captions": [
+  "Long multiplication",
+  "doesn't have to be scary.",
+  "Try it free with the",
+  "Column Working-Out Pad.",
+  "Pick Multiplication.",
+  "Choose a two-digit multiplier,",
+  "and press New problem.",
+  "You get a row",
+  "for every step.",
+  "Or type in your own sum.",
+  "Carry the four,",
+  "write the answer,",
+  "and check it.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "Want more practice?",
+  "Grab the printable worksheets:",
+  "64 levelled problems",
+  "with a full answer key.",
+  "The tool is completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start practising."
+ ],
+ "pauses": [
+  1,
+  3,
+  6,
+  8,
+  12,
+  14,
+  18,
+  19
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0,
+   "click": ".tab-btn[data-op='mul']"
+  },
+  {
+   "cap": 5,
+   "plus": 0.6,
+   "click": "#mul-mr",
+   "js": "el.value='2'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 6,
+   "plus": 0.4,
+   "click": "#nextBtn"
+  },
+  {
+   "cap": 7,
+   "plus": 0.2,
+   "scroll": "#problemArea"
+  },
+  {
+   "cap": 7,
+   "plus": 0.5,
+   "point": "#problemArea"
+  },
+  {
+   "click": "#customSumPanel summary",
+   "js": "document.getElementById('customSumPanel').open=true;",
+   "cap": 9,
+   "plus": -0.4
+  },
+  {
+   "cap": 9,
+   "plus": 0.4,
+   "click": "#customMulA",
+   "js": "el.value='47'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 9,
+   "plus": 1.0,
+   "click": "#customMulB",
+   "js": "el.value='6'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 9,
+   "plus": 1.6,
+   "click": "#useCustomMulBtn",
+   "js": "el.click(); document.querySelectorAll('#problemArea input.input-cell').forEach(function(c,i){c.setAttribute('data-k',i);});"
+  },
+  {
+   "cap": 10,
+   "plus": 0.3,
+   "click": "[data-k='0']",
+   "js": "el.value='4'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 11,
+   "plus": 0.0,
+   "click": "[data-k='2']",
+   "js": "el.value='2'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 11,
+   "plus": 0.4,
+   "click": "[data-k='3']",
+   "js": "el.value='8'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 11,
+   "plus": 0.8,
+   "click": "[data-k='4']",
+   "js": "el.value='2'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 12,
+   "plus": 0.2,
+   "click": "#checkBtn"
+  },
+  {
+   "cap": 13,
+   "plus": 0.4,
+   "click": "#startTestBtn"
+  },
+  {
+   "cap": 14,
+   "plus": 0.3,
+   "point": "#problemArea"
+  },
+  {
+   "cap": 16,
+   "plus": -0.3,
+   "scroll": "#packCta"
+  },
+  {
+   "cap": 16,
+   "plus": 0.4,
+   "point": "#packCta h2"
+  },
+  {
+   "cap": 17,
+   "plus": 0.2,
+   "point": "#packCta .btn"
+  },
+  {
+   "cap": 19,
+   "plus": -0.3,
+   "scrollTop": true
+  },
+  {
+   "cap": 20,
+   "plus": 0.2,
+   "point": "h1"
+  },
+  {
+   "cap": 21,
+   "plus": 0.6,
+   "hide": true
+  }
+ ]
+}

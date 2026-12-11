@@ -1,0 +1,184 @@
+{
+ "slug": "maths-fortnight-add-sub",
+ "page": "/math/column-arithmetic/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/math/column-arithmetic/",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "captions": [
+  "Column addition and subtraction,",
+  "step by step.",
+  "Try it free with the",
+  "Column Working-Out Pad.",
+  "Pick Addition,",
+  "type in your own sum,",
+  "and press Use this sum.",
+  "Fill in the carries,",
+  "then the answer,",
+  "and check it.",
+  "Every digit gets marked.",
+  "Now subtraction.",
+  "Same idea,",
+  "with borrows when you need them.",
+  "Want more practice?",
+  "Grab the printable worksheets:",
+  "64 levelled problems",
+  "with a full answer key.",
+  "The tool is completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start practising."
+ ],
+ "pauses": [
+  1,
+  3,
+  6,
+  10,
+  13,
+  17,
+  18
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0,
+   "click": ".tab-btn[data-op='add']"
+  },
+  {
+   "click": "#customSumPanel summary",
+   "js": "document.getElementById('customSumPanel').open=true;",
+   "cap": 5,
+   "plus": -0.3
+  },
+  {
+   "cap": 5,
+   "plus": 0.5,
+   "click": "#customAddList input:nth-of-type(1)",
+   "js": "el.value='4786'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 5,
+   "plus": 1.3,
+   "click": "#customAddList input:nth-of-type(2)",
+   "js": "el.value='2569'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 6,
+   "plus": 0.5,
+   "click": "#useCustomAddBtn",
+   "js": "el.click(); document.querySelectorAll('#problemArea input.input-cell').forEach(function(c,i){c.setAttribute('data-k',i);});"
+  },
+  {
+   "cap": 7,
+   "plus": 0.1,
+   "click": "[data-k='0']",
+   "js": "el.value='1'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 7,
+   "plus": 0.55,
+   "click": "[data-k='1']",
+   "js": "el.value='1'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 7,
+   "plus": 1.0,
+   "click": "[data-k='2']",
+   "js": "el.value='1'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "click": "[data-k='4']",
+   "js": "el.value='7'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 8,
+   "plus": 0.4,
+   "click": "[data-k='5']",
+   "js": "el.value='3'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 8,
+   "plus": 0.8,
+   "click": "[data-k='6']",
+   "js": "el.value='5'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 8,
+   "plus": 1.2000000000000002,
+   "click": "[data-k='7']",
+   "js": "el.value='5'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 9,
+   "plus": 0.3,
+   "click": "#checkBtn"
+  },
+  {
+   "cap": 10,
+   "plus": 0.3,
+   "point": "#feedback"
+  },
+  {
+   "cap": 11,
+   "plus": 0.1,
+   "click": ".tab-btn[data-op='sub']"
+  },
+  {
+   "cap": 11,
+   "plus": 0.9,
+   "click": "#customSubTop",
+   "js": "document.getElementById('customSumPanel').open=true;el.value='8734'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 12,
+   "plus": 0.1,
+   "click": "#customSubBottom",
+   "js": "el.value='2512'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "click": "#useCustomSubBtn",
+   "js": "el.click(); var d='6222'; setTimeout(function(){var c=[].slice.call(document.querySelectorAll('#problemArea input.input-cell')).slice(-4); d.split('').forEach(function(v,i){setTimeout(function(){c[i].value=v; c[i].dispatchEvent(new Event('input',{bubbles:true}));},i*380);}); setTimeout(function(){document.getElementById('checkBtn').click();},4*380+500);},300);"
+  },
+  {
+   "cap": 13,
+   "plus": 1.3,
+   "point": "#problemArea"
+  },
+  {
+   "cap": 14,
+   "plus": 0.6,
+   "point": "#feedback"
+  },
+  {
+   "cap": 15,
+   "plus": -0.3,
+   "scroll": "#packCta"
+  },
+  {
+   "cap": 15,
+   "plus": 0.4,
+   "point": "#packCta h2"
+  },
+  {
+   "cap": 16,
+   "plus": 0.2,
+   "point": "#packCta .btn"
+  },
+  {
+   "cap": 18,
+   "plus": -0.3,
+   "scrollTop": true
+  },
+  {
+   "cap": 19,
+   "plus": 0.2,
+   "point": "h1"
+  },
+  {
+   "cap": 20,
+   "plus": 0.6,
+   "hide": true
+  }
+ ]
+}

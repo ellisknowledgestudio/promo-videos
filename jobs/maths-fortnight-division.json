@@ -1,0 +1,149 @@
+{
+ "slug": "maths-fortnight-division",
+ "page": "/math/column-arithmetic/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/math/column-arithmetic/",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "captions": [
+  "Long division,",
+  "the bus stop way.",
+  "Try it free with the",
+  "Column Working-Out Pad.",
+  "Pick Division,",
+  "type in your own sum,",
+  "and press Use this sum.",
+  "How many fours in eight? Two.",
+  "In five? One, remainder one.",
+  "In twelve? Three.",
+  "Check it,",
+  "and every digit is marked.",
+  "Turn on remainders",
+  "for a harder challenge.",
+  "Or print a worksheet",
+  "for the whole class.",
+  "Want more practice?",
+  "Grab the printable worksheets:",
+  "64 levelled problems",
+  "with a full answer key.",
+  "The tool is completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start practising."
+ ],
+ "pauses": [
+  1,
+  3,
+  6,
+  7,
+  8,
+  9,
+  11,
+  13,
+  15,
+  19,
+  20
+ ],
+ "steps": [
+  {
+   "cap": 4,
+   "plus": 0,
+   "click": ".tab-btn[data-op='div']"
+  },
+  {
+   "click": "#customSumPanel summary",
+   "js": "document.getElementById('customSumPanel').open=true;",
+   "cap": 5,
+   "plus": -0.3
+  },
+  {
+   "cap": 5,
+   "plus": 0.5,
+   "click": "#customDivA",
+   "js": "el.value='852'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 5,
+   "plus": 1.2,
+   "click": "#customDivB",
+   "js": "el.value='4'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 6,
+   "plus": 0.5,
+   "click": "#useCustomDivBtn",
+   "js": "el.click(); document.querySelectorAll('#problemArea input.input-cell').forEach(function(c,i){c.setAttribute('data-k',i);});"
+  },
+  {
+   "cap": 7,
+   "plus": 1.4,
+   "click": "[data-k='0']",
+   "js": "el.value='2'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 8,
+   "plus": 1.3,
+   "click": "[data-k='1']",
+   "js": "el.value='1'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 9,
+   "plus": 0.9,
+   "click": "[data-k='2']",
+   "js": "el.value='3'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 10,
+   "plus": 0.1,
+   "click": "#checkBtn"
+  },
+  {
+   "cap": 11,
+   "plus": 0.3,
+   "point": "#feedback"
+  },
+  {
+   "cap": 12,
+   "plus": 0.2,
+   "click": "#div-exact",
+   "js": "el.value='rem'; el.dispatchEvent(new Event('input',{bubbles:true})); el.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 13,
+   "plus": 0.5,
+   "click": "#nextBtn"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "point": "#printBtn"
+  },
+  {
+   "cap": 17,
+   "plus": -0.3,
+   "scroll": "#packCta"
+  },
+  {
+   "cap": 17,
+   "plus": 0.4,
+   "point": "#packCta h2"
+  },
+  {
+   "cap": 18,
+   "plus": 0.2,
+   "point": "#packCta .btn"
+  },
+  {
+   "cap": 20,
+   "plus": -0.3,
+   "scrollTop": true
+  },
+  {
+   "cap": 21,
+   "plus": 0.2,
+   "point": "h1"
+  },
+  {
+   "cap": 22,
+   "plus": 0.6,
+   "hide": true
+  }
+ ]
+}
