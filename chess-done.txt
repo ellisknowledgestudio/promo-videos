@@ -18,3 +18,4 @@ openings/scandinavian-defence/
 openings/vienna-game/
 openings/petroff-defence/
 openings/nimzo-indian-defence/
+openings/catalan-opening/
