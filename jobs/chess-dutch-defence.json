@@ -1,0 +1,200 @@
+{
+ "slug": "chess-dutch-defence",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/openings/dutch-defence/",
+ "url_text": "chess.ellisknowledgestudio.com/openings/dutch-defence/",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "captions": [
+  "Want a fighting reply to d4?",
+  "Try this free",
+  "Dutch Defence opening guide.",
+  "Learn the key ideas",
+  "and typical plans.",
+  "Then drill four lines",
+  "in the line trainer:",
+  "the Leningrad main line,",
+  "the Staunton Gambit,",
+  "and two tricky second moves.",
+  "Play Black's moves yourself.",
+  "Pawn to f5,",
+  "knight to f6,",
+  "pawn to g6,",
+  "and bishop to g7.",
+  "White replies after every move.",
+  "Stuck? Get a hint.",
+  "Then spot the trap:",
+  "chasing the bishop looks strong,",
+  "but White sacrifices the queen,",
+  "and bishop to g6 is checkmate.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "White plays bishop to g5.",
+  "Pawn to g6.",
+  "Correct!",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  4,
+  9,
+  14,
+  16,
+  20,
+  25
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#overview"
+  },
+  {
+   "cap": 5,
+   "plus": 0.0,
+   "scroll": "#trainer"
+  },
+  {
+   "cap": 7,
+   "plus": 0.0,
+   "click": "#linePicker li:nth-child(1) button"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(2) button"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(3) button"
+  },
+  {
+   "cap": 9,
+   "plus": 0.9,
+   "point": "#linePicker li:nth-child(4) button"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "point": "#trainBoard"
+  },
+  {
+   "cap": 11,
+   "plus": -0.4,
+   "click": "#trainBoard [data-sq='f7']"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "click": "#trainBoard [data-sq='f5']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='g8']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='f6']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='g7']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='g6']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='f8']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.9,
+   "click": "#trainBoard [data-sq='g7']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.5,
+   "click": "#hintBtn"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "scroll": "#traps"
+  },
+  {
+   "cap": 17,
+   "plus": 0.7,
+   "click": "#trapList .trap button"
+  },
+  {
+   "cap": 18,
+   "plus": 0.4,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 18,
+   "plus": 1.1,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 19,
+   "plus": 0.0,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 19,
+   "plus": 0.6,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 19,
+   "plus": 1.2,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 20,
+   "plus": 0.2,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 20,
+   "plus": 0.9,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 21,
+   "plus": 0.0,
+   "scroll": "#quiz"
+  },
+  {
+   "cap": 24,
+   "plus": -0.3,
+   "click": "#quizBoard [data-sq='g7']"
+  },
+  {
+   "cap": 24,
+   "plus": 0.3,
+   "click": "#quizBoard [data-sq='g6']"
+  },
+  {
+   "cap": 26,
+   "plus": 0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
