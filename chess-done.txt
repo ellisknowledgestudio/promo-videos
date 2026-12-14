@@ -20,3 +20,4 @@ openings/petroff-defence/
 openings/nimzo-indian-defence/
 openings/catalan-opening/
 openings/slav-defence/
+openings/dutch-defence/
