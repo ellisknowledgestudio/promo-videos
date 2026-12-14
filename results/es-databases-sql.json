@@ -1,0 +1,155 @@
+{
+ "slug": "es-databases-sql",
+ "status": "ok",
+ "tag": "reel-es-databases-sql-20261214-165139",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-es-databases-sql-20261214-165139.mp4",
+ "job": "jobs/es-databases-sql.json",
+ "built": "2026-12-14T16:53:01.529128Z",
+ "captions": [
+  [
+   "\u00bfC\u00f3mo funcionan las bases de datos?",
+   0.0,
+   1.869
+  ],
+  [
+   "Desc\u00fabrelo con",
+   2.043,
+   2.763
+  ],
+  [
+   "una herramienta interactiva gratuita",
+   2.81,
+   4.481
+  ],
+  [
+   "para edades de 14 a 16 a\u00f1os.",
+   4.598,
+   7.256
+  ],
+  [
+   "Toca una palabra clave",
+   8.301,
+   9.381
+  ],
+  [
+   "para verla en la tabla Students.",
+   9.427,
+   11.447
+  ],
+  [
+   "Un registro es una fila.",
+   11.773,
+   13.56
+  ],
+  [
+   "Un campo es una columna.",
+   13.886,
+   15.94
+  ],
+  [
+   "La clave primaria es \u00fanica",
+   16.451,
+   18.03
+  ],
+  [
+   "para cada registro,",
+   18.088,
+   19.203
+  ],
+  [
+   "y una clave for\u00e1nea",
+   19.296,
+   20.271
+  ],
+  [
+   "enlaza con otra tabla.",
+   20.387,
+   21.769
+  ],
+  [
+   "Ahora abre el Constructor de consultas.",
+   22.86,
+   25.078
+  ],
+  [
+   "Elige las partes",
+   25.112,
+   26.018
+  ],
+  [
+   "y mira c\u00f3mo cambia el SQL.",
+   26.076,
+   27.806
+  ],
+  [
+   "Elige los campos del SELECT,",
+   28.015,
+   29.605
+  ],
+  [
+   "filtra con WHERE",
+   29.989,
+   31.033
+  ],
+  [
+   "y ordena con ORDER BY.",
+   31.358,
+   33.17
+  ],
+  [
+   "Los resultados cambian al instante.",
+   33.448,
+   35.48
+  ],
+  [
+   "Luego, predice el resultado.",
+   36.536,
+   38.081
+  ],
+  [
+   "Lee la consulta,",
+   38.173,
+   39.393
+  ],
+  [
+   "elige tu respuesta",
+   39.776,
+   40.855
+  ],
+  [
+   "y mira qu\u00e9 devuelve la base de datos.",
+   40.948,
+   43.05
+  ],
+  [
+   "Por \u00faltimo, ponte a prueba",
+   44.106,
+   45.534
+  ],
+  [
+   "con un cuestionario de 10 preguntas.",
+   45.581,
+   47.694
+  ],
+  [
+   "Es totalmente gratis,",
+   48.75,
+   49.992
+  ],
+  [
+   "con hojas de trabajo imprimibles.",
+   50.085,
+   52.349
+  ],
+  [
+   "Visita Ellis Knowledge Studio",
+   53.406,
+   55.263
+  ],
+  [
+   "y empieza a explorar.",
+   55.356,
+   56.703
+  ]
+ ]
+}
