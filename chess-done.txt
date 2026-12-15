@@ -21,3 +21,4 @@ openings/nimzo-indian-defence/
 openings/catalan-opening/
 openings/slav-defence/
 openings/dutch-defence/
+middlegame/isolated-queens-pawn/
