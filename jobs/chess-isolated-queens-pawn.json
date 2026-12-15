@@ -1,0 +1,169 @@
+{
+ "slug": "chess-isolated-queens-pawn",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/middlegame/isolated-queens-pawn/",
+ "url_text": "chess.ellisknowledgestudio.com/middlegame/isolated-queens-pawn/",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "captions": [
+  "Isolated queen's pawn: strong or weak?",
+  "Try this free",
+  "middlegame guide.",
+  "Learn how to attack with it,",
+  "and how to play against it.",
+  "Step through five model positions,",
+  "like the kingside attack",
+  "from Botvinnik against Vidmar.",
+  "Every piece joins in.",
+  "Then solve eleven positions.",
+  "Black has grabbed the pawn.",
+  "Stuck? Get a hint.",
+  "Bishop takes h7, check,",
+  "then queen takes queen.",
+  "Next, choose the right plan.",
+  "Keep the knight on d5,",
+  "and bring the bishop to f6.",
+  "Every position was checked",
+  "with Stockfish.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "What makes a pawn isolated?",
+  "No friendly pawns beside it.",
+  "Correct!",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  4,
+  8,
+  11,
+  13,
+  16,
+  18,
+  23
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#overview"
+  },
+  {
+   "cap": 5,
+   "plus": 0.0,
+   "scroll": "#learn"
+  },
+  {
+   "cap": 6,
+   "plus": 0.0,
+   "click": "#learnTabs li:nth-child(2) button"
+  },
+  {
+   "cap": 7,
+   "plus": 0.0,
+   "click": "#learnNext"
+  },
+  {
+   "cap": 7,
+   "plus": 0.9,
+   "click": "#learnNext"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "click": "#learnNext"
+  },
+  {
+   "cap": 8,
+   "plus": 0.7,
+   "click": "#learnNext"
+  },
+  {
+   "cap": 8,
+   "plus": 1.4,
+   "click": "#learnNext"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "scroll": "#train"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "point": "#trainBoard [data-sq='d4']"
+  },
+  {
+   "cap": 11,
+   "plus": 0.3,
+   "click": "#hintBtn"
+  },
+  {
+   "cap": 12,
+   "plus": -0.3,
+   "click": "#trainBoard [data-sq='d3']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.4,
+   "click": "#trainBoard [data-sq='h7']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.2,
+   "click": "#trainBoard [data-sq='d1']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.8,
+   "click": "#trainBoard [data-sq='d4']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.0,
+   "click": "#nextPosBtn"
+  },
+  {
+   "cap": 15,
+   "plus": 0.0,
+   "point": "#planOpts li:nth-child(1) button"
+  },
+  {
+   "cap": 16,
+   "plus": 0.2,
+   "click": "#planOpts li:nth-child(1) button"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "point": "#trainFeedback"
+  },
+  {
+   "cap": 19,
+   "plus": 0.0,
+   "scroll": "#quiz"
+  },
+  {
+   "cap": 21,
+   "plus": 0.0,
+   "point": "#quizPrompt"
+  },
+  {
+   "cap": 22,
+   "plus": 0.2,
+   "click": "#quizOpts li:nth-child(2) button"
+  },
+  {
+   "cap": 24,
+   "plus": 0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 25,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
