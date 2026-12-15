@@ -30,3 +30,4 @@ history/kings-and-queens
 math/factors-multiples
 science/light-shadows
 history/ancient-egypt
+math/decimals-percentages
