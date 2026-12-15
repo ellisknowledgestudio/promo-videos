@@ -1,0 +1,165 @@
+{
+ "slug": "es-how-computers-work",
+ "page": "/it/how-computers-work/es/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/it/how-computers-work/es/",
+ "voice_id": "lGu3I0dvQCUf83ah6SoC",
+ "model_id": "eleven_multilingual_v2",
+ "captions": [
+  "¿Qué hay dentro de una computadora?",
+  "Descúbrelo con",
+  "una herramienta interactiva gratuita",
+  "para edades de 7 a 11 años.",
+  "Toca cualquier pieza",
+  "y descubre qué hace.",
+  "La CPU sigue las instrucciones",
+  "y hace los cálculos.",
+  "La RAM guarda",
+  "lo que estás usando ahora,",
+  "y la unidad SSD guarda tus archivos.",
+  "Luego, sigue los datos.",
+  "Pulsa la tecla A",
+  "y mira cómo viaja su código",
+  "del teclado a la CPU,",
+  "luego a la memoria",
+  "y a la tarjeta gráfica,",
+  "hasta aparecer en la pantalla.",
+  "Por último, ponte a prueba",
+  "con un cuestionario de 10 preguntas.",
+  "Es totalmente gratis,",
+  "con hojas de trabajo imprimibles.",
+  "Visita Ellis Knowledge Studio",
+  "y empieza a explorar."
+ ],
+ "pauses": [
+  3,
+  5,
+  10,
+  17,
+  19,
+  21
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#info",
+   "block": "end"
+  },
+  {
+   "cap": 4,
+   "plus": 0.4,
+   "click": "#pc [data-id='monitor']",
+   "js": "el.dispatchEvent(new MouseEvent('click',{bubbles:true}));"
+  },
+  {
+   "cap": 5,
+   "plus": 0.4,
+   "point": "#iWhat"
+  },
+  {
+   "cap": 6,
+   "plus": 0.0,
+   "click": "#pc [data-id='cpu']",
+   "js": "el.dispatchEvent(new MouseEvent('click',{bubbles:true}));"
+  },
+  {
+   "cap": 7,
+   "plus": 0.2,
+   "point": "#iWhat"
+  },
+  {
+   "cap": 8,
+   "plus": 0.1,
+   "click": "#pc [data-id='ram']",
+   "js": "el.dispatchEvent(new MouseEvent('click',{bubbles:true}));"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "click": "#pc [data-id='storage']",
+   "js": "el.dispatchEvent(new MouseEvent('click',{bubbles:true}));"
+  },
+  {
+   "cap": 11,
+   "plus": 0.1,
+   "scrollTop": true
+  },
+  {
+   "cap": 11,
+   "plus": 0.4,
+   "click": "#t-flow"
+  },
+  {
+   "cap": 11,
+   "plus": 1.2,
+   "scroll": ".tip",
+   "block": "end"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "point": "#flowSvg .node"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "click": "#fNext"
+  },
+  {
+   "cap": 15,
+   "plus": 0.3,
+   "click": "#fNext"
+  },
+  {
+   "cap": 16,
+   "plus": 0.4,
+   "click": "#fNext"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "click": "#fNext"
+  },
+  {
+   "cap": 18,
+   "plus": 0.1,
+   "scrollTop": true
+  },
+  {
+   "cap": 18,
+   "plus": 0.4,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 18,
+   "plus": 1.2,
+   "scroll": "#quiz h2"
+  },
+  {
+   "cap": 19,
+   "plus": 0.5,
+   "click": "#qChoices",
+   "js": "var q=document.getElementById('qText').textContent,it=window.__hcw.BANK.filter(function(x){return x.q===q;})[0],bs=[].slice.call(el.children);bs.filter(function(b){return b.textContent===it.a;})[0].click();"
+  },
+  {
+   "cap": 20,
+   "plus": 0.6,
+   "scrollTop": true
+  },
+  {
+   "cap": 21,
+   "plus": 0.2,
+   "click": "#t-explore"
+  },
+  {
+   "cap": 22,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 23,
+   "plus": 0.8,
+   "hide": true
+  }
+ ]
+}
