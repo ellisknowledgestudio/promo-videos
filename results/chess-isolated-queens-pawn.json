@@ -1,0 +1,145 @@
+{
+ "slug": "chess-isolated-queens-pawn",
+ "status": "ok",
+ "tag": "reel-chess-isolated-queens-pawn-20261215-191922",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-chess-isolated-queens-pawn-20261215-191922.mp4",
+ "job": "jobs/chess-isolated-queens-pawn.json",
+ "built": "2026-12-15T19:20:58.822110Z",
+ "captions": [
+  [
+   "Isolated queen's pawn: strong or weak?",
+   0.0,
+   2.45
+  ],
+  [
+   "Try this free",
+   2.519,
+   3.262
+  ],
+  [
+   "middlegame guide.",
+   3.309,
+   4.412
+  ],
+  [
+   "Learn how to attack with it,",
+   5.561,
+   6.931
+  ],
+  [
+   "and how to play against it.",
+   6.954,
+   8.394
+  ],
+  [
+   "Step through five model positions,",
+   9.485,
+   11.587
+  ],
+  [
+   "like the kingside attack",
+   11.761,
+   13.05
+  ],
+  [
+   "from Botvinnik against Vidmar.",
+   13.119,
+   15.105
+  ],
+  [
+   "Every piece joins in.",
+   15.43,
+   16.776
+  ],
+  [
+   "Then solve eleven positions.",
+   17.856,
+   19.76
+  ],
+  [
+   "Black has grabbed the pawn.",
+   19.841,
+   21.025
+  ],
+  [
+   "Stuck? Get a hint.",
+   21.06,
+   22.453
+  ],
+  [
+   "Bishop takes h7, check,",
+   23.545,
+   25.611
+  ],
+  [
+   "then queen takes queen.",
+   25.658,
+   27.097
+  ],
+  [
+   "Next, choose the right plan.",
+   28.247,
+   29.64
+  ],
+  [
+   "Keep the knight on d5,",
+   29.814,
+   31.312
+  ],
+  [
+   "and bring the bishop to f6.",
+   31.346,
+   33.018
+  ],
+  [
+   "Every position was checked",
+   34.063,
+   35.514
+  ],
+  [
+   "with Stockfish.",
+   35.549,
+   36.501
+  ],
+  [
+   "Then test yourself",
+   37.581,
+   38.603
+  ],
+  [
+   "with a quick quiz.",
+   38.661,
+   39.74
+  ],
+  [
+   "What makes a pawn isolated?",
+   40.182,
+   42.155
+  ],
+  [
+   "No friendly pawns beside it.",
+   42.329,
+   44.013
+  ],
+  [
+   "Correct!",
+   44.187,
+   44.872
+  ],
+  [
+   "It's completely free.",
+   45.917,
+   47.078
+  ],
+  [
+   "Visit Ellis Knowledge Studio",
+   47.194,
+   48.75
+  ],
+  [
+   "and start training.",
+   48.831,
+   50.062
+  ]
+ ]
+}
