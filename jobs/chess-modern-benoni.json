@@ -1,0 +1,190 @@
+{
+ "slug": "chess-modern-benoni",
+ "site": "chess",
+ "bg": "assets/bg-chess.png",
+ "page": "/openings/modern-benoni/",
+ "url_text": "chess.ellisknowledgestudio.com/openings/modern-benoni/",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "captions": [
+  "Need to win with Black against d4?",
+  "Try this free",
+  "Modern Benoni opening guide.",
+  "Learn the key ideas",
+  "and typical plans.",
+  "Then drill three lines",
+  "in the line trainer:",
+  "the Classical main line,",
+  "the Taimanov Attack,",
+  "and the Modern main line.",
+  "Play Black's moves yourself.",
+  "Knight to f6,",
+  "pawn to c5,",
+  "pawn to e6,",
+  "and take on d5.",
+  "White replies after every move.",
+  "Stuck? Get a hint.",
+  "Then spot the trap:",
+  "blocking the check with the wrong knight",
+  "lets White push pawn to e5,",
+  "and the pawn runs on to e6.",
+  "Then test yourself",
+  "with a quick quiz.",
+  "White has pushed pawn to d5.",
+  "Pawn to e6.",
+  "Correct!",
+  "It's completely free.",
+  "Visit Ellis Knowledge Studio",
+  "and start training."
+ ],
+ "pauses": [
+  2,
+  4,
+  9,
+  14,
+  16,
+  20,
+  25
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.0,
+   "scroll": "#overview"
+  },
+  {
+   "cap": 5,
+   "plus": 0.0,
+   "scroll": "#trainer"
+  },
+  {
+   "cap": 7,
+   "plus": 0.0,
+   "click": "#linePicker li:nth-child(1) button"
+  },
+  {
+   "cap": 8,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(2) button"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "point": "#linePicker li:nth-child(3) button"
+  },
+  {
+   "cap": 10,
+   "plus": 0.0,
+   "point": "#trainBoard"
+  },
+  {
+   "cap": 11,
+   "plus": -0.4,
+   "click": "#trainBoard [data-sq='g8']"
+  },
+  {
+   "cap": 11,
+   "plus": 0.15,
+   "click": "#trainBoard [data-sq='f6']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='c7']"
+  },
+  {
+   "cap": 12,
+   "plus": 0.85,
+   "click": "#trainBoard [data-sq='c5']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='e7']"
+  },
+  {
+   "cap": 13,
+   "plus": 0.85,
+   "click": "#trainBoard [data-sq='e6']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.3,
+   "click": "#trainBoard [data-sq='e6']"
+  },
+  {
+   "cap": 14,
+   "plus": 0.85,
+   "click": "#trainBoard [data-sq='d5']"
+  },
+  {
+   "cap": 16,
+   "plus": 0.5,
+   "click": "#hintBtn"
+  },
+  {
+   "cap": 17,
+   "plus": 0.0,
+   "scroll": "#traps"
+  },
+  {
+   "cap": 17,
+   "plus": 0.7,
+   "click": "#trapList .trap button"
+  },
+  {
+   "cap": 18,
+   "plus": 0.6,
+   "point": "#trapBoard"
+  },
+  {
+   "cap": 19,
+   "plus": 0.5,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 20,
+   "plus": 0.0,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 20,
+   "plus": 0.5,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 20,
+   "plus": 1.0,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 20,
+   "plus": 1.5,
+   "click": "#trapFwd"
+  },
+  {
+   "cap": 21,
+   "plus": 0.0,
+   "scroll": "#quiz"
+  },
+  {
+   "cap": 24,
+   "plus": -0.3,
+   "click": "#quizBoard [data-sq='e7']"
+  },
+  {
+   "cap": 24,
+   "plus": 0.3,
+   "click": "#quizBoard [data-sq='e6']"
+  },
+  {
+   "cap": 26,
+   "plus": 0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "hide": true
+  }
+ ]
+}
