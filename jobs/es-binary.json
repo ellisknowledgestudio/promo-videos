@@ -1,0 +1,181 @@
+{
+ "slug": "es-binary",
+ "page": "/it/binary/es/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/it/binary/es/",
+ "voice_id": "lGu3I0dvQCUf83ah6SoC",
+ "model_id": "eleven_multilingual_v2",
+ "captions": [
+  "¿Sabes contar solo con unos y ceros?",
+  "Descúbrelo con",
+  "una herramienta interactiva gratuita",
+  "para edades de 8 a 12 años.",
+  "Las computadoras lo guardan todo",
+  "con solo dos dígitos.",
+  "Voltea las tarjetas binarias.",
+  "Cada una vale el doble",
+  "que la de su derecha.",
+  "Ocho, más cuatro, más uno...",
+  "¡son trece!",
+  "Luego, lee binario:",
+  "suma los unos",
+  "y elige el número correcto.",
+  "Después, envía mensajes secretos.",
+  "Escribe la palabra HOLA",
+  "y mira cada letra",
+  "convertida en ocho bits.",
+  "Por último, ponte a prueba",
+  "con un cuestionario de 10 preguntas.",
+  "Es totalmente gratis,",
+  "con hojas de trabajo imprimibles.",
+  "Visita Ellis Knowledge Studio",
+  "y empieza a explorar."
+ ],
+ "pauses": [
+  3,
+  5,
+  10,
+  13,
+  17,
+  19,
+  21
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.3,
+   "scroll": "#cards .total",
+   "block": "end"
+  },
+  {
+   "cap": 4,
+   "plus": 0.4,
+   "point": "#cBin"
+  },
+  {
+   "cap": 6,
+   "plus": 0.5,
+   "click": "#cCards .bcard:nth-child(1)"
+  },
+  {
+   "cap": 7,
+   "plus": 0.6,
+   "click": "#cCards .bcard:nth-child(1)"
+  },
+  {
+   "cap": 9,
+   "plus": 0.0,
+   "click": "#cCards .bcard:nth-child(2)"
+  },
+  {
+   "cap": 9,
+   "plus": 0.8,
+   "click": "#cCards .bcard:nth-child(3)"
+  },
+  {
+   "cap": 9,
+   "plus": 1.6,
+   "click": "#cCards .bcard:nth-child(5)"
+  },
+  {
+   "cap": 10,
+   "plus": 0.4,
+   "point": "#cDec"
+  },
+  {
+   "cap": 11,
+   "plus": 0.7,
+   "scrollTop": true
+  },
+  {
+   "cap": 11,
+   "plus": 0.9,
+   "click": "#t-read",
+   "js": "el.click();for(var i=0;i<300&&(window.__bin.getR()===13||window.__bin.toBin(window.__bin.getR(),5).split('1').length!==4);i++)document.getElementById('rAgain').click();document.activeElement.blur();"
+  },
+  {
+   "cap": 11,
+   "plus": 1.6,
+   "scroll": "#read h2",
+   "block": "start"
+  },
+  {
+   "cap": 12,
+   "plus": 0.5,
+   "point": "#rDigits"
+  },
+  {
+   "cap": 13,
+   "plus": 0.4,
+   "click": "#rChoices",
+   "js": "var n=String(window.__bin.getR());[].slice.call(el.children).filter(function(b){return b.textContent===n;})[0].click();"
+  },
+  {
+   "cap": 14,
+   "plus": 0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 14,
+   "plus": 0.6,
+   "click": "#t-msg"
+  },
+  {
+   "cap": 14,
+   "plus": 1.3,
+   "scroll": "#mBytes",
+   "block": "end"
+  },
+  {
+   "cap": 15,
+   "plus": 0.4,
+   "click": "#mIn",
+   "js": "el.value='';el.dispatchEvent(new Event('input',{bubbles:true}));'HOLA'.split('').forEach(function(c,i){setTimeout(function(){el.value+=c;el.dispatchEvent(new Event('input',{bubbles:true}));},200*(i+1));});"
+  },
+  {
+   "cap": 17,
+   "plus": 0.1,
+   "point": "#mOut .b"
+  },
+  {
+   "cap": 18,
+   "plus": 0.1,
+   "scrollTop": true
+  },
+  {
+   "cap": 18,
+   "plus": 0.4,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 18,
+   "plus": 1.2,
+   "scroll": "#quiz h2"
+  },
+  {
+   "cap": 19,
+   "plus": 0.5,
+   "click": "#qChoices",
+   "js": "var q=document.getElementById('qText').textContent,it=window.__bin.BANK.filter(function(x){return x.q===q;})[0];[].slice.call(el.children).filter(function(b){return b.textContent===it.a;})[0].click();"
+  },
+  {
+   "cap": 20,
+   "plus": 0.6,
+   "scrollTop": true
+  },
+  {
+   "cap": 21,
+   "plus": 0.2,
+   "click": "#t-cards"
+  },
+  {
+   "cap": 22,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 23,
+   "plus": 0.8,
+   "hide": true
+  }
+ ]
+}
