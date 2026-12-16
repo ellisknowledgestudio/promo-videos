@@ -22,3 +22,4 @@ openings/catalan-opening/
 openings/slav-defence/
 openings/dutch-defence/
 middlegame/isolated-queens-pawn/
+openings/modern-benoni/
