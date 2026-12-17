@@ -1,0 +1,215 @@
+{
+ "slug": "es-hexadecimal",
+ "page": "/it/hexadecimal/es/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/it/hexadecimal/es/",
+ "voice_id": "lGu3I0dvQCUf83ah6SoC",
+ "model_id": "eleven_multilingual_v2",
+ "captions": [
+  "¿Sabes contar de dieciséis en dieciséis?",
+  "Descúbrelo con",
+  "una herramienta interactiva gratuita",
+  "para edades de 11 a 14 años.",
+  "El hexadecimal usa dieciséis dígitos:",
+  "del cero al nueve",
+  "y de la A a la F.",
+  "Mueve el control deslizante",
+  "y mira el mismo número",
+  "en decimal, binario y hexadecimal.",
+  "Cada grupo de cuatro bits",
+  "se convierte en un solo dígito.",
+  "Luego, practica las conversiones.",
+  "Escribe tu respuesta",
+  "y compruébala al instante.",
+  "Después, mezcla rojo, verde y azul",
+  "para crear colores con códigos reales.",
+  "¿Qué color corresponde al código?",
+  "Elige la muestra correcta.",
+  "Por último, ponte a prueba",
+  "con un cuestionario de 10 preguntas.",
+  "Es totalmente gratis,",
+  "con hojas de trabajo imprimibles.",
+  "Visita Ellis Knowledge Studio",
+  "y empieza a explorar."
+ ],
+ "pauses": [
+  3,
+  6,
+  9,
+  11,
+  14,
+  16,
+  18,
+  20,
+  22
+ ],
+ "steps": [
+  {
+   "cap": 3,
+   "plus": 0.4,
+   "scroll": "#eRef",
+   "block": "end"
+  },
+  {
+   "cap": 5,
+   "plus": 0,
+   "point": "#eRef div:nth-child(5)"
+  },
+  {
+   "cap": 6,
+   "plus": 0.1,
+   "point": "#eRef div:nth-child(13)"
+  },
+  {
+   "cap": 7,
+   "plus": -0.3,
+   "scroll": "#exp h2",
+   "block": "start"
+  },
+  {
+   "cap": 7,
+   "plus": 0.5,
+   "click": "#eRange",
+   "js": "var v=175,e=42;var iv=setInterval(function(){v+=(e>v?1:-1)*Math.min(7,Math.abs(e-v));el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}));if(v===e)clearInterval(iv);},55);"
+  },
+  {
+   "cap": 8,
+   "plus": 0.9,
+   "point": "#eDec"
+  },
+  {
+   "cap": 9,
+   "plus": 0.6,
+   "point": "#eBin"
+  },
+  {
+   "cap": 9,
+   "plus": 1.6,
+   "point": "#eHex"
+  },
+  {
+   "cap": 10,
+   "plus": 0.3,
+   "point": "#eN1"
+  },
+  {
+   "cap": 11,
+   "plus": 0.3,
+   "point": "#eH1"
+  },
+  {
+   "cap": 12,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 12,
+   "plus": 0,
+   "click": "#t-conv",
+   "js": "el.click();for(var i=0;i<300&&(window.__hex.cur().type!=='hd'||!/[A-F]/.test(window.__hex.cur().show));i++)document.getElementById('cAgain').click();document.activeElement.blur();"
+  },
+  {
+   "cap": 12,
+   "plus": 0.9,
+   "scroll": "#conv h2",
+   "block": "start"
+  },
+  {
+   "cap": 13,
+   "plus": 0.1,
+   "click": "#cIn",
+   "js": "var a=window.__hex.cur().ans,i=0;el.focus();var iv=setInterval(function(){el.value=a.slice(0,++i);if(i>=a.length)clearInterval(iv);},180);"
+  },
+  {
+   "cap": 14,
+   "plus": 0.2,
+   "click": "#cCheck"
+  },
+  {
+   "cap": 15,
+   "plus": -0.4,
+   "scrollTop": true
+  },
+  {
+   "cap": 15,
+   "plus": 0,
+   "click": "#t-col",
+   "js": "el.click();for(var i=0;i<500&&/00/.test(window.__hex.kcur().code.match(/../g).join('-'));i++)document.getElementById('kAgain').click();document.activeElement.blur();"
+  },
+  {
+   "cap": 15,
+   "plus": 0.8,
+   "scroll": "#col h2",
+   "block": "start"
+  },
+  {
+   "cap": 15,
+   "plus": 1.4,
+   "click": "#rR",
+   "js": "var v=244,e=128;var iv=setInterval(function(){v+=(e>v?1:-1)*Math.min(11,Math.abs(e-v));el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}));if(v===e)clearInterval(iv);},55);"
+  },
+  {
+   "cap": 16,
+   "plus": 0.2,
+   "click": "#rB",
+   "js": "var v=66,e=255;var iv=setInterval(function(){v+=(e>v?1:-1)*Math.min(11,Math.abs(e-v));el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}));if(v===e)clearInterval(iv);},55);"
+  },
+  {
+   "cap": 17,
+   "plus": -0.3,
+   "scroll": "#kWhy",
+   "block": "end"
+  },
+  {
+   "cap": 17,
+   "plus": 0.4,
+   "point": "#kCode"
+  },
+  {
+   "cap": 18,
+   "plus": 0.3,
+   "click": "#kSws",
+   "js": "var c=window.__hex.kcur().code;[].slice.call(el.children).filter(function(b){return b.getAttribute('data-c')===c;})[0].click();"
+  },
+  {
+   "cap": 19,
+   "plus": -0.1,
+   "scrollTop": true
+  },
+  {
+   "cap": 19,
+   "plus": 0.3,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 19,
+   "plus": 1.1,
+   "scroll": "#quiz h2"
+  },
+  {
+   "cap": 20,
+   "plus": 0.5,
+   "click": "#qChoices",
+   "js": "var q=document.getElementById('qText').textContent,it=window.__hex.BANK.filter(function(x){return x.q===q;})[0];[].slice.call(el.children).filter(function(b){return b.textContent===it.a;})[0].click();"
+  },
+  {
+   "cap": 21,
+   "plus": 0.6,
+   "scrollTop": true
+  },
+  {
+   "cap": 22,
+   "plus": 0.2,
+   "click": "#t-exp"
+  },
+  {
+   "cap": 23,
+   "plus": 0,
+   "point": "h1"
+  },
+  {
+   "cap": 24,
+   "plus": 0.8,
+   "hide": true
+  }
+ ]
+}
