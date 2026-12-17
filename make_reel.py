@@ -124,6 +124,17 @@ def record(job, site, times, lead, total, out_webm):
             await pg.route(re.compile(r".*googletagmanager.*"), lambda r: r.abort())
             await pg.goto(f"http://127.0.0.1:{port}{job['page']}", wait_until="load")
             await pg.wait_for_timeout(600)
+            # Sync marker: flash the whole page magenta for a moment. The recording's own clock does
+            # not start at t0 (on the GitHub runner it starts about 2 s later), so the wall clock
+            # alone put the demo about 2 s ahead of the voice. find_marker() looks for the end of
+            # this flash in the recording and the demo start is measured from there instead.
+            await pg.evaluate("""() => { const d = document.createElement('div'); d.id = 'eks-sync';
+                d.style.cssText = 'position:fixed;inset:0;background:#ff00ff;z-index:2147483647';
+                document.documentElement.appendChild(d); }""")
+            await pg.wait_for_timeout(500)
+            await pg.evaluate("() => { const d = document.getElementById('eks-sync'); if (d) d.remove(); }")
+            t_mark = time.monotonic()
+            await pg.wait_for_timeout(900)
             # Switch demo mode on now (the page's own demo script stayed inactive), load a fresh
             # copy of demo.js so it reads ?demo&wait=0, then define this video's timed steps.
             await pg.evaluate("() => history.replaceState(null, '', location.pathname + '?demo&wait=0')")
@@ -135,12 +146,34 @@ def record(job, site, times, lead, total, out_webm):
             started = time.monotonic() - t0 + 0.8          # wait=0 starts 0.8 s after define
             await pg.wait_for_timeout(int((total + 1.5) * 1000))
             await ctx.close(); await b.close()
-            return started
-    started = asyncio.run(go())
+            return started, t0 + started - t_mark
+    started, after_mark = asyncio.run(go())
     httpd.shutdown()
     f = [os.path.join(vid_dir, x) for x in os.listdir(vid_dir)][0]
     shutil.move(f, out_webm)
-    return started
+    mark = find_marker(out_webm)
+    if mark is None:
+        print(f"Sync marker not found; using the wall clock (demo start {started:.2f} s)")
+        return started
+    print(f"Sync marker ends at {mark:.2f} s; demo starts at {mark + after_mark:.2f} s (wall clock said {started:.2f} s)")
+    return mark + after_mark
+
+
+def find_marker(webm):
+    """Time in the recording (seconds from its first frame) when the magenta sync flash ends, or None."""
+    r = subprocess.run(["ffmpeg", "-v", "info", "-t", "30", "-i", webm, "-vf", "scale=4:4,showinfo",
+                        "-f", "null", "-"], capture_output=True, text=True)
+    first, seen = None, False
+    for m in re.finditer(r"pts_time:([0-9.]+).*?mean:\[(\d+) (\d+) (\d+)", r.stderr):
+        t, u, v = float(m.group(1)), int(m.group(3)), int(m.group(4))
+        if first is None:
+            first = t
+        magenta = u > 170 and v > 170
+        if magenta:
+            seen = True
+        elif seen:
+            return t - first
+    return None
 
 
 # ---------- captions --------------------------------------------------------
@@ -240,7 +273,8 @@ def main():
     ass = os.path.join(work, "caps.ass")
     total = write_ass(job, times, ass, voice_offset)
     compose(a.bg, webm, mp3, ass, rec_start, voice_offset, total, a.out)
-    json.dump({"captions": [[c, t[0], t[1]] for c, t in zip(job["captions"], times)]},
+    json.dump({"rec_start": round(rec_start, 2),
+               "captions": [[c, t[0], t[1]] for c, t in zip(job["captions"], times)]},
               open(a.out + ".timings.json", "w"), indent=1)
     print("Made", a.out)
 
