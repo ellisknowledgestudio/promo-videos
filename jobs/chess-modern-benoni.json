@@ -48,142 +48,142 @@
  "steps": [
   {
    "cap": 3,
-   "plus": 0.0,
+   "plus": 2.3,
    "scroll": "#overview"
   },
   {
    "cap": 5,
-   "plus": 0.0,
+   "plus": 2.3,
    "scroll": "#trainer"
   },
   {
    "cap": 7,
-   "plus": 0.0,
+   "plus": 2.3,
    "click": "#linePicker li:nth-child(1) button"
   },
   {
    "cap": 8,
-   "plus": 0.0,
+   "plus": 2.3,
    "point": "#linePicker li:nth-child(2) button"
   },
   {
    "cap": 9,
-   "plus": 0.0,
+   "plus": 2.3,
    "point": "#linePicker li:nth-child(3) button"
   },
   {
    "cap": 10,
-   "plus": 0.0,
+   "plus": 2.3,
    "point": "#trainBoard"
   },
   {
    "cap": 11,
-   "plus": -0.4,
+   "plus": 1.9,
    "click": "#trainBoard [data-sq='g8']"
   },
   {
    "cap": 11,
-   "plus": 0.15,
+   "plus": 2.4,
    "click": "#trainBoard [data-sq='f6']"
   },
   {
    "cap": 12,
-   "plus": 0.3,
+   "plus": 2.4,
    "click": "#trainBoard [data-sq='c7']"
   },
   {
    "cap": 12,
-   "plus": 0.85,
+   "plus": 2.9,
    "click": "#trainBoard [data-sq='c5']"
   },
   {
    "cap": 13,
-   "plus": 0.3,
+   "plus": 2.8,
    "click": "#trainBoard [data-sq='e7']"
   },
   {
    "cap": 13,
-   "plus": 0.85,
+   "plus": 3.3,
    "click": "#trainBoard [data-sq='e6']"
   },
   {
    "cap": 14,
-   "plus": 0.3,
+   "plus": 3.3,
    "click": "#trainBoard [data-sq='e6']"
   },
   {
    "cap": 14,
-   "plus": 0.85,
+   "plus": 3.8,
    "click": "#trainBoard [data-sq='d5']"
   },
   {
    "cap": 16,
-   "plus": 0.5,
+   "plus": 2.8,
    "click": "#hintBtn"
   },
   {
    "cap": 17,
-   "plus": 0.0,
+   "plus": 2.3,
    "scroll": "#traps"
   },
   {
    "cap": 17,
-   "plus": 0.7,
+   "plus": 3.0,
    "click": "#trapList .trap button"
   },
   {
    "cap": 18,
-   "plus": 0.6,
+   "plus": 2.9,
    "point": "#trapBoard"
   },
   {
    "cap": 19,
-   "plus": 0.5,
+   "plus": 2.8,
    "click": "#trapFwd"
   },
   {
    "cap": 20,
-   "plus": 0.0,
+   "plus": 2.3,
    "click": "#trapFwd"
   },
   {
    "cap": 20,
-   "plus": 0.5,
+   "plus": 2.8,
    "click": "#trapFwd"
   },
   {
    "cap": 20,
-   "plus": 1.0,
+   "plus": 3.3,
    "click": "#trapFwd"
   },
   {
    "cap": 20,
-   "plus": 1.5,
+   "plus": 3.8,
    "click": "#trapFwd"
   },
   {
    "cap": 21,
-   "plus": 0.0,
+   "plus": 2.3,
    "scroll": "#quiz"
   },
   {
    "cap": 24,
-   "plus": -0.3,
+   "plus": 2.0,
    "click": "#quizBoard [data-sq='e7']"
   },
   {
    "cap": 24,
-   "plus": 0.3,
+   "plus": 2.6,
    "click": "#quizBoard [data-sq='e6']"
   },
   {
    "cap": 26,
-   "plus": 0.4,
+   "plus": 2.7,
    "scrollTop": true
   },
   {
    "cap": 27,
-   "plus": 0.0,
+   "plus": 2.3,
    "hide": true
   }
  ]
