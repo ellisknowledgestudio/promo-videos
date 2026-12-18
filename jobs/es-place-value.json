@@ -1,0 +1,177 @@
+{
+ "slug": "es-place-value",
+ "page": "/math/place-value/es/",
+ "url_text": "https://classroom.ellisknowledgestudio.com/math/place-value/es/",
+ "voice_id": "lGu3I0dvQCUf83ah6SoC",
+ "captions": [
+  "¿Cuánto vale realmente",
+  "cada cifra?",
+  "Descúbrelo con",
+  "una herramienta interactiva gratuita",
+  "para edades de 7 a 11 años.",
+  "Forma un número",
+  "en la tabla de valor posicional.",
+  "Toca más o menos",
+  "para cambiar cada cifra.",
+  "O presiona Sorpréndeme",
+  "y sale un número al azar.",
+  "Toca cualquier cifra",
+  "para ver cuánto vale.",
+  "Cada número aparece",
+  "en palabras",
+  "y en forma desarrollada.",
+  "Prueba números más grandes,",
+  "hasta casi un millón.",
+  "Cada lugar vale",
+  "diez veces más que el de su derecha,",
+  "y el cero guarda el lugar.",
+  "Luego ponte a prueba con",
+  "un cuestionario de 10 preguntas",
+  "en tres niveles distintos.",
+  "Elige una respuesta",
+  "y mira al instante si acertaste.",
+  "Es totalmente gratis.",
+  "Visita Ellis Knowledge Studio",
+  "y empieza a explorar."
+ ],
+ "pauses": [
+  1,
+  4,
+  8,
+  12,
+  15,
+  17,
+  20,
+  25
+ ],
+ "steps": [
+  {
+   "cap": 5,
+   "plus": -0.5,
+   "scroll": "#chart"
+  },
+  {
+   "cap": 5,
+   "plus": 0.3,
+   "point": "#chart"
+  },
+  {
+   "cap": 7,
+   "plus": 0.0,
+   "click": "#chart > div:nth-child(5) > button:nth-of-type(1)"
+  },
+  {
+   "cap": 7,
+   "plus": 0.8,
+   "click": "#chart > div:nth-child(5) > button:nth-of-type(1)"
+  },
+  {
+   "cap": 8,
+   "plus": 0.2,
+   "click": "#chart > div:nth-child(4) > button:nth-of-type(1)"
+  },
+  {
+   "cap": 8,
+   "plus": 1.0,
+   "click": "#chart > div:nth-child(6) > button:nth-of-type(3)"
+  },
+  {
+   "cap": 9,
+   "plus": 0.3,
+   "click": "#rand"
+  },
+  {
+   "cap": 11,
+   "plus": 0.2,
+   "click": "#chart > div:nth-child(3) > button:nth-of-type(2)"
+  },
+  {
+   "cap": 12,
+   "plus": 0.3,
+   "point": "#numDigit"
+  },
+  {
+   "cap": 13,
+   "plus": 0.2,
+   "point": "#numWords"
+  },
+  {
+   "cap": 15,
+   "plus": 0.0,
+   "point": "#numExp"
+  },
+  {
+   "cap": 16,
+   "plus": 0.0,
+   "click": "#size",
+   "js": "var s=document.getElementById('size'); s.value='6'; s.dispatchEvent(new Event('change',{bubbles:true}));"
+  },
+  {
+   "cap": 17,
+   "plus": 0.6,
+   "click": "#rand"
+  },
+  {
+   "cap": 19,
+   "plus": 0.0,
+   "click": "#chart > div:nth-child(2) > button:nth-of-type(2)"
+  },
+  {
+   "cap": 20,
+   "plus": -0.3,
+   "scroll": ".tip"
+  },
+  {
+   "cap": 20,
+   "plus": 0.2,
+   "point": ".tip"
+  },
+  {
+   "cap": 21,
+   "plus": -0.5,
+   "scrollTop": true
+  },
+  {
+   "cap": 21,
+   "plus": 0.2,
+   "click": "#t-quiz"
+  },
+  {
+   "cap": 23,
+   "plus": 0.0,
+   "point": "button.lvl[data-l='6']"
+  },
+  {
+   "cap": 24,
+   "plus": 0.2,
+   "click": "#qChoices",
+   "js": "var a=window.__pv.cur().ans,bs=[].slice.call(el.children),t=bs.filter(function(b){return b.textContent===a;})[0];t.click();"
+  },
+  {
+   "cap": 25,
+   "plus": 0.4,
+   "point": "#qFb"
+  },
+  {
+   "cap": 26,
+   "plus": 0.0,
+   "click": "#qNext"
+  },
+  {
+   "cap": 27,
+   "plus": -0.5,
+   "scrollTop": true
+  },
+  {
+   "cap": 27,
+   "plus": 0.0,
+   "point": "h1"
+  },
+  {
+   "cap": 28,
+   "plus": 0.5,
+   "hide": true
+  }
+ ],
+ "model_id": "eleven_multilingual_v2"
+}
