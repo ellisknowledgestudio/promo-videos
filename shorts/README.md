@@ -35,3 +35,15 @@ Captions must keep the same 11-part order as jobs/short-seasons.json. Text on th
 Copy the English job, translate say/show (same number of captions, same order, same colours), labels and endcard title, set lang and voice_id.
 Spanish Beatriz lGu3I0dvQCUf83ah6SoC · French Lucie YxrwjAKoUKULGd0g8K9Y · Greek Christina TaxceJVmw8PImjbbbz3w · English: James uf4Zsx78fMgPxfa98cUf.
 Moves on the board stay in English letters (Nf3), as on the website; say piece names in the language. English voice spellings: say "Nighdorf", "Rooie Lopez" (spell them normally in "show").
+
+## Making a new classroom scene
+Each classroom topic gets its own animation: `shorts/scenes/<topic>.html`. Copy seasons.html's skeleton. It must:
+- load short.css and lib.js, have `#cap` (the caption area, top 92-228 px) and an `#end` card, and work at 540 x 960 (drawn at double size);
+- define `init(job, times)` -> `{sounds: [[seconds, "knock"|"pop"|"whoosh"|"boom", loudness 0.15-0.4], ...]}` and `seek(t)`, which draws the whole frame for time t from scratch (no timers, no CSS animation, no randomness that changes between frames);
+- time everything with `cue(caption number + fraction, extra seconds)`, never fixed seconds, so translations re-time themselves;
+- keep every word on the picture in `job.labels`, so it can be translated, with room for text 40% longer than the English;
+- keep the action between y = 240 and y = 770 (YouTube covers the bottom, and the right edge below the middle);
+- be one big, real-looking thing that moves, filling the width. Never a web page, a frame, a wall of text or a tiny diagram. Draw it in canvas or SVG; no AI pictures, no stock photos, no characters.
+- For Greek, set the end card font to Inter (Baloo 2 has no Greek letters).
+Fact-check every claim and every picture (angles, sizes, which side is lit). Choose the surprising true thing about the topic as the hook, not "What is ...?".
+Watch translated captions for changed meaning: the first Spanish draft said the north "moves away from" the Sun, which was the myth the video was correcting.
