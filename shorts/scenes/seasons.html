@@ -18,9 +18,9 @@ function textures(){const mkc=()=>{const c=document.createElement('canvas');c.wi
    for(let c=0;c<3;c++){let q=mix(o[c],mix(e[c],[238,244,252][c],w),m);if(m<.5&&al>78)q=mix(q,[225,236,248][c],cl((al-78)/4));out[k][i*3+c]=mix(q,250,cloud)}}}}
  return out}
 function init(job,tm){JOB=job;TM=tm;TX=textures();const r=rnd(99);for(let i=0;i<260;i++)stars.push([r()*1080,r()*1920,r()*1.6+.5,r()]);
- const c=(a,p)=>cue(a,p);K={tilt:c(2.45),leave:c(5,-.1),june:c(6.05),oz:c(9.02),end:c(10,-.05)};
+ const c=(a,p)=>cue(a,p);K={tilt:c(2.45),leave:c(5,-.1),june:c(6.05),oz:c(9.02),end:c(10.45)};
  // th = place on the orbit (0 December, 180 June); f = camera on Earth (1) or on the Sun (0); s = pixels per unit; lon = longitude facing us
- KEY=[[-9,{th:0,f:.5,s:74,e:0,lon:80,snow:1}],[c(1),{th:0,f:.5,s:78,e:0,lon:84,snow:1},2],[c(2,-.1),{th:0,f:1,s:176,e:0,lon:90,snow:1},1],[c(4,-.1),{th:0,f:1,s:196,e:0,lon:90,snow:1},.9],
+ KEY=[[-9,{th:0,f:.5,s:70,e:0,lon:80,snow:1}],[c(1),{th:0,f:.5,s:73,e:0,lon:84,snow:1},2],[c(2,-.1),{th:0,f:1,s:176,e:0,lon:90,snow:1},1],[c(4,-.1),{th:0,f:1,s:196,e:0,lon:90,snow:1},.9],
   [K.leave,{th:8,f:0,s:43,e:24,lon:90,snow:1},.75],[K.leave+.55,{th:180,f:0,s:43,e:24,lon:270,snow:0},Math.max(1,K.june-K.leave-.5)],[K.june,{th:180,f:1,s:176,e:0,lon:270,snow:0},.9],[c(7,-.1),{th:180,f:1,s:190,e:0,lon:270,snow:0},.9],[K.oz-.15,{th:180,f:1,s:176,e:0,lon:415,snow:0},.9]];
  $('#end h1').innerHTML=job.endcard.title;seek(0);return{sounds:[[c(2,-.05),'whoosh',.2],[c(4.1),'pop',.25],[K.leave,'whoosh',.3],[K.june,'whoosh',.2],[c(7.05),'pop',.25],[K.oz,'whoosh',.2],[c(9.5),'pop',.25]]}}
 function state(t){let s={...KEY[0][1]};for(let i=1;i<KEY.length;i++){if(t<KEY[i][0])break;const p=io((t-KEY[i][0])/KEY[i][2]);for(const k in s)s[k]=k=='s'?Math.exp(mix(Math.log(s[k]),Math.log(KEY[i][1][k]),p)):mix(s[k],KEY[i][1][k],p)}return s}
@@ -54,10 +54,10 @@ function seek(t){const s=state(t),e=s.e*D,th=s.th*D;C.fillStyle='#050a1c';C.fill
   const ta=fade(t,K.tilt+.25,cue(3,-.05));if(ta>0){C.globalAlpha=ta;C.setLineDash([10,14]);C.lineWidth=5;C.beginPath();C.moveTo(cx,cy-R);C.lineTo(cx,cy-R*1.3);C.stroke();C.setLineDash([]);C.strokeStyle='#F4B942';C.lineWidth=8;C.beginPath();C.arc(cx,cy,R*1.2,-Math.PI/2,-Math.PI/2+TILT);C.stroke();txt('23.4°',cx+R*.8,cy-R*1.2,56,'#F4B942')}C.restore()}
  const lb=JOB.labels,pl=90*D-TILT;
  const a3=fade(t,cue(3,.1),K.leave-.1);if(a3>0){const b=fade(t,cue(4,.05),K.leave-.1);if(b>0)beam(cx,cy,R,-1,'#FF9D5A',b,io((t-cue(4))/.5));pin(cx,cy,R,pl+38*D,lb.uk,a3,90,58)}
- if(oa>0){C.globalAlpha=oa;txt(s.th<90?lb.dec:lb.jun,cx,cy+R+52,44,'#fff');C.globalAlpha=1}
+ if(oa>0){C.globalAlpha=oa;txt(s.th<90?lb.dec:lb.jun,Math.max(140,Math.min(940,cx)),cy+R+52,44,'#fff');C.globalAlpha=1}
  const a6=fade(t,K.june+.6,K.oz-.2);if(a6>0){const b=fade(t,cue(7,.05),K.oz-.2);if(b>0){const q=io((t-cue(7.5))/.5);beam(cx,cy,R,1,'#FFE34D',b,io((t-cue(7))/.4));if(q>0){C.save();C.globalAlpha=b;const sf=Math.sin(52*D),cf=Math.cos(52*D),pt=u=>[cx+R*(sf*Math.sin(TILT)+u*cf*Math.cos(TILT)),cy-R*(sf*Math.cos(TILT)-u*cf*Math.sin(TILT))],u0=-sf*Math.sin(TILT)/(cf*Math.cos(TILT));C.lineCap='round';C.lineWidth=15;[[1,mix(1,u0,q),'#FFE34D'],[u0,mix(u0,-1,q),'#5B7BD8']].forEach(z=>{C.strokeStyle=z[2];C.beginPath();C.moveTo(...pt(z[0]));C.lineTo(...pt(z[1]));C.stroke()});C.restore()}}pin(cx,cy,R,pl-38*D,lb.uk,a6,-92,58)}
- const a9=fade(t,cue(9,.75),K.end);if(a9>0)pin(cx,cy,R,pl-123*D,lb.oz,a9,-60,-64);
- if(t>K.oz+.6){const w=fade(t,cue(9.45),K.end);if(w>0){C.globalAlpha=w;txt(lb.summer,cx,cy-R*.42,64,'#F4B942');txt(lb.winter,cx,cy+R*.36,64,'#9fd0ff');C.globalAlpha=1}}
+ const a9=fade(t,cue(9,.6),K.end);if(a9>0)pin(cx,cy,R,pl-123*D,lb.oz,a9,-60,-64);
+ {const w=fade(t,cue(9.35),K.end);if(w>0){C.globalAlpha=w;txt(lb.summer,cx,cy-R*.42,64,'#F4B942');txt(lb.winter,cx,cy+R*.36,64,'#9fd0ff');C.globalAlpha=1}}
  if(t>=TM[8][0]-.05&&t<K.oz-.1){const p=ou((t-TM[8][0])/.3)}
  caption(t);$('#end').style.opacity=io((t-K.end)/.45)}
 </script>
