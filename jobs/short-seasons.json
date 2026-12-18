@@ -1,0 +1,71 @@
+{
+ "slug": "short-seasons",
+ "format": "short",
+ "scene": "seasons",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  1,
+  4,
+  8
+ ],
+ "captions": [
+  {
+   "say": "Earth is closest to the Sun in January.",
+   "show": "Earth is <b>closest</b> to the Sun in January"
+  },
+  {
+   "say": "So why is it winter in the UK?",
+   "show": "So why is it<br><i>winter</i> in the UK?"
+  },
+  {
+   "say": "It's not about distance. Earth is tilted.",
+   "show": "It’s not distance.<br>Earth is <b>tilted</b>"
+  },
+  {
+   "say": "In December, the north leans away from the Sun.",
+   "show": "In December, the north leans <i>away</i>"
+  },
+  {
+   "say": "So the sunlight hits at a low angle, spreads out, and feels weak.",
+   "show": "Sunlight spreads out<br>and feels <i>weak</i>"
+  },
+  {
+   "say": "Six months later,",
+   "show": "Six months later..."
+  },
+  {
+   "say": "the north leans towards the Sun.",
+   "show": "The north leans<br><b>towards</b> the Sun"
+  },
+  {
+   "say": "The light is stronger, and the days are longer.",
+   "show": "<b>Stronger</b> light,<br><b>longer</b> days"
+  },
+  {
+   "say": "That's summer!",
+   "show": "That’s <b>summer!</b>"
+  },
+  {
+   "say": "And in Australia? It's the opposite.",
+   "show": "And in Australia?<br>It’s the <u>opposite</u>"
+  },
+  {
+   "say": "Try it yourself, free, at Ellis Knowledge.",
+   "show": "Try it yourself,<br><b>free</b>"
+  }
+ ],
+ "labels": {
+  "km": "147 million km",
+  "jan": "early January",
+  "uk": "UK",
+  "oz": "Australia",
+  "dec": "December",
+  "jun": "June",
+  "summer": "SUMMER",
+  "winter": "WINTER"
+ },
+ "endcard": {
+  "title": "Free seasons tool"
+ }
+}
