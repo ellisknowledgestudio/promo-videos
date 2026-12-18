@@ -35,6 +35,15 @@ Common fields: slug, format, scene, lang, voice_id, captions `[{"say","show"}]`,
 ### Scene "seasons"
 Captions must keep the same 11-part order as jobs/short-seasons.json. Text on the picture is in `labels`.
 
+## Stagger between languages (James, 18 Dec 2026)
+All languages share the same accounts, so a translation posted straight after the English looks like a repeat to followers. Each topic therefore goes out one language at a time, at least a week apart: English first, then Spanish, then French, then Greek.
+
+**Earliest date** for a translation, counted from the English row's Run date in the Social Post Queue: Spanish +8 days, French +15, Greek +22 (the extra day is because English goes out the day after it is made). Never earlier than tomorrow. A language that doesn't exist for the topic leaves its week empty; don't pull the next one forward.
+- Social Post Queue: Run date = the earliest date. Make's foreign-language slots ignore an Approved row until its Run date arrives. English rows keep Run date = today.
+- Manual posts (TikTok and Pinterest): Post date = the earliest date and Status "Draft", NOT "Ready". The TikTok and Pinterest task takes every Ready row at once, whatever its date. English rows are "Ready" as before.
+
+**Daily release** (done by the Chess Shorts task, for classroom and chess): turn Draft translations into Ready two days before their Post date, after checking that the English has really gone out.
+
 ## Other languages
 Copy the English job, translate say/show (same number of captions, same order, same colours), labels and endcard title, set lang and voice_id.
 Spanish Beatriz lGu3I0dvQCUf83ah6SoC · French Lucie YxrwjAKoUKULGd0g8K9Y · Greek Christina TaxceJVmw8PImjbbbz3w · English: James uf4Zsx78fMgPxfa98cUf.
