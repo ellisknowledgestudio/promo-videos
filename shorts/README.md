@@ -5,7 +5,11 @@ Why: the template reels lost 86% of viewers in the first seconds (logo, web addr
 ## Rules
 1. **The payoff is on screen at 0.0 s.** Mate landing, queen gone, a surprising fact. No logo, link, "free tool" or intro.
 2. **Teach one thing** in 22-32 seconds. 9-13 captions. Short spoken sentences, one idea each.
-3. Shape: hook -> rewind/why -> the key moment -> the fix or the twist -> one closing line ("Drill the ... free, on my site").
+3. Shape: hook -> rewind/why -> the key moment -> the fix or the twist -> one closing line.
+   **Closing line for CHESS Shorts (James, 18 Dec 2026: the first one had 1,600 views and no follows): it asks for the follow.** Don't say "Drill the ... free, on my site" any more; the end card already shows the free trainer and the address. The older jobs (caro-kann-mate, legals-mate) still have the old line: don't copy it.
+   English, last caption: say "Follow me for a new trap every week." / show `Follow for a new<br><b>trap every week</b>` (if the topic isn't a trap: "a new chess idea every week").
+   Other languages don't come out weekly, so never promise "every week" there: the natural equivalent of "Follow me for more chess traps." (two short lines on screen, second one gold).
+   Classroom Shorts keep their own closing line.
 4. Logo and web address only on the end card (last caption).
 5. On-screen text is the caption ("show"): at most 2 short lines, one word or phrase coloured. `<b>` gold = key, `<i>` red = danger, `<u>` green = the fix. It may be shorter than what is said.
 6. Title for YouTube: the trap or the question, under 60 characters. Never "Free ... interactive tool" or #Shorts.
