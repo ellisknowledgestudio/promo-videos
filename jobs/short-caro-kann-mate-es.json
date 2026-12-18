@@ -1,0 +1,221 @@
+{
+ "slug": "short-caro-kann-mate-es",
+ "format": "short",
+ "scene": "chess",
+ "lang": "es",
+ "voice_id": "lGu3I0dvQCUf83ah6SoC",
+ "pauses": [
+  0,
+  3,
+  5,
+  7
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nd7 Qe2 Ngf6?? Nd6#",
+  "fix": "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nd7 Qe2 Ndf6!"
+ },
+ "captions": [
+  {
+   "say": "Jaque mate. En seis jugadas.",
+   "show": "<i>JAQUE MATE</i><br>en 6 jugadas"
+  },
+  {
+   "say": "Y esto es una Caro-Kann normal.",
+   "show": "y esto es una<br><b>Caro-Kann normal</b>"
+  },
+  {
+   "say": "Las negras toman el peón, las blancas recapturan,",
+   "show": "Negras toman,<br>blancas recapturan"
+  },
+  {
+   "say": "y las negras juegan caballo a d7. Buena jugada.",
+   "show": "Caballo a <b>d7</b>.<br><u>Buena jugada</u>"
+  },
+  {
+   "say": "Entonces las blancas juegan esto. Dama a e2.",
+   "show": "Y las blancas juegan...<br><b>Dama e2</b>"
+  },
+  {
+   "say": "Parece torpe, ¿verdad?",
+   "show": "Parece torpe,<br>¿verdad?"
+  },
+  {
+   "say": "Así que las negras sacan el caballo de rey...",
+   "show": "Las negras sacan<br>el caballo de rey"
+  },
+  {
+   "say": "y se acabó. Caballo d6 es jaque mate.",
+   "show": "<b>Caballo d6</b><br>es <i>jaque mate</i>"
+  },
+  {
+   "say": "El peón de e7 no puede capturar: está clavado por la dama.",
+   "show": "El peón e está <b>clavado</b><br>por la dama"
+  },
+  {
+   "say": "¿La solución? Usa el otro caballo.",
+   "show": "¿La solución? Usa<br>el <u>otro caballo</u>"
+  },
+  {
+   "say": "Ahora tu dama defiende d6, y estás bien.",
+   "show": "Ahora tu dama<br><b>defiende d6</b>"
+  },
+  {
+   "say": "Sígueme para más trampas de ajedrez.",
+   "show": "Sígueme para más<br><b>trampas de ajedrez</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:11",
+   "from": "main:10",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 1.35,
+   "run": "main:1:5",
+   "step": 0.2
+  },
+  {
+   "cap": 2.15,
+   "to": "main:6"
+  },
+  {
+   "cap": 2.75,
+   "to": "main:7"
+  },
+  {
+   "cap": 3.3,
+   "to": "main:8"
+  },
+  {
+   "cap": 4.6,
+   "to": "main:9",
+   "dur": 0.4
+  },
+  {
+   "cap": 6.6,
+   "to": "main:10"
+  },
+  {
+   "cap": 7.45,
+   "to": "main:11",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 9.05,
+   "to": "main:9",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 9.5,
+   "to": "fix:10",
+   "from": "main:9"
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "badge",
+   "sq": "d7",
+   "text": "✓",
+   "color": "green",
+   "cap": 3.6,
+   "end": 4.5
+  },
+  {
+   "type": "badge",
+   "sq": "f6",
+   "text": "??",
+   "cap": 6.95,
+   "end": 9
+  },
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 7.7,
+   "end": 9
+  },
+  {
+   "type": "shake",
+   "sq": "e7",
+   "cap": 8.05
+  },
+  {
+   "type": "arrow",
+   "from": "e2",
+   "to": "e8",
+   "color": "red",
+   "cap": 8.4,
+   "end": 9
+  },
+  {
+   "type": "badge",
+   "sq": "f6",
+   "text": "✓",
+   "color": "green",
+   "cap": 9.8
+  },
+  {
+   "type": "arrow",
+   "from": "d8",
+   "to": "d6",
+   "color": "green",
+   "cap": 10.15
+  },
+  {
+   "type": "square",
+   "sq": "d6",
+   "color": "green",
+   "cap": 10.3
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "e7",
+   "zoom": 1.4
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 7.3,
+   "on": "e6",
+   "zoom": 1.45
+  },
+  {
+   "cap": 8,
+   "on": "e6",
+   "zoom": 1.12
+  },
+  {
+   "cap": 9.2,
+   "on": "e6",
+   "zoom": 1.3
+  }
+ ],
+ "endcard": {
+  "cap": 11.15,
+  "title": "Entrenador gratis<br>de la Caro-Kann"
+ }
+}
