@@ -1,0 +1,37 @@
+# Full-screen Shorts (the style that replaced the template reels, Dec 2026)
+
+Why: the template reels lost 86% of viewers in the first seconds (logo, web address, tiny web page). These open on the action.
+
+## Rules
+1. **The payoff is on screen at 0.0 s.** Mate landing, queen gone, a surprising fact. No logo, link, "free tool" or intro.
+2. **Teach one thing** in 22-32 seconds. 9-13 captions. Short spoken sentences, one idea each.
+3. Shape: hook -> rewind/why -> the key moment -> the fix or the twist -> one closing line ("Drill the ... free, on my site").
+4. Logo and web address only on the end card (last caption).
+5. On-screen text is the caption ("show"): at most 2 short lines, one word or phrase coloured. `<b>` gold = key, `<i>` red = danger, `<u>` green = the fix. It may be shorter than what is said.
+6. Title for YouTube: the trap or the question, under 60 characters. Never "Free ... interactive tool" or #Shorts.
+7. Facts and moves must be right. Chess lines come from the site's own pages, are replayed by the builder (an illegal move or false # stops the build) and the "fix" is engine-checked.
+
+## Making one
+`jobs/short-<topic>.json` (English) or `jobs/short-<topic>-es|fr|el.json`, with `"format": "short"`. Pushing it builds the video like any other job
+(only the jobs in the LAST commit of a push are built). Test first, silent, with a contact sheet:
+
+    python3 shorts/make_short.py jobs/short-x.json --silent --sheet /tmp/sheet.jpg      (add --out /tmp/x.mp4 for a film)
+
+Common fields: slug, format, scene, lang, voice_id, captions `[{"say","show"}]`, pauses (caption numbers followed by a 0.3 s breath), endcard.
+**Timing:** `"cap": 3.5` means halfway through caption 3 (from 0); `"plus"` adds seconds. Nothing is in fixed seconds, so other languages re-time themselves.
+
+### Scene "chess" (see jobs/short-caro-kann-mate.json and jobs/short-legals-mate.json)
+- `lines`: named move lists in SAN from the start; add ! ? ?? to a move to show it. `orient`: white or black at the bottom (the side being taught).
+- `play`: `{"cap","to":"main:11"}` = position after 11 half-moves. `"from"` when jumping between lines or for the opening shot; `"run":"main:1:7","step":0.2` plays several quickly; `"hit":true` = boom and shake (the mate); `"quiet":true` = no knock (rewinds).
+- First `play` item: the key move itself, `"plus":-0.12`, `"hit":true`, so frame 0 is mid-move.
+- `marks`: arrow (from, to, color), badge (sq, text, color), glow (red king), square (sq, color), shake (sq); each with `cap` and `end`.
+- `cam`: `{"cap","on":"e7","zoom":1.4}`. Zoom 1 = whole board. Zoom for the key moment only, and keep every piece being talked about in view.
+- `endcard`: `{"cap": <last caption>.15, "title": "Free ...<br>trainer"}`
+
+### Scene "seasons"
+Captions must keep the same 11-part order as jobs/short-seasons.json. Text on the picture is in `labels`.
+
+## Other languages
+Copy the English job, translate say/show (same number of captions, same order, same colours), labels and endcard title, set lang and voice_id.
+Spanish Beatriz lGu3I0dvQCUf83ah6SoC · French Lucie YxrwjAKoUKULGd0g8K9Y · Greek Christina TaxceJVmw8PImjbbbz3w · English: James uf4Zsx78fMgPxfa98cUf.
+Moves on the board stay in English letters (Nf3), as on the website; say piece names in the language. English voice spellings: say "Nighdorf", "Rooie Lopez" (spell them normally in "show").

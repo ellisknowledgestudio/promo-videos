@@ -1,0 +1,7 @@
+@font-face{font-family:Inter;font-weight:100 900;src:url(assets/inter-latin-wght-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Inter;font-weight:100 900;src:url(assets/inter-latin-ext-wght-normal.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Inter;font-weight:100 900;src:url(assets/inter-greek-wght-normal.woff2);unicode-range:U+0370-03FF}
+@font-face{font-family:Fraunces;font-weight:100 900;src:url(assets/fraunces-latin-wght-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:540px;height:960px;overflow:hidden}body{position:relative;color:#fff;font-family:Inter}
+#cap{position:absolute;left:24px;right:24px;top:92px;height:136px;display:flex;align-items:flex-end;justify-content:center;text-align:center;z-index:50}
+#cap div{font-weight:850;font-size:47px;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}#cap b{font-weight:850;color:#F4B942}#cap i{font-style:normal;color:#FF5A4F}#cap u{text-decoration:none;color:#6BD98A}

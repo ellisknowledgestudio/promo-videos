@@ -260,6 +260,10 @@ def main():
     ap.add_argument("--out", required=True); ap.add_argument("--silent", action="store_true")
     a = ap.parse_args()
     job = json.load(open(a.job))
+    if job.get("format") == "short":      # full-screen Shorts (Dec 2026 style): shorts/make_short.py builds these
+        here = os.path.dirname(os.path.abspath(__file__))
+        sh([sys.executable, os.path.join(here, "shorts", "make_short.py"), a.job, "--out", a.out] + (["--silent"] if a.silent else []))
+        return
     work = tempfile.mkdtemp()
     mp3 = os.path.join(work, "voice.mp3")
     times = None if a.silent else tts(job, mp3)
