@@ -1,0 +1,72 @@
+{
+ "slug": "short-seasons-es",
+ "format": "short",
+ "scene": "seasons",
+ "lang": "es",
+ "voice_id": "lGu3I0dvQCUf83ah6SoC",
+ "pauses": [
+  1,
+  4,
+  8,
+  9
+ ],
+ "captions": [
+  {
+   "say": "La Tierra está más cerca del Sol en enero.",
+   "show": "En enero la Tierra está<br><b>más cerca</b> del Sol"
+  },
+  {
+   "say": "Entonces, ¿por qué es invierno en Europa?",
+   "show": "¿Por qué es<br><i>invierno</i> en Europa?"
+  },
+  {
+   "say": "No es por la distancia. La Tierra está inclinada.",
+   "show": "No es la distancia.<br>Está <b>inclinada</b>"
+  },
+  {
+   "say": "En diciembre, el norte se inclina hacia el lado contrario al Sol.",
+   "show": "El norte se inclina<br>al <i>lado contrario</i>"
+  },
+  {
+   "say": "Por eso la luz llega en diagonal, se reparte y calienta menos.",
+   "show": "La luz se reparte<br>y calienta <i>menos</i>"
+  },
+  {
+   "say": "Seis meses después,",
+   "show": "Seis meses después..."
+  },
+  {
+   "say": "el norte se inclina hacia el Sol.",
+   "show": "El norte se inclina<br><b>hacia</b> el Sol"
+  },
+  {
+   "say": "La luz es más fuerte, y los días son más largos.",
+   "show": "Luz más <b>fuerte</b>,<br>días más <b>largos</b>"
+  },
+  {
+   "say": "¡Es verano!",
+   "show": "¡Es <b>verano</b>!"
+  },
+  {
+   "say": "¿Y en Australia? Es al revés.",
+   "show": "¿Y en Australia?<br>Es al <u>revés</u>"
+  },
+  {
+   "say": "Pruébalo tú mismo, gratis, en Ellis Knowledge.",
+   "show": "Pruébalo tú,<br><b>gratis</b>"
+  }
+ ],
+ "labels": {
+  "km": "147 millones de km",
+  "jan": "principios de enero",
+  "uk": "Europa",
+  "oz": "Australia",
+  "dec": "Diciembre",
+  "jun": "Junio",
+  "summer": "VERANO",
+  "winter": "INVIERNO"
+ },
+ "endcard": {
+  "title": "Las estaciones,<br>gratis"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "short-seasons-fr",
+ "format": "short",
+ "scene": "seasons",
+ "lang": "fr",
+ "voice_id": "YxrwjAKoUKULGd0g8K9Y",
+ "pauses": [
+  1,
+  4,
+  8,
+  9
+ ],
+ "captions": [
+  {
+   "say": "C'est en janvier que la Terre est la plus proche du Soleil.",
+   "show": "En janvier, la Terre est<br>au <b>plus près</b> du Soleil"
+  },
+  {
+   "say": "Alors, pourquoi est-ce l'hiver en Europe ?",
+   "show": "Alors pourquoi<br>l’<i>hiver</i> en Europe ?"
+  },
+  {
+   "say": "Ce n'est pas la distance. La Terre est inclinée.",
+   "show": "Pas la distance.<br>La Terre est <b>inclinée</b>"
+  },
+  {
+   "say": "En décembre, le nord penche du côté opposé au Soleil.",
+   "show": "En décembre, le nord<br>penche à l’<i>opposé</i>"
+  },
+  {
+   "say": "La lumière arrive de biais, s'étale, et chauffe moins.",
+   "show": "La lumière s’étale<br>et chauffe <i>moins</i>"
+  },
+  {
+   "say": "Six mois plus tard,",
+   "show": "Six mois plus tard..."
+  },
+  {
+   "say": "le nord penche vers le Soleil.",
+   "show": "Le nord penche<br><b>vers</b> le Soleil"
+  },
+  {
+   "say": "La lumière est plus forte, et les jours sont plus longs.",
+   "show": "Lumière plus <b>forte</b>,<br>jours plus <b>longs</b>"
+  },
+  {
+   "say": "C'est l'été !",
+   "show": "C’est l’<b>été</b> !"
+  },
+  {
+   "say": "Et en Australie ? C'est l'inverse.",
+   "show": "Et en Australie ?<br>C’est l’<u>inverse</u>"
+  },
+  {
+   "say": "Essaie toi-même, gratuitement, sur Ellis Knowledge.",
+   "show": "Essaie toi-même,<br>c’est <b>gratuit</b>"
+  }
+ ],
+ "labels": {
+  "km": "147 millions de km",
+  "jan": "début janvier",
+  "uk": "Europe",
+  "oz": "Australie",
+  "dec": "Décembre",
+  "jun": "Juin",
+  "summer": "ÉTÉ",
+  "winter": "HIVER",
+  "tilt": "23,4°"
+ },
+ "endcard": {
+  "title": "Les saisons,<br>gratuitement"
+ }
+}
