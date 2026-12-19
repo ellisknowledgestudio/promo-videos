@@ -1,0 +1,22 @@
+{
+ "slug": "short-slow-electrons",
+ "format": "short",
+ "scene": "electrons",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [1, 2, 4, 6, 8],
+ "captions": [
+  {"say": "The electrons in this wire are slower than a snail.", "show": "Electrons in a wire are<br><i>slower than a snail</i>"},
+  {"say": "In one hour, they move about twenty-six centimetres.", "show": "In one hour they move<br>about <b>26 cm</b>"},
+  {"say": "So why does the bulb light up instantly?", "show": "So why does the bulb<br>light <b>instantly?</b>"},
+  {"say": "Because the wire is already full of electrons.", "show": "The wire is already<br><b>full</b> of electrons"},
+  {"say": "Flick the switch, and they all start moving together.", "show": "Flick the switch: they<br>all move <b>together</b>"},
+  {"say": "Think of a tube full of marbles.", "show": "Think of a tube<br>full of <b>marbles</b>"},
+  {"say": "Push one in, and one pops straight out of the other end.", "show": "Push one in,<br>one <b>pops out</b>"},
+  {"say": "In the wire, that push travels at over a hundred million metres a second.", "show": "That push: over<br><b>100 million m/s</b>"},
+  {"say": "The electrons themselves? They just crawl.", "show": "The electrons?<br>They just <i>crawl</i>"},
+  {"say": "Build your own circuit, free, at Ellis Knowledge.", "show": "Build your own circuit,<br><b>free</b>"}
+ ],
+ "labels": {"wire": "1 amp, 1 mm² copper wire", "hour": "1 hour", "cm": "cm", "dist": "26 cm", "slow": "slowed right down"},
+ "endcard": {"title": "Free circuit builder"}
+}

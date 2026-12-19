@@ -35,6 +35,9 @@ Common fields: slug, format, scene, lang, voice_id, captions `[{"say","show"}]`,
 ### Scene "seasons"
 Captions must keep the same 11-part order as jobs/short-seasons.json. Text on the picture is in `labels`.
 
+### Scene "electrons"
+Captions must keep the same 10-part order as jobs/short-slow-electrons.json (snail, one hour, bulb, full wire, switch, marbles, push, speed, crawl, close). Text on the picture is in `labels`. Figures: 1 A in 1 mm² copper = 0.075 mm/s = about 26 cm an hour; the signal goes at 50-99% of light speed.
+
 ## Old template reels are paused (James, 19 Dec 2026)
 The new Shorts got 4,600-7,200 Instagram views each; the old template reels got about 115. Every unposted old one (video file name WITHOUT "short-") is on hold: Status "Paused" in the Social Post Queue and "Draft" in Manual posts. Never approve, release, schedule or make one, in any language, unless James asks. The daily release below is only for rows whose video file name contains "short-".
 
