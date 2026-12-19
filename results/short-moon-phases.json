@@ -1,0 +1,66 @@
+{
+ "slug": "short-moon-phases",
+ "status": "ok",
+ "tag": "reel-short-moon-phases-20261219-185114",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-moon-phases-20261219-185114.mp4",
+ "job": "jobs/short-moon-phases.json",
+ "built": "2026-12-19T18:52:33.473024Z",
+ "seconds": 28.82,
+ "captions": [
+  [
+   "This is not the Earth's shadow.",
+   0,
+   1.52
+  ],
+  [
+   "So why does the Moon change shape?",
+   1.66,
+   3.37
+  ],
+  [
+   "It doesn't. The Sun always lights half of it.",
+   3.71,
+   6.59
+  ],
+  [
+   "But the Moon goes round the Earth, about once a month.",
+   6.65,
+   9.22
+  ],
+  [
+   "Here, the sunny half faces away. A new Moon.",
+   9.64,
+   12.51
+  ],
+  [
+   "A week later, we see half of the sunny side.",
+   12.87,
+   15.74
+  ],
+  [
+   "Another week, and we see it all. A full Moon!",
+   15.97,
+   18.58
+  ],
+  [
+   "Then it shrinks back again.",
+   18.9,
+   20.31
+  ],
+  [
+   "Same Moon. Only our view changed.",
+   20.47,
+   22.7
+  ],
+  [
+   "And in Australia? It looks upside down.",
+   23.16,
+   25.44
+  ],
+  [
+   "Try it yourself, free, at Ellis Knowledge.",
+   25.78,
+   28.12
+  ]
+ ]
+}
