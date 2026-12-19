@@ -1,0 +1,66 @@
+{
+ "slug": "short-siberian-trap",
+ "status": "ok",
+ "tag": "reel-short-siberian-trap-20261219-191823",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-siberian-trap-20261219-191823.mp4",
+ "job": "jobs/short-siberian-trap.json",
+ "built": "2026-12-19T19:19:41.417180Z",
+ "seconds": 35.29,
+ "captions": [
+  [
+   "White wins a knight. And gets checkmated.",
+   0,
+   2.55
+  ],
+  [
+   "This is the Siberian Trap, in the Smith-Morra Gambit.",
+   2.97,
+   6.31
+  ],
+  [
+   "Black puts the queen on c7, aiming at h2.",
+   6.65,
+   9.56
+  ],
+  [
+   "White castles and plays queen e2. All normal.",
+   9.92,
+   13.19
+  ],
+  [
+   "Knight to g4. Two attackers on h2.",
+   13.65,
+   16.38
+  ],
+  [
+   "White kicks it with h3. Mistake.",
+   16.8,
+   19.15
+  ],
+  [
+   "Knight to d4! It hits the queen, and the knight guarding h2.",
+   19.46,
+   23.43
+  ],
+  [
+   "Take it, and queen h2 is mate.",
+   23.69,
+   26.15
+  ],
+  [
+   "The fix? Rook to d1, not h3.",
+   26.52,
+   29.39
+  ],
+  [
+   "Now knight d4 just loses a piece.",
+   29.81,
+   32.05
+  ],
+  [
+   "Follow me for a new trap every day.",
+   32.36,
+   34.59
+  ]
+ ]
+}
