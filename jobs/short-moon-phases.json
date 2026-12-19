@@ -1,0 +1,72 @@
+{
+ "slug": "short-moon-phases",
+ "format": "short",
+ "scene": "moon",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  1,
+  4,
+  6,
+  8,
+  9
+ ],
+ "captions": [
+  {
+   "say": "This is not the Earth's shadow.",
+   "show": "This is <i>not</i><br>Earth’s shadow"
+  },
+  {
+   "say": "So why does the Moon change shape?",
+   "show": "So why does the Moon<br><b>change shape?</b>"
+  },
+  {
+   "say": "It doesn't. The Sun always lights half of it.",
+   "show": "It doesn’t. The Sun<br>always lights <b>half</b>"
+  },
+  {
+   "say": "But the Moon goes round the Earth, about once a month.",
+   "show": "It goes round the Earth<br><b>once a month</b>"
+  },
+  {
+   "say": "Here, the sunny half faces away. A new Moon.",
+   "show": "The sunny half<br>faces <i>away</i> from us"
+  },
+  {
+   "say": "A week later, we see half of the sunny side.",
+   "show": "A week later, we see<br><b>half</b> the sunny side"
+  },
+  {
+   "say": "Another week, and we see it all. A full Moon!",
+   "show": "Another week:<br>we see it <b>all</b>"
+  },
+  {
+   "say": "Then it shrinks back again.",
+   "show": "Then it shrinks<br>back again"
+  },
+  {
+   "say": "Same Moon. Only our view changed.",
+   "show": "Same Moon. Only<br>our <b>view</b> changed"
+  },
+  {
+   "say": "And in Australia? It looks upside down.",
+   "show": "And in Australia?<br>It’s <u>upside down</u>"
+  },
+  {
+   "say": "Try it yourself, free, at Ellis Knowledge.",
+   "show": "Try it yourself,<br><b>free</b>"
+  }
+ ],
+ "labels": {
+  "sun": "sunlight",
+  "earth": "Earth",
+  "view": "seen from Earth",
+  "neu": "new Moon",
+  "fq": "first quarter",
+  "full": "full Moon",
+  "oz": "seen from Australia"
+ },
+ "endcard": {
+  "title": "Free Moon<br>phases tool"
+ }
+}

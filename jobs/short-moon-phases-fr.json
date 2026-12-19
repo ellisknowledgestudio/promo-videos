@@ -1,0 +1,72 @@
+{
+ "slug": "short-moon-phases-fr",
+ "format": "short",
+ "scene": "moon",
+ "lang": "fr",
+ "voice_id": "YxrwjAKoUKULGd0g8K9Y",
+ "pauses": [
+  1,
+  4,
+  6,
+  8,
+  9
+ ],
+ "captions": [
+  {
+   "say": "Ce n'est pas l'ombre de la Terre.",
+   "show": "Ce n’est <i>pas</i><br>l’ombre de la Terre"
+  },
+  {
+   "say": "Alors, pourquoi la Lune change-t-elle de forme ?",
+   "show": "Alors pourquoi la Lune<br><b>change de forme ?</b>"
+  },
+  {
+   "say": "Elle ne change pas. Le Soleil en éclaire toujours la moitié.",
+   "show": "Le Soleil en éclaire<br>toujours la <b>moitié</b>"
+  },
+  {
+   "say": "Mais la Lune tourne autour de la Terre, environ une fois par mois.",
+   "show": "Un tour de la Terre<br><b>une fois par mois</b>"
+  },
+  {
+   "say": "Ici, la moitié éclairée est tournée de l'autre côté. C'est la nouvelle lune.",
+   "show": "La moitié éclairée<br>est de l’<i>autre côté</i>"
+  },
+  {
+   "say": "Une semaine plus tard, on voit la moitié du côté éclairé.",
+   "show": "Une semaine plus tard :<br>on en voit la <b>moitié</b>"
+  },
+  {
+   "say": "Encore une semaine, et on le voit en entier. La pleine lune !",
+   "show": "Encore une semaine :<br>on le voit <b>en entier</b>"
+  },
+  {
+   "say": "Puis elle rétrécit de nouveau.",
+   "show": "Puis elle rétrécit<br>de nouveau"
+  },
+  {
+   "say": "C'est la même Lune. Seul notre point de vue a changé.",
+   "show": "Même Lune. Seul le<br><b>point de vue</b> change"
+  },
+  {
+   "say": "Et en Australie ? On la voit à l'envers.",
+   "show": "Et en Australie ?<br>Elle est <u>à l’envers</u>"
+  },
+  {
+   "say": "Essaie toi-même, gratuitement, sur Ellis Knowledge.",
+   "show": "Essaie toi-même,<br>c’est <b>gratuit</b>"
+  }
+ ],
+ "labels": {
+  "sun": "lumière du Soleil",
+  "earth": "Terre",
+  "view": "vue de la Terre",
+  "neu": "nouvelle lune",
+  "fq": "premier quartier",
+  "full": "pleine lune",
+  "oz": "vue d’Australie"
+ },
+ "endcard": {
+  "title": "Les phases<br>de la Lune"
+ }
+}

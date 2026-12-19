@@ -1,0 +1,72 @@
+{
+ "slug": "short-moon-phases-es",
+ "format": "short",
+ "scene": "moon",
+ "lang": "es",
+ "voice_id": "lGu3I0dvQCUf83ah6SoC",
+ "pauses": [
+  1,
+  4,
+  6,
+  8,
+  9
+ ],
+ "captions": [
+  {
+   "say": "Esto no es la sombra de la Tierra.",
+   "show": "Esto <i>no</i> es la<br>sombra de la Tierra"
+  },
+  {
+   "say": "Entonces, ¿por qué la Luna cambia de forma?",
+   "show": "¿Por qué la Luna<br><b>cambia de forma?</b>"
+  },
+  {
+   "say": "No cambia. El Sol siempre ilumina la mitad.",
+   "show": "El Sol siempre<br>ilumina la <b>mitad</b>"
+  },
+  {
+   "say": "Pero la Luna da una vuelta a la Tierra, más o menos una vez al mes.",
+   "show": "Da una vuelta a la Tierra<br><b>una vez al mes</b>"
+  },
+  {
+   "say": "Aquí, la mitad iluminada mira hacia el otro lado. Es luna nueva.",
+   "show": "La mitad iluminada<br>mira al <i>otro lado</i>"
+  },
+  {
+   "say": "Una semana después, vemos la mitad del lado iluminado.",
+   "show": "Una semana después<br>vemos la <b>mitad</b>"
+  },
+  {
+   "say": "Otra semana, y lo vemos entero. ¡Luna llena!",
+   "show": "Otra semana:<br>lo vemos <b>entero</b>"
+  },
+  {
+   "say": "Después, se va encogiendo otra vez.",
+   "show": "Después se encoge<br>otra vez"
+  },
+  {
+   "say": "Es la misma Luna. Solo cambió cómo la vemos.",
+   "show": "La misma Luna. Solo<br>cambió <b>cómo la vemos</b>"
+  },
+  {
+   "say": "¿Y en el hemisferio sur? Se ve al revés.",
+   "show": "¿Y en el hemisferio sur?<br>Se ve <u>al revés</u>"
+  },
+  {
+   "say": "Pruébalo tú mismo, gratis, en Ellis Knowledge.",
+   "show": "Pruébalo tú,<br><b>gratis</b>"
+  }
+ ],
+ "labels": {
+  "sun": "luz del Sol",
+  "earth": "Tierra",
+  "view": "vista desde la Tierra",
+  "neu": "luna nueva",
+  "fq": "cuarto creciente",
+  "full": "luna llena",
+  "oz": "vista desde el sur"
+ },
+ "endcard": {
+  "title": "Las fases de la Luna,<br>gratis"
+ }
+}
