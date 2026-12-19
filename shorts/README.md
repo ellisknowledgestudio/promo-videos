@@ -35,6 +35,9 @@ Common fields: slug, format, scene, lang, voice_id, captions `[{"say","show"}]`,
 ### Scene "seasons"
 Captions must keep the same 11-part order as jobs/short-seasons.json. Text on the picture is in `labels`.
 
+## Old template reels are paused (James, 19 Dec 2026)
+The new Shorts got 4,600-7,200 Instagram views each; the old template reels got about 115. Every unposted old one (video file name WITHOUT "short-") is on hold: Status "Paused" in the Social Post Queue and "Draft" in Manual posts. Never approve, release, schedule or make one, in any language, unless James asks. The daily release below is only for rows whose video file name contains "short-".
+
 ## Stagger between languages (James, 18 Dec 2026)
 All languages share the same accounts, so a translation posted straight after the English looks like a repeat to followers. Each topic therefore goes out one language at a time, at least a week apart: English first, then Spanish, then French, then Greek.
 
