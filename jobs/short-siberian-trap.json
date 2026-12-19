@@ -1,0 +1,250 @@
+{
+ "slug": "short-siberian-trap",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  1,
+  3,
+  7
+ ],
+ "orient": "black",
+ "lines": {
+  "main": "e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 e6 Bc4 Qc7 O-O Nf6 Qe2 Ng4 h3?? Nd4! Nxd4 Qh2#",
+  "fix": "e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 e6 Bc4 Qc7 O-O Nf6 Qe2 Ng4 Rd1!"
+ },
+ "captions": [
+  {
+   "say": "White wins a knight. And gets checkmated.",
+   "show": "White wins a knight...<br><i>and gets mated</i>"
+  },
+  {
+   "say": "This is the Siberian Trap, in the Smith-Morra Gambit.",
+   "show": "The <b>Siberian Trap</b><br>Smith-Morra Gambit"
+  },
+  {
+   "say": "Black puts the queen on c7, aiming at h2.",
+   "show": "Queen c7<br><b>aims at h2</b>"
+  },
+  {
+   "say": "White castles and plays queen e2. All normal.",
+   "show": "Castles, queen e2.<br><b>All normal</b>"
+  },
+  {
+   "say": "Knight to g4. Two attackers on h2.",
+   "show": "Knight g4.<br><i>Two attackers on h2</i>"
+  },
+  {
+   "say": "White kicks it with h3. Mistake.",
+   "show": "h3?<br><i>The mistake</i>"
+  },
+  {
+   "say": "Knight to d4! It hits the queen, and the knight guarding h2.",
+   "show": "<b>Knight d4!</b><br>Queen and knight hit"
+  },
+  {
+   "say": "Take it, and queen h2 is mate.",
+   "show": "Take it...<br><i>Queen h2 mate</i>"
+  },
+  {
+   "say": "The fix? Rook to d1, not h3.",
+   "show": "The fix?<br><u>Rook d1, not h3</u>"
+  },
+  {
+   "say": "Now knight d4 just loses a piece.",
+   "show": "Now knight d4<br><b>just loses a piece</b>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:20",
+   "from": "main:19",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 1.4,
+   "run": "main:1:7",
+   "step": 0.2
+  },
+  {
+   "cap": 2,
+   "run": "main:8:11",
+   "step": 0.2
+  },
+  {
+   "cap": 2.4,
+   "to": "main:12",
+   "dur": 0.4
+  },
+  {
+   "cap": 3.05,
+   "to": "main:13"
+  },
+  {
+   "cap": 3.3,
+   "to": "main:14"
+  },
+  {
+   "cap": 3.55,
+   "to": "main:15"
+  },
+  {
+   "cap": 4.2,
+   "to": "main:16",
+   "dur": 0.4
+  },
+  {
+   "cap": 5.3,
+   "to": "main:17"
+  },
+  {
+   "cap": 6.1,
+   "to": "main:18",
+   "dur": 0.4
+  },
+  {
+   "cap": 7.05,
+   "to": "main:19"
+  },
+  {
+   "cap": 7.5,
+   "to": "main:20",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 8.05,
+   "to": "main:16",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 8.45,
+   "to": "fix:17",
+   "from": "main:16"
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "g1",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "c7",
+   "to": "h2",
+   "color": "red",
+   "cap": 2.6,
+   "end": 3
+  },
+  {
+   "type": "arrow",
+   "from": "c7",
+   "to": "h2",
+   "color": "red",
+   "cap": 4.5,
+   "end": 5.2
+  },
+  {
+   "type": "arrow",
+   "from": "g4",
+   "to": "h2",
+   "color": "red",
+   "cap": 4.5,
+   "end": 5.2
+  },
+  {
+   "type": "badge",
+   "sq": "h3",
+   "text": "??",
+   "cap": 5.5,
+   "end": 8
+  },
+  {
+   "type": "arrow",
+   "from": "d4",
+   "to": "e2",
+   "color": "gold",
+   "cap": 6.4,
+   "end": 7
+  },
+  {
+   "type": "arrow",
+   "from": "d4",
+   "to": "f3",
+   "color": "gold",
+   "cap": 6.55,
+   "end": 7
+  },
+  {
+   "type": "glow",
+   "sq": "g1",
+   "cap": 7.75,
+   "end": 8
+  },
+  {
+   "type": "badge",
+   "sq": "d1",
+   "text": "✓",
+   "color": "green",
+   "cap": 8.7
+  },
+  {
+   "type": "arrow",
+   "from": "d1",
+   "to": "d4",
+   "color": "green",
+   "cap": 9.15
+  },
+  {
+   "type": "square",
+   "sq": "d4",
+   "color": "green",
+   "cap": 9.3
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "f2",
+   "zoom": 1.35
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 7.4,
+   "on": "f2",
+   "zoom": 1.3
+  },
+  {
+   "cap": 8,
+   "on": "d4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 10.15,
+  "title": "Free Smith-Morra<br>trainer"
+ }
+}
