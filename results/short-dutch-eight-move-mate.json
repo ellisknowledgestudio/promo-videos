@@ -1,0 +1,66 @@
+{
+ "slug": "short-dutch-eight-move-mate",
+ "status": "ok",
+ "tag": "reel-short-dutch-eight-move-mate-20261220-191854",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-dutch-eight-move-mate-20261220-191854.mp4",
+ "job": "jobs/short-dutch-eight-move-mate.json",
+ "built": "2026-12-20T19:20:31.098670Z",
+ "seconds": 30.47,
+ "captions": [
+  [
+   "White gives away the queen. And mates.",
+   0,
+   2.31
+  ],
+  [
+   "Dutch Defence. Black chases the bishop.",
+   2.65,
+   5.03
+  ],
+  [
+   "Then pawn f4. The bishop looks trapped.",
+   5.12,
+   7.83
+  ],
+  [
+   "White ignores it. Pawn e3!",
+   7.9,
+   10.3
+  ],
+  [
+   "Take the bishop, and queen h5 is mate.",
+   10.46,
+   13.23
+  ],
+  [
+   "Black covers h5, then g6 with the rook.",
+   13.56,
+   16.35
+  ],
+  [
+   "Queen takes h5, check! Rook takes...",
+   16.66,
+   19.54
+  ],
+  [
+   "and bishop g6 is mate.",
+   19.9,
+   21.89
+  ],
+  [
+   "The fix? Knight f6, not pawn f4.",
+   22.21,
+   25.46
+  ],
+  [
+   "Don't open your king to chase a bishop.",
+   25.68,
+   27.6
+  ],
+  [
+   "Follow me for a new trap every day.",
+   27.74,
+   29.77
+  ]
+ ]
+}
