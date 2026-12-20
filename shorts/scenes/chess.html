@@ -6,11 +6,13 @@
 svg{position:absolute;inset:0;width:520px;height:520px;overflow:visible;z-index:30}
 .bd{position:absolute;min-width:30px;height:30px;border-radius:15px;font:800 17px/30px Inter;text-align:center;color:#fff;box-shadow:0 2px 6px #0008;z-index:40}
 #mv{position:absolute;left:14px;top:782px;font:700 25px Inter;color:#EDE6D0}
+#ev{position:absolute;left:10px;top:234px;width:520px;height:9px;border-radius:5px;background:#0b0d0a;overflow:hidden;display:none}#ev i{position:absolute;left:0;top:0;height:9px;background:#EDE6D0}
+#en{display:none;margin-left:14px;padding:2px 12px;border-radius:9px;background:#EDE6D0;color:#1b2116}
 #end{position:absolute;inset:0;background:#10140de8;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 #end img{width:190px;margin-bottom:26px}#end h1{font:700 45px/1.1 Fraunces,Inter;color:#EDE6D0;padding:0 20px}#end p{font:700 25px Inter;color:#F4B942;margin-top:20px}</style>
-<div id=cap><div></div></div><div id=f><div id=b></div><div id=end><img src="assets/logo_a.png"><h1></h1><p>chess.ellisknowledgestudio.com</p></div></div><div id=mv></div>
+<div id=cap><div></div></div><div id=f><div id=b></div><div id=end><img src="assets/logo_a.png"><h1></h1><p>chess.ellisknowledgestudio.com</p></div></div><div id=ev><i></i></div><div id=mv><span></span><span id=en></span></div>
 <script>
-const Q=65,B=$('#b'),COL={red:'#e23b2e',green:'#2fa45a',gold:'#E8BE3C'};let fl=0,pcs=[],T=[],CAM=[],MK=[],svg,H,tEnd;
+const QK=[],Q=65,B=$('#b'),COL={red:'#e23b2e',green:'#2fa45a',gold:'#E8BE3C'};let fl=0,pcs=[],T=[],CAM=[],MK=[],svg,ck,H,tEnd;
 const xy=s=>{const x=s.charCodeAt(0)-97,y=8-s[1];return fl?[7-x,7-y]:[x,y]};
 const mk=(c,st)=>{const d=document.createElement('div');d.className=c;if(st)d.style.cssText=st;B.appendChild(d);return d};
 const put=(e,s,o)=>{const[x,y]=xy(s);e.style.left=x*Q+'px';e.style.top=y*Q+'px';e.style.opacity=o};
@@ -22,23 +24,32 @@ function init(job,tm){JOB=job;TM=tm;fl=job.orient=='black'?1:0;
  job.play.forEach((p,i)=>{const t=cue(p.cap,p.plus);if(p.run){const[l,a,b]=p.run.split(':');for(let k=+a;k<=+b;k++)T.push([t+(k-a)*(p.step||.2),N[l][k],p.dur||.17,.16])}
   else T.push([t,key(p.to),p.dur||.34,p.quiet?0:p.hit?.42:.27,p.from&&key(p.from)])});
  T.sort((a,b)=>a[0]-b[0]);SND=T.filter(x=>x[3]).map(x=>[Math.max(0,x[0]+x[2]*.85),'knock',x[3]]);job.play.filter(p=>p.hit).forEach(p=>SND.push([Math.max(0,cue(p.cap,p.plus)+(p.dur||.34)),'boom',.34]));
+ job.play.filter(p=>p.quake).forEach(p=>{const n=key(p.to),t=cue(p.cap,p.plus)+(p.dur||.34)*.85;QK.push({t,d:p.quake,sq:n.m[1],c:cracks(n.m[1])});SND.push([Math.max(0,t),'rumble',.3])});
  T[0][0]=Math.min(T[0][0],-.12);
  MK=(job.marks||[]).map(m=>({...m,t:cue(m.cap,m.plus),z:m.end==null?1e9:cue(m.end,m.endplus)}));
  MK.forEach(m=>{if(m.type=='badge'){m.e=mk('bd','background:'+COL[m.color||'red']);m.e.textContent=m.text}if(m.type=='glow')m.e=mk('h','background:radial-gradient(circle,#ff2a1c 25%,#ff2a1c99 70%,#ff2a1c55)');if(m.type=='square')m.e=mk('h','background:'+COL[m.color||'green'])});
  pcs=job.pieces.map(id=>{const d=mk('p');d.innerHTML='<img src="'+PIECES[id]+'">';return d});
- svg=document.createElementNS('http://www.w3.org/2000/svg','svg');B.appendChild(svg);
+ svg=document.createElementNS('http://www.w3.org/2000/svg','svg');B.appendChild(svg);ck=svg.cloneNode();ck.style.zIndex=3;B.appendChild(ck);
  CAM=(job.cam||[{cap:0,on:'d4',zoom:1}]).map((c,i)=>({t:i?cue(c.cap,c.plus):-9,on:c.on,z:c.zoom||1,d:c.dur||.7}));
  tEnd=cue(job.endcard.cap,job.endcard.plus);$('#end h1').innerHTML=job.endcard.title;if(job.lang=='el')$('#end h1').style.fontFamily='Inter';seek(0);return{sounds:SND}}
+// quake: jagged cracks run out from the square, the whole frame shakes, pieces rattle. Same picture for the same t.
+const rn=n=>{const v=Math.sin(n*127.1+31.7)*43758.5453;return v-Math.floor(v)};
+const cracks=sq=>{const[x,y]=xy(sq),o=[];for(let i=0;i<9;i++){let a=i*.698+rn(i)*.5,X=(x+.5)*Q,Y=(y+.5)*Q,l=[[X,Y]];for(let j=0;j<9;j++){a+=(rn(i*20+j)-.5)*1.1;const r=24+rn(i*31+j)*30;X+=Math.cos(a)*r;Y+=Math.sin(a)*r;l.push([X,Y])}o.push(l)}return o};
+const quakeAt=t=>{const q=QK.find(q=>t>=q.t&&t<q.t+q.d);return q?{q,s:t-q.t,e:Math.pow(1-(t-q.t)/q.d,1.4)}:null};
+const crackSvg=k=>{const p=Math.min(1,k.s/.28)*9,o=Math.min(1,(1-k.s/k.q.d)*2.2);return '<g fill="none" stroke-linejoin="round" opacity="'+o+'">'+k.q.c.map(l=>{const n=Math.floor(p),f=p-n,q=l.slice(0,n+1);if(l[n+1])q.push([mix(l[n][0],l[n+1][0],f),mix(l[n][1],l[n+1][1],f)]);const d='M'+q.map(v=>v.join(' ')).join('L');return `<path d="${d}" stroke="#ff6a2a" stroke-opacity=".55" stroke-width="11"/><path d="${d}" stroke="#0d0f0b" stroke-width="5"/>`}).join('')+'</g>'};
 const arrow=(a,b,c,p)=>{if(p<=0)return'';const[x1,y1]=xy(a),[x2,y2]=xy(b),X=x=>(x+.5)*Q,L=Math.hypot(x2-x1,y2-y1),k=p*(1-.35/L),u=mix(X(x1),X(x2),k),v=mix(X(y1),X(y2),k),g=Math.atan2(y2-y1,x2-x1)*57.3;return `<g opacity=".88"><line x1="${X(x1)}" y1="${X(y1)}" x2="${u}" y2="${v}" stroke="${c}" stroke-width="13" stroke-linecap="round"/><path d="M-4-19L26 0L-4 19Z" fill="${c}" transform="translate(${u},${v}) rotate(${g})"/></g>`};
 function camAt(c){const[x,y]=xy(c.on);const s=c.z,l=v=>Math.max(520-520*s,Math.min(0,v));return[l(260-(x+.5)*Q*s),l(260-(y+.5)*Q*s),s]}
 function seek(t){let i=T.length-1;while(i&&T[i][0]>t)i--;const cur=T[i][1],pr=T[i][4]||(i?T[i-1][1]:cur),k=io((t-T[i][0])/T[i][2]);
- const sh=MK.find(m=>m.type=='shake'&&t>m.t&&t<m.t+.85);
+ const qk=quakeAt(t);const sh=MK.find(m=>m.type=='shake'&&t>m.t&&t<m.t+.85);
  pcs.forEach((d,j)=>{const a=pr.p[j],b=cur.p[j],as=a||b,bs=b||a;if(!as){d.style.opacity=0;return}const[ax,ay]=xy(as),[bx,by]=xy(bs),mv=as!=bs,o=a&&!b?(k>.7?0:1):b&&!a?k:1,lift=mv?Math.sin(Math.PI*k):0;
-  const dx=sh&&bs==sh.sq?Math.sin((t-sh.t)*42)*5*(1-(t-sh.t)/.85):0;d.style.opacity=o;d.style.zIndex=mv?20:5;d.style.transform=`translate(${mix(ax,bx,k)*Q+dx}px,${mix(ay,by,k)*Q}px) scale(${1.04+.3*lift})`});
+  const dx=sh&&bs==sh.sq?Math.sin((t-sh.t)*42)*5*(1-(t-sh.t)/.85):0,qx=qk?Math.sin(t*88+j*2.1)*6*qk.e:0,qy=qk?-Math.abs(Math.sin(t*37+j*1.7))*13*qk.e:0;d.style.opacity=o;d.style.zIndex=mv?20:5;d.style.transform=`translate(${mix(ax,bx,k)*Q+dx+qx}px,${mix(ay,by,k)*Q+qy}px) scale(${1.04+.3*lift})`});
  H.forEach((h,q)=>cur.m?put(h,cur.m[q],.72*k):h.style.opacity=0);
- let S='';MK.forEach(m=>{const on=t>m.t&&t<m.z;if(m.type=='arrow'&&on)S+=arrow(m.from,m.to,COL[m.color||'red'],io((t-m.t)/.45));if(m.type=='glow')put(m.e,m.sq,on?.8+.2*Math.sin(t*11):0);if(m.type=='square')put(m.e,m.sq,on?.75*io((t-m.t)/.3):0);
+ let S='';ck.innerHTML=qk?crackSvg(qk):'';MK.forEach(m=>{const on=t>m.t&&t<m.z;if(m.type=='arrow'&&on)S+=arrow(m.from,m.to,COL[m.color||'red'],io((t-m.t)/.45));if(m.type=='glow')put(m.e,m.sq,on?.8+.2*Math.sin(t*11):0);if(m.type=='square')put(m.e,m.sq,on?.75*io((t-m.t)/.3):0);
   if(m.type=='badge'){const[x,y]=xy(m.sq);m.e.style.left=x*Q+(x==7?33:43)+'px';m.e.style.top=y*Q-(y?9:1)+'px';m.e.style.opacity=on?1:0;m.e.style.transform=`scale(${mix(2,1,ou((t-m.t)/.25))})`}});svg.innerHTML=S;
  let c=CAM.length-1;while(CAM[c].t>t)c--;const q=camAt(CAM[c]),r=camAt(CAM[Math.max(0,c-1)]),z=c?io((t-CAM[c].t)/CAM[c].d):1;let jx=0,jy=0;SND.forEach(s=>{if(s[1]=='boom'&&t>s[0]-.05&&t<s[0]+.3){const e=1-(t-s[0]+.05)/.35;jx=Math.sin(t*95)*7*e;jy=Math.cos(t*80)*7*e}});
  B.style.transform=`translate(${mix(r[0],q[0],z)+jx}px,${mix(r[1],q[1],z)+jy}px) scale(${mix(r[2],q[2],z)})`;
- caption(t);$('#mv').textContent=cur.l&&t<tEnd?cur.l:'';$('#end').style.opacity=io((t-tEnd)/.5)}
+ const fx=qk?Math.sin(t*97)*17*qk.e:0,fy=qk?Math.cos(t*83)*15*qk.e:0,fr=qk?Math.sin(t*71)*1.5*qk.e:0;$('#f').style.transform=qk?`translate(${fx}px,${fy}px) rotate(${fr}deg)`:'';$('#cap').style.transform=$('#mv').style.transform=qk?`translate(${-fx*.5}px,${fy*.5}px)`:'';
+ const ew=n=>n.e==null?null:typeof n.e=='string'?1:.5+.5*(2/(1+Math.exp(-.37*n.e))-1),e1=ew(cur),e0=ew(pr),on=e1!=null&&t<tEnd;$('#ev').style.display=on?'block':'none';if(on)$('#ev i').style.width=mix(e0==null?e1:e0,e1,k)*520+'px';
+ const E=$('#en');E.style.display=on&&cur.l&&cur.e!='M0'?'inline-block':'none';if(on)E.textContent=typeof cur.e=='string'?'Mate in '+cur.e.slice(1):(cur.e>0?'+':'')+cur.e.toFixed(1).replace('-0.0','0.0');
+ caption(t);$('#mv span').textContent=cur.l&&t<tEnd?cur.l:'';$('#end').style.opacity=io((t-tEnd)/.5)}
 </script>

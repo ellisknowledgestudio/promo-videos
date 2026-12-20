@@ -1,0 +1,575 @@
+{
+ "slug": "short-dragon-queen-f6",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  12,
+  13,
+  16
+ ],
+ "pause_secs": 0.4,
+ "orient": "white",
+ "lines": {
+  "main": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be2 Bg7 Be3 O-O Qd2 Nc6 f3 Re8?! O-O-O Qa5?! Nb3 Qd8 g4 a5 Bb5?! Bd7 a4 Ne5 Qf2 Bxb5 Nxb5 Nc4 Bd4 Bh6+?! Kb1 e5 Bc5 d5 h4?! Bf4?? g5 Nd7?! Rxd5 Qc8 Nd6?! Nxd6 Bxd6 Qc6 Rhd1?! Nb6?! Nxa5 Rxa5 Rxa5 Nc4 Qc5 Nxa5 Qxa5 Rc8?! c3 b6 Qb4 Ra8 b3?! Bg3 Be7 Bxh4 Rd6 Qc7 Rxb6 Be1?! Rb7 Qc8 Bf6 Bxc3 Qe7 Qe8 f4?! exf4 Bxc3 f3?? Qf6!! Qxe4+ Kb2 Qe2+ Ka3 Rxa4+ bxa4 Qa2+ Kxa2 f2 Qg7#",
+  "trap": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be2 Bg7 Be3 O-O Qd2 Nc6 f3 Re8?! O-O-O Qa5?! Nb3 Qd8 g4 a5 Bb5?! Bd7 a4 Ne5 Qf2 Bxb5 Nxb5 Nc4 Bd4 Bh6+?! Kb1 e5 Bc5 d5 h4?! Bf4?? g5 Nd7?! Rxd5 Qc8 Nd6?! Nxd6 Bxd6 Qc6 Rhd1?! Nb6?! Nxa5 Rxa5 Rxa5 Nc4 Qc5 Nxa5 Qxa5 Rc8?! c3 b6 Qb4 Ra8 b3?! Bg3 Be7 Bxh4 Rd6 Qc7 Rxb6 Be1?! Kb2? Bxc3+! Qxc3 Qxb6"
+ },
+ "evals": {
+  "main": [
+   0.18,
+   0.18,
+   0.32,
+   0.2,
+   0.31,
+   0.22,
+   0.19,
+   0.18,
+   0.31,
+   0.32,
+   0.5,
+   0.16,
+   0.2,
+   0.18,
+   0.23,
+   0.33,
+   0.28,
+   -0.01,
+   0.86,
+   0.83,
+   1.53,
+   1.58,
+   2.03,
+   1.82,
+   2.28,
+   1.17,
+   1.16,
+   1.05,
+   1.19,
+   1.05,
+   0.97,
+   1.21,
+   1.35,
+   1.25,
+   2.2,
+   2.34,
+   2.7,
+   2.43,
+   2.68,
+   1.52,
+   3.96,
+   3.89,
+   5.11,
+   4.92,
+   5.01,
+   3.8,
+   3.57,
+   3.6,
+   3.63,
+   2.86,
+   4.45,
+   4.41,
+   4.27,
+   3.48,
+   3.74,
+   3.53,
+   3.22,
+   3.55,
+   4.46,
+   4.53,
+   4.48,
+   4.3,
+   5.05,
+   3.7,
+   4.59,
+   4.47,
+   4.33,
+   4.34,
+   4.75,
+   4.23,
+   5.81,
+   5.75,
+   5.71,
+   5.58,
+   5.74,
+   5.69,
+   6.17,
+   4.77,
+   5.45,
+   5.65,
+   "M6",
+   "M5",
+   "M5",
+   "M4",
+   "M4",
+   "M3",
+   "M3",
+   "M2",
+   "M2",
+   "M1",
+   "M1",
+   "M0"
+  ],
+  "trap": [
+   0.18,
+   0.18,
+   0.32,
+   0.2,
+   0.31,
+   0.22,
+   0.19,
+   0.18,
+   0.31,
+   0.32,
+   0.5,
+   0.16,
+   0.2,
+   0.18,
+   0.23,
+   0.33,
+   0.28,
+   -0.01,
+   0.86,
+   0.83,
+   1.53,
+   1.58,
+   2.03,
+   1.82,
+   2.28,
+   1.17,
+   1.16,
+   1.05,
+   1.19,
+   1.05,
+   0.97,
+   1.21,
+   1.35,
+   1.25,
+   2.2,
+   2.34,
+   2.7,
+   2.43,
+   2.68,
+   1.52,
+   3.96,
+   3.89,
+   5.11,
+   4.92,
+   5.01,
+   3.8,
+   3.57,
+   3.6,
+   3.63,
+   2.86,
+   4.45,
+   4.41,
+   4.27,
+   3.48,
+   3.74,
+   3.53,
+   3.22,
+   3.55,
+   4.46,
+   4.53,
+   4.48,
+   4.3,
+   5.05,
+   3.7,
+   4.59,
+   4.47,
+   4.33,
+   4.34,
+   4.75,
+   4.23,
+   5.81,
+   0.61,
+   0.61,
+   0.61,
+   0.61
+  ]
+ },
+ "captions": [
+  {
+   "say": "My queen lands on f6. Nothing stops mate.",
+   "show": "Queen f6.<br><i>Nothing stops mate</i>"
+  },
+  {
+   "say": "This is my own club game, over the board.",
+   "show": "<b>My own club game</b><br>over the board"
+  },
+  {
+   "say": "The Sicilian Dragon. As sharp as chess gets.",
+   "show": "The Sicilian <b>Dragon</b><br>As sharp as it gets"
+  },
+  {
+   "say": "Black needs d5, fast. Rook e8 is too slow.",
+   "show": "Black needs <u>d5</u>, fast.<br><i>Rook e8 is too slow</i>"
+  },
+  {
+   "say": "I castle long. Now it's a race.",
+   "show": "I castle long.<br><b>Now it's a race</b>"
+  },
+  {
+   "say": "Then the Dragon bishop leaves home. Remember this diagonal.",
+   "show": "Dragon bishop <i>leaves</i>.<br><b>Remember this diagonal</b>"
+  },
+  {
+   "say": "Bishop f4 is the blunder. Stockfish jumps to plus four.",
+   "show": "Bishop f4: <i>the blunder</i><br>Stockfish: <b>+1.5 to +4</b>"
+  },
+  {
+   "say": "Pawn g5 hits the knight, and d5 falls.",
+   "show": "g5 hits the knight...<br><b>and d5 falls</b>"
+  },
+  {
+   "say": "But Black still has tricks. Look at c3.",
+   "show": "Black still has tricks.<br><i>Look at c3</i>"
+  },
+  {
+   "say": "Defend with my king? Takes, takes, and I lose a rook.",
+   "show": "Defend with the king?<br><i>I lose a rook</i>"
+  },
+  {
+   "say": "So rook b7 instead, hitting the queen.",
+   "show": "<u>Rook b7</u> instead,<br>hitting the queen"
+  },
+  {
+   "say": "Now my bishop owns the Dragon's diagonal.",
+   "show": "Now <b>my</b> bishop owns<br>the Dragon's diagonal"
+  },
+  {
+   "say": "Black had to swap queens. Pawn f3 loses on the spot.",
+   "show": "Black must <u>swap queens</u><br><i>f3 loses on the spot</i>"
+  },
+  {
+   "say": "Queen f6!",
+   "show": "<b>QUEEN F6!</b>"
+  },
+  {
+   "say": "Mate on g7 is coming, and it can't be stopped.",
+   "show": "Mate on g7 is coming.<br><i>It can't be stopped</i>"
+  },
+  {
+   "say": "Black gave one check, and resigned.",
+   "show": "One check...<br><b>and Black resigned</b>"
+  },
+  {
+   "say": "Every check runs out, and queen g7 is mate.",
+   "show": "Every check runs out.<br><i>Queen g7 mate</i>"
+  },
+  {
+   "say": "Follow me for a new chess idea every day.",
+   "show": "Follow for a new<br><b>chess idea every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:81",
+   "from": "main:80",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true,
+   "quake": 1.5
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 2,
+   "run": "main:1:17",
+   "step": 0.14,
+   "dur": 0.13
+  },
+  {
+   "cap": 3.6,
+   "to": "main:18"
+  },
+  {
+   "cap": 4.08,
+   "to": "main:19"
+  },
+  {
+   "cap": 4.42,
+   "run": "main:20:33",
+   "step": 0.095,
+   "dur": 0.09
+  },
+  {
+   "cap": 5.1,
+   "to": "main:34",
+   "dur": 0.4
+  },
+  {
+   "cap": 6,
+   "run": "main:35:39",
+   "step": 0.13,
+   "dur": 0.12
+  },
+  {
+   "cap": 6.3,
+   "to": "main:40",
+   "hit": true
+  },
+  {
+   "cap": 7.04,
+   "to": "main:41"
+  },
+  {
+   "cap": 7.4,
+   "to": "main:42"
+  },
+  {
+   "cap": 7.68,
+   "to": "main:43"
+  },
+  {
+   "cap": 8,
+   "run": "main:44:69",
+   "step": 0.06,
+   "dur": 0.06
+  },
+  {
+   "cap": 8.66,
+   "to": "main:70"
+  },
+  {
+   "cap": 9.12,
+   "to": "trap:71"
+  },
+  {
+   "cap": 9.4,
+   "to": "trap:72"
+  },
+  {
+   "cap": 9.6,
+   "to": "trap:73"
+  },
+  {
+   "cap": 9.8,
+   "to": "trap:74"
+  },
+  {
+   "cap": 10,
+   "to": "main:70",
+   "from": "trap:74",
+   "dur": 0.35,
+   "quiet": true
+  },
+  {
+   "cap": 10.3,
+   "to": "main:71"
+  },
+  {
+   "cap": 11,
+   "run": "main:72:79",
+   "step": 0.17,
+   "dur": 0.16
+  },
+  {
+   "cap": 12.58,
+   "to": "main:80"
+  },
+  {
+   "cap": 13.02,
+   "to": "main:81",
+   "dur": 0.42,
+   "hit": true,
+   "quake": 2.4
+  },
+  {
+   "cap": 15.12,
+   "to": "main:82"
+  },
+  {
+   "cap": 15.5,
+   "to": "main:83"
+  },
+  {
+   "cap": 16,
+   "run": "main:84:90",
+   "step": 0.24,
+   "dur": 0.2
+  },
+  {
+   "cap": 16.8,
+   "to": "main:91",
+   "dur": 0.36,
+   "hit": true,
+   "quake": 1.5
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "g8",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "d6",
+   "to": "d5",
+   "color": "green",
+   "cap": 3.08,
+   "end": 3.6
+  },
+  {
+   "type": "badge",
+   "sq": "e8",
+   "text": "?!",
+   "color": "red",
+   "cap": 3.72,
+   "end": 4.4
+  },
+  {
+   "type": "badge",
+   "sq": "h6",
+   "text": "?!",
+   "color": "red",
+   "cap": 5.25,
+   "end": 6
+  },
+  {
+   "type": "arrow",
+   "from": "d4",
+   "to": "h8",
+   "color": "gold",
+   "cap": 5.5,
+   "end": 6
+  },
+  {
+   "type": "badge",
+   "sq": "f4",
+   "text": "??",
+   "color": "red",
+   "cap": 6.42,
+   "end": 7.6
+  },
+  {
+   "type": "arrow",
+   "from": "g5",
+   "to": "f6",
+   "color": "red",
+   "cap": 7.2,
+   "end": 7.4
+  },
+  {
+   "type": "arrow",
+   "from": "e1",
+   "to": "c3",
+   "color": "red",
+   "cap": 8.8,
+   "end": 9.4
+  },
+  {
+   "type": "badge",
+   "sq": "b2",
+   "text": "?",
+   "color": "red",
+   "cap": 9.22,
+   "end": 9.6
+  },
+  {
+   "type": "badge",
+   "sq": "b6",
+   "text": "✗",
+   "color": "red",
+   "cap": 9.88,
+   "end": 10
+  },
+  {
+   "type": "arrow",
+   "from": "b7",
+   "to": "c7",
+   "color": "green",
+   "cap": 10.5,
+   "end": 11
+  },
+  {
+   "type": "arrow",
+   "from": "c3",
+   "to": "h8",
+   "color": "gold",
+   "cap": 11.62,
+   "end": 12.04
+  },
+  {
+   "type": "arrow",
+   "from": "e8",
+   "to": "e7",
+   "color": "green",
+   "cap": 12.08,
+   "end": 12.58
+  },
+  {
+   "type": "badge",
+   "sq": "f3",
+   "text": "??",
+   "color": "red",
+   "cap": 12.7,
+   "end": 13.2
+  },
+  {
+   "type": "badge",
+   "sq": "f6",
+   "text": "!!",
+   "color": "green",
+   "cap": 14.0,
+   "end": 15.1
+  },
+  {
+   "type": "arrow",
+   "from": "f6",
+   "to": "g7",
+   "color": "red",
+   "cap": 14.1,
+   "end": 15.1
+  },
+  {
+   "type": "glow",
+   "sq": "g8",
+   "cap": 13.6,
+   "end": 15.1
+  },
+  {
+   "type": "glow",
+   "sq": "g8",
+   "cap": 16.95,
+   "end": 17.2
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "f6",
+   "zoom": 1.25
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 12.6,
+   "on": "f6",
+   "zoom": 1.25,
+   "dur": 0.6
+  },
+  {
+   "cap": 15,
+   "on": "d4",
+   "zoom": 1,
+   "dur": 0.5
+  }
+ ],
+ "endcard": {
+  "cap": 17.2,
+  "title": "Free Sicilian Dragon<br>trainer"
+ }
+}

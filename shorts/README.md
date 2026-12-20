@@ -19,7 +19,7 @@ Why: the template reels lost 86% of viewers in the first seconds (logo, web addr
 `jobs/short-<topic>.json` (English) or `jobs/short-<topic>-es|fr|el.json`, with `"format": "short"`. Pushing it builds the video like any other job
 (only the jobs in the LAST commit of a push are built). Test first, silent, with a contact sheet:
 
-    python3 shorts/make_short.py jobs/short-x.json --silent --sheet /tmp/sheet.jpg      (add --out /tmp/x.mp4 for a film)
+    python3 shorts/make_short.py jobs/short-x.json --silent --sheet /tmp/sheet.jpg      (add --out /tmp/x.mp4 for a film, or --at 3.5,12.9 for frames at those caption times)
 
 Common fields: slug, format, scene, lang, voice_id, captions `[{"say","show"}]`, pauses (caption numbers followed by a 0.3 s breath), endcard.
 **Timing:** `"cap": 3.5` means halfway through caption 3 (from 0); `"plus"` adds seconds. Nothing is in fixed seconds, so other languages re-time themselves.
@@ -28,6 +28,8 @@ Common fields: slug, format, scene, lang, voice_id, captions `[{"say","show"}]`,
 - `lines`: named move lists in SAN from the start; add ! ? ?? to a move to show it. `orient`: white or black at the bottom (the side being taught).
 - `play`: `{"cap","to":"main:11"}` = position after 11 half-moves. `"from"` when jumping between lines or for the opening shot; `"run":"main:1:7","step":0.2` plays several quickly; `"hit":true` = boom and shake (the mate); `"quiet":true` = no knock (rewinds).
 - First `play` item: the key move itself, `"plus":-0.12`, `"hit":true`, so frame 0 is mid-move.
+- `"quake": 2.4` on a `hit` play item = a full earthquake for that many seconds: cracks run out from the square, the frame shakes, the pieces rattle, low rumble. For the one or two biggest moments only.
+- `evals` (optional): `{"main": [start, after move 1, ...]}`, numbers from White's side or "M5" for mate in 5. Shows an evaluation bar above the board and the score beside the move. See jobs/short-dragon-queen-f6.json (one of James's own games: never put the opponent's or club's name in a job, caption or title).
 - `marks`: arrow (from, to, color), badge (sq, text, color), glow (red king), square (sq, color), shake (sq); each with `cap` and `end`.
 - `cam`: `{"cap","on":"e7","zoom":1.4}`. Zoom 1 = whole board. Zoom for the key moment only, and keep every piece being talked about in view.
 - `endcard`: `{"cap": <last caption>.15, "title": "Free ...<br>trainer"}`
