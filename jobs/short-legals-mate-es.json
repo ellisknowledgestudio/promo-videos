@@ -1,0 +1,225 @@
+{
+ "slug": "short-legals-mate-es",
+ "format": "short",
+ "scene": "chess",
+ "lang": "es",
+ "voice_id": "lGu3I0dvQCUf83ah6SoC",
+ "pauses": [
+  0,
+  3,
+  4,
+  8
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "e4 e5 Nf3 Nc6 Bc4 d6 Nc3 Bg4 h3 Bh5?! Nxe5! Bxd1?? Bxf7+ Ke7 Nd5#",
+  "fix": "e4 e5 Nf3 Nc6 Bc4 d6 Nc3 Bg4 h3 Bh5 Nxe5 Nxe5! Qxh5"
+ },
+ "captions": [
+  {
+   "say": "Las blancas no tienen dama. Y esto es jaque mate.",
+   "show": "Blancas sin dama.<br><i>Y es jaque mate</i>"
+  },
+  {
+   "say": "Mira cómo.",
+   "show": "Mira cómo..."
+  },
+  {
+   "say": "Apertura Italiana: las negras clavan el caballo.",
+   "show": "Las negras <b>clavan</b><br>el caballo"
+  },
+  {
+   "say": "Las blancas atacan el alfil, que mantiene la clavada.",
+   "show": "Atacado... pero<br><b>mantiene la clavada</b>"
+  },
+  {
+   "say": "Parece seguro. ¡Pero el caballo clavado se mueve igual!",
+   "show": "¡El caballo clavado<br><b>se mueve igual!</b>"
+  },
+  {
+   "say": "Así que las negras toman la dama.",
+   "show": "Las negras toman<br>la <i>dama</i>"
+  },
+  {
+   "say": "Alfil toma, jaque.",
+   "show": "Alfil toma, <b>jaque</b>"
+  },
+  {
+   "say": "El rey solo tiene una casilla.",
+   "show": "Solo <b>una</b> casilla"
+  },
+  {
+   "say": "¡Y caballo d5 es mate!",
+   "show": "Caballo d5.<br><i>¡Jaque mate!</i>"
+  },
+  {
+   "say": "¿La solución? Tomar el caballo, no la dama.",
+   "show": "¿La solución? Toma el<br><u>caballo, no la dama</u>"
+  },
+  {
+   "say": "Pierdes un peón, pero no la partida.",
+   "show": "Solo pierdes<br>un <b>peón</b>"
+  },
+  {
+   "say": "Sígueme para más trampas de ajedrez.",
+   "show": "Sígueme para más<br><b>trampas de ajedrez</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:15",
+   "from": "main:14",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 2,
+   "run": "main:1:7",
+   "step": 0.19
+  },
+  {
+   "cap": 2.62,
+   "to": "main:8"
+  },
+  {
+   "cap": 3.05,
+   "to": "main:9"
+  },
+  {
+   "cap": 3.62,
+   "to": "main:10"
+  },
+  {
+   "cap": 4.55,
+   "to": "main:11",
+   "dur": 0.45
+  },
+  {
+   "cap": 5.35,
+   "to": "main:12"
+  },
+  {
+   "cap": 6.05,
+   "to": "main:13"
+  },
+  {
+   "cap": 7.45,
+   "to": "main:14"
+  },
+  {
+   "cap": 8.35,
+   "to": "main:15",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 9.05,
+   "to": "main:11",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 9.5,
+   "to": "fix:12",
+   "from": "main:11"
+  },
+  {
+   "cap": 10.15,
+   "to": "fix:13"
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "e7",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "g4",
+   "to": "d1",
+   "color": "red",
+   "cap": 2.8,
+   "end": 3.05
+  },
+  {
+   "type": "arrow",
+   "from": "h5",
+   "to": "d1",
+   "color": "red",
+   "cap": 4,
+   "end": 4.5
+  },
+  {
+   "type": "badge",
+   "sq": "e5",
+   "text": "!",
+   "color": "green",
+   "cap": 4.75,
+   "end": 5.3
+  },
+  {
+   "type": "badge",
+   "sq": "d1",
+   "text": "??",
+   "cap": 5.8,
+   "end": 8.95
+  },
+  {
+   "type": "square",
+   "sq": "e7",
+   "color": "green",
+   "cap": 7.02,
+   "end": 7.45
+  },
+  {
+   "type": "glow",
+   "sq": "e7",
+   "cap": 8.75,
+   "end": 9
+  },
+  {
+   "type": "badge",
+   "sq": "e5",
+   "text": "✓",
+   "color": "green",
+   "cap": 9.72
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "e6",
+   "zoom": 1.3
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 6,
+   "on": "e7",
+   "zoom": 1.35
+  },
+  {
+   "cap": 9,
+   "on": "e4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 11.15,
+  "title": "Entrenador gratis<br>de la Apertura Italiana"
+ }
+}
