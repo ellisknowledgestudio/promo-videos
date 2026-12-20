@@ -1,0 +1,225 @@
+{
+ "slug": "short-dutch-eight-move-mate",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  4,
+  7
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "d4 f5 Bg5 h6 Bh4 g5 Bg3 f4? e3! h5 Bd3 Rh6?? Qxh5+! Rxh5 Bg6#",
+  "fix": "d4 f5 Bg5 h6 Bh4 g5 Bg3 Nf6!"
+ },
+ "captions": [
+  {
+   "say": "White gives away the queen. And mates.",
+   "show": "Queen <i>given away</i>.<br><b>Mate in 8 moves</b>"
+  },
+  {
+   "say": "Dutch Defence. Black chases the bishop.",
+   "show": "<b>Dutch Defence</b><br>Black chases the bishop"
+  },
+  {
+   "say": "Then pawn f4. The bishop looks trapped.",
+   "show": "Pawn f4.<br>Bishop <b>trapped?</b>"
+  },
+  {
+   "say": "White ignores it. Pawn e3!",
+   "show": "White ignores it.<br><b>Pawn e3!</b>"
+  },
+  {
+   "say": "Take the bishop, and queen h5 is mate.",
+   "show": "Take the bishop?<br><i>Queen h5 mate</i>"
+  },
+  {
+   "say": "Black covers h5, then g6 with the rook.",
+   "show": "Black covers<br><b>h5 and g6</b>"
+  },
+  {
+   "say": "Queen takes h5, check! Rook takes...",
+   "show": "<b>Queen takes h5!</b><br>Rook takes..."
+  },
+  {
+   "say": "and bishop g6 is mate.",
+   "show": "Bishop g6.<br><i>Checkmate!</i>"
+  },
+  {
+   "say": "The fix? Knight f6, not pawn f4.",
+   "show": "The fix? <u>Knight f6</u>,<br>not pawn f4"
+  },
+  {
+   "say": "Don't open your king to chase a bishop.",
+   "show": "Don’t open your king<br>to <b>chase a bishop</b>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:15",
+   "from": "main:14",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 1.25,
+   "run": "main:1:3",
+   "step": 0.2
+  },
+  {
+   "cap": 1.5,
+   "run": "main:4:7",
+   "step": 0.22
+  },
+  {
+   "cap": 2.15,
+   "to": "main:8",
+   "dur": 0.4
+  },
+  {
+   "cap": 3.5,
+   "to": "main:9",
+   "dur": 0.4
+  },
+  {
+   "cap": 5.1,
+   "to": "main:10"
+  },
+  {
+   "cap": 5.4,
+   "to": "main:11"
+  },
+  {
+   "cap": 5.7,
+   "to": "main:12"
+  },
+  {
+   "cap": 6.05,
+   "to": "main:13",
+   "dur": 0.4
+  },
+  {
+   "cap": 6.7,
+   "to": "main:14"
+  },
+  {
+   "cap": 7.3,
+   "to": "main:15",
+   "dur": 0.4,
+   "hit": true,
+   "quake": 2.0
+  },
+  {
+   "cap": 8.05,
+   "to": "main:7",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 8.4,
+   "to": "fix:8",
+   "from": "main:7"
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "f4",
+   "to": "g3",
+   "color": "red",
+   "cap": 2.5,
+   "end": 3.45
+  },
+  {
+   "type": "arrow",
+   "from": "d1",
+   "to": "h5",
+   "color": "red",
+   "cap": 4.3,
+   "end": 5.05
+  },
+  {
+   "type": "arrow",
+   "from": "h5",
+   "to": "e8",
+   "color": "red",
+   "cap": 4.55,
+   "end": 5.05
+  },
+  {
+   "type": "arrow",
+   "from": "d3",
+   "to": "g6",
+   "color": "gold",
+   "cap": 5.5,
+   "end": 5.7
+  },
+  {
+   "type": "badge",
+   "sq": "h6",
+   "text": "??",
+   "cap": 5.9,
+   "end": 6.65
+  },
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 7.55,
+   "end": 8
+  },
+  {
+   "type": "badge",
+   "sq": "f6",
+   "text": "✓",
+   "color": "green",
+   "cap": 8.6
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "f6",
+   "zoom": 1.3
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 6.5,
+   "on": "f6",
+   "zoom": 1.3
+  },
+  {
+   "cap": 8,
+   "on": "e4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 10.15,
+  "title": "Free Dutch Defence<br>trainer"
+ }
+}
