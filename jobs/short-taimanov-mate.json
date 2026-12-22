@@ -1,0 +1,208 @@
+{
+ "slug": "short-taimanov-mate",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  1,
+  6,
+  8
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nc6 Nb5 Nge7?? Nd6#",
+  "fix": "e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nc6 Nb5 d6!"
+ },
+ "captions": [
+  {
+   "say": "One knight. Checkmate.",
+   "show": "One knight.<br><i>CHECKMATE</i>"
+  },
+  {
+   "say": "And Black's last move looked natural.",
+   "show": "after a completely<br><b>natural move</b>"
+  },
+  {
+   "say": "It's a Sicilian Taimanov. White opens the centre,",
+   "show": "A Sicilian<br><b>Taimanov</b>"
+  },
+  {
+   "say": "and Black develops a knight.",
+   "show": "Black develops<br>a knight"
+  },
+  {
+   "say": "Now White's knight hops to b5, looking at d6.",
+   "show": "Knight <b>b5</b>...<br>looking at <i>d6</i>"
+  },
+  {
+   "say": "Black just develops. Knight to e7.",
+   "show": "Black develops:<br><b>Knight e7</b>"
+  },
+  {
+   "say": "And knight d6 is checkmate!",
+   "show": "<b>Knight d6</b><br>is <i>checkmate!</i>"
+  },
+  {
+   "say": "The bishop can't take. Its own knight is in the way.",
+   "show": "The bishop is <b>blocked</b><br>by its own knight"
+  },
+  {
+   "say": "And the king has no square at all.",
+   "show": "The king has<br><i>no square at all</i>"
+  },
+  {
+   "say": "The fix? Push the pawn to d6 first.",
+   "show": "The fix?<br><u>Pawn to d6 first</u>"
+  },
+  {
+   "say": "Now the knight can't land, and you're fine.",
+   "show": "Now the knight<br><b>can’t land</b>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:11",
+   "from": "main:10",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 2,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 2.4,
+   "run": "main:1:7",
+   "step": 0.2
+  },
+  {
+   "cap": 3.4,
+   "to": "main:8"
+  },
+  {
+   "cap": 4.3,
+   "to": "main:9",
+   "dur": 0.4
+  },
+  {
+   "cap": 5.55,
+   "to": "main:10"
+  },
+  {
+   "cap": 6.4,
+   "to": "main:11",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 9.05,
+   "to": "main:9",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 9.5,
+   "to": "fix:10",
+   "from": "main:9"
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "badge",
+   "sq": "e7",
+   "text": "??",
+   "cap": 1.2,
+   "end": 2
+  },
+  {
+   "type": "arrow",
+   "from": "b5",
+   "to": "d6",
+   "color": "red",
+   "cap": 4.6,
+   "end": 5.5
+  },
+  {
+   "type": "badge",
+   "sq": "e7",
+   "text": "??",
+   "cap": 5.9,
+   "end": 9
+  },
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 6.7,
+   "end": 9
+  },
+  {
+   "type": "arrow",
+   "from": "f8",
+   "to": "d6",
+   "color": "red",
+   "cap": 7.1,
+   "end": 8
+  },
+  {
+   "type": "shake",
+   "sq": "e7",
+   "cap": 7.5
+  },
+  {
+   "type": "badge",
+   "sq": "d6",
+   "text": "✓",
+   "color": "green",
+   "cap": 9.8
+  },
+  {
+   "type": "square",
+   "sq": "d6",
+   "color": "green",
+   "cap": 10.2
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "e7",
+   "zoom": 1.4
+  },
+  {
+   "cap": 2,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 6.25,
+   "on": "e7",
+   "zoom": 1.4
+  },
+  {
+   "cap": 9,
+   "on": "d5",
+   "zoom": 1.15
+  }
+ ],
+ "endcard": {
+  "cap": 11.15,
+  "title": "Free Sicilian<br>Taimanov trainer"
+ }
+}
