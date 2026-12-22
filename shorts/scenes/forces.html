@@ -1,0 +1,86 @@
+<!doctype html><meta charset=utf8><base href="../"><link rel=stylesheet href=short.css><script src=lib.js></script>
+<style>@font-face{font-family:Baloo;font-weight:400 800;src:url(assets/baloo-2-latin-wght-normal.woff2)}body{background:#05060d}canvas{position:absolute;left:0;top:0;width:540px;height:960px}
+#cap{top:84px}#end{position:absolute;inset:0;background:linear-gradient(#05060d00 18%,#05060de8 40%,#05060de8 62%,#05060d00 84%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:40}
+#end img{width:170px;margin-bottom:22px}#end h1{font:800 50px/1.05 Baloo,Inter;color:#fff;padding:0 24px}#end p{font:700 23px Inter;color:#F4B942;margin-top:16px}</style>
+<canvas id=c width=1080 height=1920></canvas><div id=cap><div></div></div><div id=end><img src="assets/logo_a.png"><h1></h1><p>classroom.ellisknowledgestudio.com</p></div>
+<script>
+// Hammer and feather: on the Moon (no air) they land together; on Earth air resistance holds the feather back.
+// Apollo 15, 1971: 1.32 kg hammer and a falcon feather dropped from about 1.6 m. Moon g = 1.62 m/s2 -> 1.4 s; Earth g = 9.81 -> 0.6 s.
+const C=$('#c').getContext('2d'),HX=290,FX=800,Y0=650,GY=1425,HOR=1215;let K,HD,FD,stars=[],rocks=[],craters=[];
+function rnd(s){return()=>(s=s*16807%2147483647)/2147483647}
+function init(job,tm){JOB=job;TM=tm;const r=rnd(41),c=(a,p)=>cue(a,p);
+ for(let i=0;i<230;i++)stars.push([r()*1080,r()*HOR,r()*1.7+.5,r()]);
+ for(let i=0;i<16;i++){const d=r();craters.push([r()*1080,HOR+18+d*d*640,30+d*120,r()])}
+ for(let i=0;i<46;i++){const d=r();rocks.push([r()*1080,HOR+12+d*690,3+d*13,r()])}
+ K={earth:c(2,-.1),moon:c(5,-.1),air:c(4.15),slow:c(6.05),land:c(7.15),tim:c(8.3),end:c(9.45)};
+ // drops: [start, length in seconds, time it is lifted back up, kind]   kind 0 = free fall, 1 = drifting through air
+ HD=[[-.45,1.25,c(1,-.05),0],[c(1.35),1.2,K.earth-.05,0],[c(2.3),.5,c(4,-.05),0],[c(4.2),.5,K.moon,0],[K.slow,K.land-K.slow,c(8,-.05),0],[K.tim,1.4,1e9,0]];
+ FD=[HD[0],HD[1],[c(2.3),c(4.25)-c(2.3),c(4,-.05),1],[c(4.2),c(4.97)-c(4.2),K.moon,1],HD[4],HD[5]];
+ $('#end h1').innerHTML=job.endcard.title;if(job.lang=='el')$('#end h1').style.fontFamily='Inter';seek(0);
+ return{sounds:[[.8,'boom',.3],[c(1,-.05),'whoosh',.18],[HD[1][0]+1.2,'boom',.26],[K.earth,'whoosh',.28],[HD[2][0]+.5,'knock',.4],[K.air,'pop',.25],[HD[3][0]+.5,'knock',.4],[K.moon,'whoosh',.28],[K.land,'boom',.36],[K.tim+1.4,'boom',.3],[K.tim+1.75,'pop',.22]]}}
+// where a thing is at time t: p = 0 held at the top ... 1 on the ground; u = time fraction of the current drop
+function where(D,t){let i=0;while(i<D.length-1&&t>=D[i+1][0])i++;const d=D[i],raw=x=>{const u=cl((x-d[0])/d[1]);return d[3]?u*(.75+.25*u):u*u};
+ if(t<d[0])return{p:0,u:0,i,d,fall:0};if(t>=d[2])return{p:raw(d[2])*(1-io((t-d[2])/.42)),u:0,i,d,fall:0,lift:1};const u=cl((t-d[0])/d[1]);return{p:raw(t),u,i,d,fall:u<1?1:0,since:t-d[0]-d[1]}}
+const txt=(s,x,y,z,c,al)=>{C.font='800 '+z+'px Inter';C.textAlign=al||'center';C.textBaseline='middle';C.lineWidth=z*.24;C.lineJoin='round';C.strokeStyle='rgba(5,8,20,.88)';C.strokeText(s,x,y);C.fillStyle=c;C.fillText(s,x,y)};
+const fade=(t,a,b)=>cl((t-a)/.3)*(b==null?1:cl((b-t)/.25));
+function rr(x,y,w,h,r){C.beginPath();C.moveTo(x+r,y);C.arcTo(x+w,y,x+w,y+h,r);C.arcTo(x+w,y+h,x,y+h,r);C.arcTo(x,y+h,x,y,r);C.arcTo(x,y,x+w,y,r);C.closePath()}
+function hammer(x,y,rot,a){C.save();C.globalAlpha*=a;C.translate(x,y);C.rotate(rot);C.lineJoin='round';C.strokeStyle='#0b1020';C.lineWidth=9;
+ // handle (local y: head at the top)
+ let g=C.createLinearGradient(-24,0,24,0);g.addColorStop(0,'#aab4c4');g.addColorStop(.45,'#f3f6fb');g.addColorStop(1,'#7f8a9d');C.fillStyle=g;rr(-21,-120,42,300,12);C.stroke();C.fill();
+ g=C.createLinearGradient(-26,0,26,0);g.addColorStop(0,'#c8361f');g.addColorStop(.45,'#ff7a45');g.addColorStop(1,'#a82a17');C.fillStyle=g;rr(-27,40,54,146,18);C.stroke();C.fill();C.strokeStyle='rgba(90,20,8,.55)';C.lineWidth=5;for(let i=0;i<5;i++){C.beginPath();C.moveTo(-22,66+i*24);C.lineTo(22,66+i*24);C.stroke()}
+ // head: flat face on the left, pick on the right
+ C.strokeStyle='#0b1020';C.lineWidth=9;g=C.createLinearGradient(0,-190,0,-100);g.addColorStop(0,'#f4f7fb');g.addColorStop(.5,'#b9c2d0');g.addColorStop(1,'#6d7789');C.fillStyle=g;
+ C.beginPath();C.moveTo(-112,-186);C.lineTo(-40,-180);C.lineTo(46,-180);C.quadraticCurveTo(112,-176,150,-140);C.quadraticCurveTo(98,-128,46,-106);C.lineTo(-40,-106);C.lineTo(-112,-100);C.closePath();C.stroke();C.fill();
+ C.fillStyle='rgba(255,255,255,.55)';rr(-104,-176,140,12,6);C.fill();C.restore()}
+function feather(x,y,rot,a){C.save();C.globalAlpha*=a;C.translate(x,y);C.rotate(rot);C.lineJoin='round';C.lineCap='round';
+ const g=C.createLinearGradient(0,-170,0,150);g.addColorStop(0,'#fff6df');g.addColorStop(.5,'#f0c98a');g.addColorStop(1,'#b7783a');
+ C.beginPath();C.moveTo(0,-178);C.bezierCurveTo(74,-150,86,-20,58,70);C.lineTo(34,58);C.lineTo(40,104);C.bezierCurveTo(30,128,14,140,0,146);C.bezierCurveTo(-18,138,-34,120,-44,96);C.lineTo(-30,84);C.lineTo(-62,58);C.bezierCurveTo(-88,-30,-70,-150,0,-178);C.closePath();
+ C.strokeStyle='#2a180a';C.lineWidth=9;C.stroke();C.fillStyle=g;C.fill();
+ C.strokeStyle='rgba(120,70,25,.6)';C.lineWidth=4;for(let i=0;i<9;i++){const yy=-140+i*30,w=58-Math.abs(i-4.4)*6;C.beginPath();C.moveTo(0,yy+24);C.quadraticCurveTo(w*.5,yy+8,w,yy-6);C.moveTo(0,yy+24);C.quadraticCurveTo(-w*.5,yy+8,-w*1.02,yy-4);C.stroke()}
+ C.strokeStyle='#2a180a';C.lineWidth=13;C.beginPath();C.moveTo(0,-170);C.lineTo(0,208);C.stroke();C.strokeStyle='#fff3d6';C.lineWidth=6;C.beginPath();C.moveTo(0,-168);C.lineTo(0,206);C.stroke();C.restore()}
+function moonScene(t){const sk=C.createLinearGradient(0,0,0,HOR);sk.addColorStop(0,'#03040a');sk.addColorStop(1,'#0c1226');C.fillStyle=sk;C.fillRect(0,0,1080,1920);
+ stars.forEach(q=>{C.globalAlpha=.35+.5*q[3]*(.7+.3*Math.sin(t*2+q[0]));C.fillStyle='#fff';C.beginPath();C.arc(q[0],q[1],q[2],0,7);C.fill()});C.globalAlpha=1;
+ // Earth in the Moon's sky
+ const ex=540,ey=608,er=74;let g=C.createRadialGradient(ex,ey,er*.9,ex,ey,er*1.5);g.addColorStop(0,'rgba(110,170,255,.4)');g.addColorStop(1,'rgba(110,170,255,0)');C.fillStyle=g;C.beginPath();C.arc(ex,ey,er*1.5,0,7);C.fill();
+ C.save();C.beginPath();C.arc(ex,ey,er,0,7);C.clip();g=C.createRadialGradient(ex-26,ey-26,6,ex,ey,er);g.addColorStop(0,'#5fb2ff');g.addColorStop(.7,'#1f62c4');g.addColorStop(1,'#123f8e');C.fillStyle=g;C.fillRect(ex-er,ey-er,2*er,2*er);
+ C.fillStyle='#3d9a57';[[-30,-18,30,20,.4],[22,10,24,30,-.3],[-8,40,26,12,.2]].forEach(q=>{C.beginPath();C.ellipse(ex+q[0],ey+q[1],q[2],q[3],q[4],0,7);C.fill()});
+ C.strokeStyle='rgba(255,255,255,.85)';C.lineWidth=9;C.lineCap='round';[[-40,-40,36,.5],[-20,6,56,.2],[-46,44,40,-.2]].forEach(q=>{C.beginPath();C.moveTo(ex+q[0],ey+q[1]);C.quadraticCurveTo(ex+q[0]+q[2]/2,ey+q[1]-14,ex+q[0]+q[2],ey+q[1]+q[3]*20);C.stroke()});
+ g=C.createLinearGradient(ex-er,ey-er,ex+er,ey+er);g.addColorStop(.45,'rgba(3,4,10,0)');g.addColorStop(.8,'rgba(3,4,10,.9)');C.fillStyle=g;C.fillRect(ex-er,ey-er,2*er,2*er);C.restore();
+ // far hills and the grey ground
+ C.fillStyle='#8b8c8c';C.beginPath();C.moveTo(0,HOR+10);for(let x=0;x<=1080;x+=30)C.lineTo(x,HOR-26-22*Math.sin(x*.006+1)-14*Math.sin(x*.017));C.lineTo(1080,HOR+60);C.lineTo(0,HOR+60);C.fill();
+ g=C.createLinearGradient(0,HOR,0,1920);g.addColorStop(0,'#c3c3bf');g.addColorStop(.35,'#9d9d99');g.addColorStop(1,'#5b5b5a');C.fillStyle=g;C.fillRect(0,HOR,1080,720);
+ craters.forEach(q=>{const w=q[2],h=w*.26;C.fillStyle='rgba(40,40,44,.42)';C.beginPath();C.ellipse(q[0],q[1],w,h,0,0,7);C.fill();C.strokeStyle='rgba(235,235,230,.55)';C.lineWidth=Math.max(3,w*.05);C.beginPath();C.ellipse(q[0],q[1]+h*.12,w,h,0,.1,3.04);C.stroke()});
+ rocks.forEach(q=>{C.fillStyle='rgba(50,50,54,.6)';C.beginPath();C.ellipse(q[0]+q[2]*.6,q[1]+q[2]*.3,q[2]*1.2,q[2]*.4,0,0,7);C.fill();C.fillStyle=q[3]>.5?'#d6d6d0':'#aeaeaa';C.beginPath();C.ellipse(q[0],q[1],q[2],q[2]*.7,0,0,7);C.fill()})}
+function earthScene(t){let g=C.createLinearGradient(0,0,0,HOR);g.addColorStop(0,'#2f8fe6');g.addColorStop(1,'#c9ebff');C.fillStyle=g;C.fillRect(0,0,1080,1920);
+ g=C.createRadialGradient(540,600,20,540,600,260);g.addColorStop(0,'rgba(255,250,210,1)');g.addColorStop(.25,'rgba(255,240,170,.75)');g.addColorStop(1,'rgba(255,240,170,0)');C.fillStyle=g;C.fillRect(280,340,520,520);C.fillStyle='#fff8d0';C.beginPath();C.arc(540,600,58,0,7);C.fill();
+ C.fillStyle='rgba(255,255,255,.92)';[[160,930,1],[900,1010,.8],[520,1090,.7],[-120,760,.9]].forEach((q,i)=>{const x=(q[0]+t*(14+i*5)+300)%1500-210,s=q[2];[[0,0,90,46],[70,-26,74,50],[150,4,84,40],[60,18,130,36]].forEach(e=>{C.beginPath();C.ellipse(x+e[0]*s,q[1]+e[1]*s,e[2]*s,e[3]*s,0,0,7);C.fill()})});
+ C.fillStyle='#5fae58';C.beginPath();C.moveTo(0,HOR+30);for(let x=0;x<=1080;x+=30)C.lineTo(x,HOR-40-34*Math.sin(x*.005+2)-12*Math.sin(x*.016));C.lineTo(1080,HOR+60);C.lineTo(0,HOR+60);C.fill();
+ g=C.createLinearGradient(0,HOR,0,1920);g.addColorStop(0,'#7fcf62');g.addColorStop(.4,'#4fae4a');g.addColorStop(1,'#2a7a36');C.fillStyle=g;C.fillRect(0,HOR,1080,720);
+ C.strokeStyle='rgba(30,110,50,.55)';C.lineWidth=5;C.lineCap='round';rocks.forEach(q=>{const h=10+q[2]*2.4;C.beginPath();C.moveTo(q[0],q[1]);C.lineTo(q[0]-h*.3,q[1]-h);C.moveTo(q[0]+8,q[1]);C.lineTo(q[0]+8+h*.3,q[1]-h*.9);C.stroke()})}
+function shadow(x,p,w){C.fillStyle=`rgba(8,10,18,${mix(.12,.5,p)})`;C.beginPath();C.ellipse(x+mix(46,0,p),GY+12,mix(w*.45,w,p),mix(10,24,p),0,0,7);C.fill()}
+function dust(x,since,col,n,big){if(since<0||since>1.5)return;const q=since/1.5;for(let i=0;i<n;i++){const a=(i/(n-1)-.5)*2,d=ou(q)*(90+60*Math.abs(a))*big;C.globalAlpha=(1-q)*.55;C.fillStyle=col;C.beginPath();C.arc(x+a*130*big+a*d,GY+6-ou(q)*(60-34*Math.abs(a))*big,(20+16*(i%3))*big*(.5+q),0,7);C.fill()}C.globalAlpha=1}
+function streaks(x,y,w,al){if(al<=0)return;C.save();C.globalAlpha=al*.5;C.strokeStyle='#fff';C.lineWidth=7;C.lineCap='round';[-1,0,1].forEach(i=>{C.beginPath();C.moveTo(x+i*w,y-200-(i?0:40));C.lineTo(x+i*w,y-290-(i?0:70));C.stroke()});C.restore()}
+function arrowUp(x,y,len,col,w){C.strokeStyle=col;C.fillStyle=col;C.lineWidth=w;C.lineCap='round';C.beginPath();C.moveTo(x,y);C.lineTo(x,y-len+w);C.stroke();C.beginPath();C.moveTo(x,y-len-w*1.2);C.lineTo(x-w*1.5,y-len+w*1.3);C.lineTo(x+w*1.5,y-len+w*1.3);C.fill()}
+function seek(t){const lb=JOB.labels,w=io((t-K.earth)/.55)*(1-io((t-K.moon)/.6)),h=where(HD,t),f=where(FD,t);
+ // a short shake when the hammer lands
+ const sh=h.since!=null&&h.since<.28&&h.since>=0?(1-h.since/.28)*(h.i==4?16:9)*Math.sin(h.since*70):0;C.setTransform(1,0,0,1,0,0);C.fillStyle='#05060d';C.fillRect(0,0,1080,1920);C.translate(0,sh);
+ if(w<1)moonScene(t);if(w>0){C.globalAlpha=w;earthScene(t);C.globalAlpha=1}
+ // positions
+ const hy=mix(Y0,GY-36,h.p),hr=mix(-1.02,-1.52,h.p);let fy=mix(Y0,GY-30,f.p),fx=FX,fr=mix(-1.18,-1.5,f.p);
+ if(f.d[3]&&!f.lift&&t>=f.d[0]){const s=(t-f.d[0])*2.7,k=1-cl((f.u-.9)/.1);fx+=78*Math.sin(s)*k;fr=mix(-1.5,-1.5+.5*Math.cos(s),k);fy-=14*Math.abs(Math.cos(s))*k}
+ shadow(HX,h.p,170);shadow(fx,f.p,150);
+ const dc=w>.5?'#8a6b3c':'#d9d9d4';dust(HX,h.since,dc,7,h.i==4?1.25:1);if(!f.d[3])dust(FX,f.since,dc,5,.55);
+ // 1.6 m marker and stopwatch (last drop)
+ const tm=fade(t,K.tim-.35,K.end+.3);if(tm>0){C.save();C.globalAlpha=tm;C.strokeStyle='#fff';C.lineWidth=6;C.lineCap='round';C.setLineDash([4,16]);C.beginPath();C.moveTo(84,Y0-70);C.lineTo(84,GY);C.stroke();C.setLineDash([]);C.beginPath();C.moveTo(56,Y0-70);C.lineTo(112,Y0-70);C.moveTo(56,GY);C.lineTo(112,GY);C.stroke();txt(lb.height,112,Y0-124,50,'#fff');
+  const el=Math.max(0,Math.min(1.4,t-K.tim));txt(el.toFixed(1).replace('.',lb.point||'.')+' '+lb.sec,540,905,128,'#F4B942');txt(lb.moon,540,792,54,'#fff');
+  const ea=fade(t,K.tim+1.75);if(ea>0){C.globalAlpha=tm*ea;txt(lb.earth,540,1022,50,'#9fd0ff')}C.restore()}
+ // ghosts of the slow-motion drop: the two are level all the way down
+ if(h.i==4&&t>=K.slow){const ga=h.lift?1-cl((t-h.d[2])/.3):1;[.36,.6,.82].forEach(k=>{if(h.u>k+.03){const p=k*k,a=cl((h.u-k-.03)/.06)*ga;C.save();C.globalAlpha=a*.9;C.strokeStyle='#F4B942';C.lineWidth=5;C.setLineDash([16,14]);C.beginPath();C.moveTo(HX+150,mix(Y0,GY-36,p));C.lineTo(FX-110,mix(Y0,GY-36,p));C.stroke();C.restore();hammer(HX,mix(Y0,GY-36,p),mix(-1.02,-1.52,p),a*.3);feather(FX,mix(Y0,GY-30,p),mix(-1.18,-1.5,p),a*.3)}})}
+ // falling streaks (not in slow motion)
+ if(h.fall&&h.i!=4)streaks(HX,hy,60,cl(h.u*2));if(f.fall&&!f.d[3])streaks(FX,fy,50,cl(f.u*2));
+ // air pushing up on the feather
+ const aa=fade(t,K.air,FD[3][0]+FD[3][1]-.05)*w;if(aa>0){C.save();C.globalAlpha=aa;const b=(t*1.6)%1;[-92,0,92].forEach((dx,i)=>{const o=((b+i*.33)%1)*46;arrowUp(fx+dx,fy+280-o,124,'#FF5A4F',17)});C.restore()}
+ hammer(HX,hy,hr,1);feather(fx,fy,fr,1);if(aa>0){C.globalAlpha=aa;txt(lb.air,Math.min(760,Math.max(720,fx)),fy-176,58,'#FF5A4F');C.globalAlpha=1}
+ const ap=fade(t,cue(1.08),K.earth-.25);if(ap>0){C.globalAlpha=ap;txt(lb.apollo,540,800,62,'#F4B942');C.globalAlpha=1}
+ C.setTransform(1,0,0,1,0,0);caption(t);$('#end').style.opacity=io((t-K.end)/.45)}
+</script>
