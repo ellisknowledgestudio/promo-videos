@@ -1,0 +1,230 @@
+{
+ "slug": "short-elephant-trap",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  6,
+  9
+ ],
+ "orient": "black",
+ "lines": {
+  "main": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 Nxd5?? Nxd5! Bxd8 Bb4+! Qd2 Bxd2+ Kxd2 Kxd8",
+  "fix": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 e3!"
+ },
+ "captions": [
+  {
+   "say": "White just took the queen. And White is losing.",
+   "show": "White took the queen.<br><i>White is losing</i>"
+  },
+  {
+   "say": "This is the Elephant Trap.",
+   "show": "The <b>Elephant Trap</b><br>Queen’s Gambit Declined"
+  },
+  {
+   "say": "White pins the knight to the queen.",
+   "show": "White <b>pins</b> the knight<br>to the queen"
+  },
+  {
+   "say": "Black plays knight d7, and pawns come off.",
+   "show": "Knight d7.<br>Pawns come off"
+  },
+  {
+   "say": "Now d5 looks free.",
+   "show": "The d5 pawn<br><b>looks free</b>"
+  },
+  {
+   "say": "So White takes it. Mistake.",
+   "show": "White takes it.<br><i>Mistake</i>"
+  },
+  {
+   "say": "Black takes back, and lets the queen go!",
+   "show": "Black takes back.<br><b>Queen offered!</b>"
+  },
+  {
+   "say": "Bishop takes queen. Bishop b4, check!",
+   "show": "Bishop b4<br><b>check!</b>"
+  },
+  {
+   "say": "Only the queen can block.",
+   "show": "Only the <i>queen</i><br>can block"
+  },
+  {
+   "say": "Queens come off: Black has won a knight for a pawn.",
+   "show": "Black wins a<br><b>knight for a pawn</b>"
+  },
+  {
+   "say": "The fix? Don't take. Play e3.",
+   "show": "The fix?<br><u>Play e3, don’t take</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:14",
+   "from": "main:13",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 1.5,
+   "run": "main:1:7",
+   "step": 0.2
+  },
+  {
+   "cap": 3.1,
+   "to": "main:8"
+  },
+  {
+   "cap": 3.55,
+   "to": "main:9"
+  },
+  {
+   "cap": 3.8,
+   "to": "main:10"
+  },
+  {
+   "cap": 5.3,
+   "to": "main:11"
+  },
+  {
+   "cap": 6.2,
+   "to": "main:12",
+   "dur": 0.4
+  },
+  {
+   "cap": 7.05,
+   "to": "main:13"
+  },
+  {
+   "cap": 7.55,
+   "to": "main:14",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 8.5,
+   "to": "main:15"
+  },
+  {
+   "cap": 9.05,
+   "to": "main:16"
+  },
+  {
+   "cap": 9.35,
+   "to": "main:17"
+  },
+  {
+   "cap": 9.6,
+   "to": "main:18"
+  },
+  {
+   "cap": 10.05,
+   "to": "main:10",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 10.6,
+   "to": "fix:11",
+   "from": "main:10"
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "e1",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "g5",
+   "to": "d8",
+   "color": "red",
+   "cap": 2.3,
+   "end": 3
+  },
+  {
+   "type": "square",
+   "sq": "d5",
+   "color": "green",
+   "cap": 4.1,
+   "end": 5.25
+  },
+  {
+   "type": "arrow",
+   "from": "g5",
+   "to": "d8",
+   "color": "red",
+   "cap": 4.4,
+   "end": 5.25
+  },
+  {
+   "type": "badge",
+   "sq": "d5",
+   "text": "??",
+   "cap": 5.6,
+   "end": 6.15
+  },
+  {
+   "type": "badge",
+   "sq": "d5",
+   "text": "!",
+   "color": "green",
+   "cap": 6.5,
+   "end": 7.5
+  },
+  {
+   "type": "glow",
+   "sq": "e1",
+   "cap": 7.8,
+   "end": 8.9
+  },
+  {
+   "type": "arrow",
+   "from": "d1",
+   "to": "d2",
+   "color": "red",
+   "cap": 8.1,
+   "end": 8.5
+  },
+  {
+   "type": "badge",
+   "sq": "e3",
+   "text": "✓",
+   "color": "green",
+   "cap": 10.72
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 11.15,
+  "title": "Free Queen’s Gambit<br>trainer"
+ }
+}
