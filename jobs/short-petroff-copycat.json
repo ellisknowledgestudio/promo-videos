@@ -1,0 +1,218 @@
+{
+ "slug": "short-petroff-copycat",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  5,
+  8
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "e4 e5 Nf3 Nf6 Nxe5 Nxe4?! Qe2! Nf6?? Nc6+! Be7 Nxd8",
+  "fix": "e4 e5 Nf3 Nf6 Nxe5 d6! Nf3 Nxe4"
+ },
+ "captions": [
+  {
+   "say": "Black's queen is gone. On move six.",
+   "show": "Black’s <i>queen is gone</i><br>on move 6"
+  },
+  {
+   "say": "And Black only copied White.",
+   "show": "All Black did?<br><b>Copy White</b>"
+  },
+  {
+   "say": "It's a Petroff. White takes on e5.",
+   "show": "The Petroff:<br>White takes on <b>e5</b>"
+  },
+  {
+   "say": "So Black takes on e4. Looks fair.",
+   "show": "So Black takes on e4.<br><b>Looks fair</b>"
+  },
+  {
+   "say": "But now, queen e2.",
+   "show": "But now...<br><b>Queen e2</b>"
+  },
+  {
+   "say": "The knight is attacked, so it goes back. Blunder.",
+   "show": "The knight goes back.<br><i>Blunder</i>"
+  },
+  {
+   "say": "Knight c6! Check from the queen.",
+   "show": "Knight c6!<br><b>Check</b> from the queen"
+  },
+  {
+   "say": "And the knight hits Black's queen as well.",
+   "show": "...and the knight<br>hits the <i>queen</i>"
+  },
+  {
+   "say": "Black must block, and the queen goes.",
+   "show": "Black must block.<br><i>Queen lost</i>"
+  },
+  {
+   "say": "The fix? Play d6 first.",
+   "show": "The fix?<br><u>Play d6 first</u>"
+  },
+  {
+   "say": "Push the knight back, then take on e4.",
+   "show": "Knight back,<br><u>then take on e4</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:11",
+   "from": "main:10",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 2,
+   "run": "main:1:4",
+   "step": 0.2
+  },
+  {
+   "cap": 2.6,
+   "to": "main:5"
+  },
+  {
+   "cap": 3.3,
+   "to": "main:6"
+  },
+  {
+   "cap": 4.5,
+   "to": "main:7",
+   "dur": 0.4
+  },
+  {
+   "cap": 5.45,
+   "to": "main:8"
+  },
+  {
+   "cap": 6.08,
+   "to": "main:9",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 8.3,
+   "to": "main:10"
+  },
+  {
+   "cap": 8.65,
+   "to": "main:11",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 9.05,
+   "to": "main:5",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 9.55,
+   "to": "fix:6",
+   "from": "main:5"
+  },
+  {
+   "cap": 10.1,
+   "to": "fix:7"
+  },
+  {
+   "cap": 10.55,
+   "to": "fix:8"
+  }
+ ],
+ "marks": [
+  {
+   "type": "square",
+   "sq": "d8",
+   "color": "red",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "e2",
+   "to": "e4",
+   "color": "red",
+   "cap": 4.75,
+   "end": 5.4
+  },
+  {
+   "type": "badge",
+   "sq": "f6",
+   "text": "??",
+   "cap": 5.7,
+   "end": 9
+  },
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 6.35,
+   "end": 8.3
+  },
+  {
+   "type": "arrow",
+   "from": "e2",
+   "to": "e8",
+   "color": "red",
+   "cap": 6.45,
+   "end": 8.3
+  },
+  {
+   "type": "arrow",
+   "from": "c6",
+   "to": "d8",
+   "color": "red",
+   "cap": 7.3,
+   "end": 8.6
+  },
+  {
+   "type": "badge",
+   "sq": "d6",
+   "text": "✓",
+   "color": "green",
+   "cap": 9.75,
+   "end": 10.5
+  },
+  {
+   "type": "badge",
+   "sq": "e4",
+   "text": "✓",
+   "color": "green",
+   "cap": 10.75
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "d5",
+   "zoom": 1
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 11.15,
+  "title": "Free Petroff<br>trainer"
+ }
+}
