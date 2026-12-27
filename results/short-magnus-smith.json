@@ -1,0 +1,71 @@
+{
+ "slug": "short-magnus-smith",
+ "status": "ok",
+ "tag": "reel-short-magnus-smith-20261227-192018",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-magnus-smith-20261227-192018.mp4",
+ "job": "jobs/short-magnus-smith.json",
+ "built": "2026-12-27T19:21:30.705369Z",
+ "seconds": 29.82,
+ "captions": [
+  [
+   "Black's queen is gone. All for one pawn.",
+   0,
+   2.64
+  ],
+  [
+   "This is the Magnus Smith trap.",
+   2.96,
+   4.7
+  ],
+  [
+   "It's a Sicilian. Bishop to c4.",
+   4.75,
+   7.1
+  ],
+  [
+   "Black wants a Dragon, so pawn to g6.",
+   7.45,
+   10.47
+  ],
+  [
+   "White swaps knights, then pushes the e-pawn.",
+   10.83,
+   14.18
+  ],
+  [
+   "It hits the knight, so Black takes it. Blunder.",
+   14.41,
+   17.14
+  ],
+  [
+   "Bishop takes f7, check!",
+   17.54,
+   19.17
+  ],
+  [
+   "The king has to take.",
+   19.22,
+   20.31
+  ],
+  [
+   "Now nothing defends the queen.",
+   20.51,
+   21.97
+  ],
+  [
+   "The fix? Knight to g4.",
+   22.3,
+   24.08
+  ],
+  [
+   "The d-file stays closed, and your queen is safe.",
+   24.22,
+   26.74
+  ],
+  [
+   "Follow me for a new trap every day.",
+   27.0,
+   29.12
+  ]
+ ]
+}
