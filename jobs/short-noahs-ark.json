@@ -1,0 +1,243 @@
+{
+ "slug": "short-noahs-ark",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  4,
+  8
+ ],
+ "orient": "black",
+ "lines": {
+  "main": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 d4 b5 Bb3 Nxd4 Nxd4 exd4 Qxd4?? c5! Qd5 Be6 Qc6+ Bd7 Qd5 c4!",
+  "fix": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 d4 b5 Bb3 Nxd4 Nxd4 exd4 Bd5! Rb8 Qxd4"
+ },
+ "captions": [
+  {
+   "say": "White's bishop is trapped.",
+   "show": "White’s bishop<br><i>is trapped</i>"
+  },
+  {
+   "say": "This is the Noah's Ark trap.",
+   "show": "The <b>Noah’s Ark</b><br>trap"
+  },
+  {
+   "say": "It's a Rooie Lopez. The bishop goes back to b3.",
+   "show": "A Ruy Lopez.<br>Bishop back to <b>b3</b>"
+  },
+  {
+   "say": "The knights come off on d4.",
+   "show": "Knights come off<br>on <b>d4</b>"
+  },
+  {
+   "say": "White takes back with the queen. Natural, and losing.",
+   "show": "Queen takes back.<br><i>Natural... and losing</i>"
+  },
+  {
+   "say": "Pawn to c5 hits the queen.",
+   "show": "Pawn to c5<br><b>hits the queen</b>"
+  },
+  {
+   "say": "The bishop chases her, there and back.",
+   "show": "The bishop<br><b>chases her</b>"
+  },
+  {
+   "say": "Then pawn to c4. No way out.",
+   "show": "Then <b>c4</b>.<br><i>No way out</i>"
+  },
+  {
+   "say": "Black wins the bishop.",
+   "show": "Black wins<br><b>the bishop</b>"
+  },
+  {
+   "say": "The fix? Bishop to d5 first.",
+   "show": "The fix?<br><u>Bishop d5 first</u>"
+  },
+  {
+   "say": "Now the queen can take.",
+   "show": "Now the queen<br><u>can take safely</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:22",
+   "from": "main:21",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 2,
+   "run": "main:1:11",
+   "step": 0.2
+  },
+  {
+   "cap": 3.05,
+   "to": "main:12"
+  },
+  {
+   "cap": 3.4,
+   "to": "main:13"
+  },
+  {
+   "cap": 3.75,
+   "to": "main:14"
+  },
+  {
+   "cap": 4.15,
+   "to": "main:15",
+   "dur": 0.4
+  },
+  {
+   "cap": 5.05,
+   "to": "main:16"
+  },
+  {
+   "cap": 5.62,
+   "to": "main:17"
+  },
+  {
+   "cap": 6.1,
+   "to": "main:18"
+  },
+  {
+   "cap": 6.38,
+   "to": "main:19"
+  },
+  {
+   "cap": 6.66,
+   "to": "main:20"
+  },
+  {
+   "cap": 6.92,
+   "to": "main:21"
+  },
+  {
+   "cap": 7.2,
+   "to": "main:22",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 9.05,
+   "to": "main:14",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 9.5,
+   "to": "fix:15",
+   "from": "main:14"
+  },
+  {
+   "cap": 10.1,
+   "to": "fix:16"
+  },
+  {
+   "cap": 10.5,
+   "to": "fix:17"
+  }
+ ],
+ "marks": [
+  {
+   "type": "square",
+   "sq": "b3",
+   "color": "red",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "badge",
+   "sq": "d4",
+   "text": "??",
+   "cap": 4.5,
+   "end": 5.65
+  },
+  {
+   "type": "arrow",
+   "from": "c5",
+   "to": "d4",
+   "color": "red",
+   "cap": 5.3,
+   "end": 5.65
+  },
+  {
+   "type": "square",
+   "sq": "b3",
+   "color": "red",
+   "cap": 7.5,
+   "end": 9
+  },
+  {
+   "type": "arrow",
+   "from": "b5",
+   "to": "a4",
+   "color": "red",
+   "cap": 7.7,
+   "end": 9
+  },
+  {
+   "type": "arrow",
+   "from": "b5",
+   "to": "c4",
+   "color": "red",
+   "cap": 7.7,
+   "end": 9
+  },
+  {
+   "type": "badge",
+   "sq": "d5",
+   "text": "✓",
+   "color": "green",
+   "cap": 9.75,
+   "end": 10.45
+  },
+  {
+   "type": "badge",
+   "sq": "d4",
+   "text": "✓",
+   "color": "green",
+   "cap": 10.7
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "c4",
+   "zoom": 1.25
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 7.1,
+   "on": "c4",
+   "zoom": 1.3
+  },
+  {
+   "cap": 9,
+   "on": "d4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 11.15,
+  "title": "Free Ruy Lopez<br>trainer"
+ }
+}

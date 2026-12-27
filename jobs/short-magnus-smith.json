@@ -1,0 +1,232 @@
+{
+ "slug": "short-magnus-smith",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  5,
+  8
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Bc4 g6 Nxc6 bxc6 e5! dxe5?? Bxf7+! Kxf7 Qxd8",
+  "fix": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Bc4 g6 Nxc6 bxc6 e5 Ng4!"
+ },
+ "captions": [
+  {
+   "say": "Black's queen is gone. All for one pawn.",
+   "show": "Queen gone.<br><i>For one pawn</i>"
+  },
+  {
+   "say": "This is the Magnus Smith trap.",
+   "show": "The <b>Magnus Smith</b><br>trap"
+  },
+  {
+   "say": "It's a Sicilian. Bishop to c4.",
+   "show": "A Sicilian.<br>Bishop to <b>c4</b>"
+  },
+  {
+   "say": "Black wants a Dragon, so pawn to g6.",
+   "show": "Black wants<br>a <b>Dragon</b>: g6"
+  },
+  {
+   "say": "White swaps knights, then pushes the e-pawn.",
+   "show": "Knights off,<br>then <b>e5!</b>"
+  },
+  {
+   "say": "It hits the knight, so Black takes it. Blunder.",
+   "show": "Black takes it.<br><i>Blunder</i>"
+  },
+  {
+   "say": "Bishop takes f7, check!",
+   "show": "Bishop takes f7.<br><b>Check!</b>"
+  },
+  {
+   "say": "The king has to take.",
+   "show": "The king<br><b>must take</b>"
+  },
+  {
+   "say": "Now nothing defends the queen.",
+   "show": "Nothing defends<br>the <i>queen</i>"
+  },
+  {
+   "say": "The fix? Knight to g4.",
+   "show": "The fix?<br><u>Knight to g4</u>"
+  },
+  {
+   "say": "The d-file stays closed, and your queen is safe.",
+   "show": "The d-file<br><u>stays closed</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:19",
+   "from": "main:18",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 2,
+   "run": "main:1:10",
+   "step": 0.17
+  },
+  {
+   "cap": 2.72,
+   "to": "main:11"
+  },
+  {
+   "cap": 3.55,
+   "to": "main:12"
+  },
+  {
+   "cap": 4.05,
+   "to": "main:13"
+  },
+  {
+   "cap": 4.3,
+   "to": "main:14"
+  },
+  {
+   "cap": 4.65,
+   "to": "main:15",
+   "dur": 0.4
+  },
+  {
+   "cap": 5.5,
+   "to": "main:16"
+  },
+  {
+   "cap": 6.05,
+   "to": "main:17",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 7.45,
+   "to": "main:18"
+  },
+  {
+   "cap": 8.7,
+   "to": "main:19",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 9.05,
+   "to": "main:15",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 9.5,
+   "to": "fix:16",
+   "from": "main:15"
+  }
+ ],
+ "marks": [
+  {
+   "type": "square",
+   "sq": "d8",
+   "color": "red",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "e5",
+   "to": "f6",
+   "color": "red",
+   "cap": 5.05,
+   "end": 5.5
+  },
+  {
+   "type": "badge",
+   "sq": "e5",
+   "text": "??",
+   "cap": 5.75,
+   "end": 9
+  },
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 6.3,
+   "end": 7.45
+  },
+  {
+   "type": "arrow",
+   "from": "d1",
+   "to": "d8",
+   "color": "red",
+   "cap": 8.1,
+   "end": 8.7
+  },
+  {
+   "type": "square",
+   "sq": "d8",
+   "color": "red",
+   "cap": 8.85,
+   "end": 9
+  },
+  {
+   "type": "badge",
+   "sq": "g4",
+   "text": "✓",
+   "color": "green",
+   "cap": 9.75
+  },
+  {
+   "type": "square",
+   "sq": "d6",
+   "color": "green",
+   "cap": 10.15
+  },
+  {
+   "type": "arrow",
+   "from": "d1",
+   "to": "d6",
+   "color": "green",
+   "cap": 10.3
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "e6",
+   "zoom": 1.25
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 6,
+   "on": "e6",
+   "zoom": 1.3
+  },
+  {
+   "cap": 9,
+   "on": "e4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 11.15,
+  "title": "Free Classical Sicilian<br>trainer"
+ }
+}
