@@ -1,0 +1,30 @@
+{
+ "slug": "short-volcanoes",
+ "format": "short",
+ "scene": "volcano",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [1, 2, 5, 7, 9],
+ "captions": [
+  {"say": "In eighteen eighty-three, people heard a volcano erupt from four thousand eight hundred kilometres away.", "show": "A volcano people heard<br><b>4,800 km</b> away"},
+  {"say": "So what makes a mountain explode?", "show": "What makes a<br>mountain <i>explode?</i>"},
+  {"say": "Deep underground, it's so hot that rock melts into magma.", "show": "Deep down, rock<br>melts into <b>magma</b>"},
+  {"say": "Magma is lighter than solid rock, so it rises.", "show": "It's lighter than rock,<br>so it <b>rises</b>"},
+  {"say": "Gas bubbles build up the pressure,", "show": "Gas bubbles build<br>up <i>pressure</i>"},
+  {"say": "like shaking a fizzy drink.", "show": "Like shaking a<br><b>fizzy drink</b>"},
+  {"say": "When the pressure gets too strong,", "show": "Too much<br><i>pressure...</i>"},
+  {"say": "the magma bursts out.", "show": "<i>BOOM!</i>"},
+  {"say": "Once it's outside, we call it lava.", "show": "Outside, we<br>call it <b>lava</b>"},
+  {"say": "It cools into rock, so every eruption makes the volcano taller.", "show": "Every eruption makes<br>the volcano <u>taller</u>"},
+  {"say": "Try it yourself, free, at Ellis Knowledge.", "show": "Try it yourself,<br><b>free</b>"}
+ ],
+ "labels": {
+  "place": "Krakatoa, 1883",
+  "magma": "magma",
+  "press": "PRESSURE",
+  "lava": "lava"
+ },
+ "endcard": {
+  "title": "Free volcano explorer"
+ }
+}
