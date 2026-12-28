@@ -1,0 +1,252 @@
+{
+ "slug": "short-french-poisoned-pawn",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  5,
+  8
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 cxd4 cxd4 Nxd4?? Nxd4 Qxd4 Bb5+! Bd7 Bxd7+ Kxd7 Qxd4",
+  "fix": "e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 cxd4 cxd4 Bd7!"
+ },
+ "captions": [
+  {
+   "say": "Check. And Black's queen is lost.",
+   "show": "Check.<br><i>Black’s queen is lost</i>"
+  },
+  {
+   "say": "This is the French Defence.",
+   "show": "The <b>French Defence</b><br>Advance Variation"
+  },
+  {
+   "say": "Black piles up on d4.",
+   "show": "Black piles up<br>on <b>d4</b>"
+  },
+  {
+   "say": "Bishop d3, and pawns come off.",
+   "show": "Bishop d3.<br>Pawns come off"
+  },
+  {
+   "say": "Now d4 is attacked twice, defended once.",
+   "show": "Attacked <b>twice</b>,<br>defended <b>once</b>"
+  },
+  {
+   "say": "So Black takes it. Knight, knight, queen.",
+   "show": "So Black<br><i>takes it</i>"
+  },
+  {
+   "say": "Bishop b5, check!",
+   "show": "Bishop b5.<br><b>Check!</b>"
+  },
+  {
+   "say": "Now White's queen attacks Black's.",
+   "show": "Queen attacks<br><i>queen</i>"
+  },
+  {
+   "say": "Black must answer the check, so the queen goes.",
+   "show": "Answer the check,<br><i>lose the queen</i>"
+  },
+  {
+   "say": "The fix? Bishop to d7 first.",
+   "show": "The fix?<br><u>Bishop d7 first</u>"
+  },
+  {
+   "say": "Now there's no check on b5.",
+   "show": "Now there’s<br><u>no check on b5</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:17",
+   "from": "main:16",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 1.4,
+   "run": "main:1:5",
+   "step": 0.2
+  },
+  {
+   "cap": 2.05,
+   "run": "main:6:10",
+   "step": 0.22
+  },
+  {
+   "cap": 3.15,
+   "to": "main:11"
+  },
+  {
+   "cap": 3.6,
+   "to": "main:12"
+  },
+  {
+   "cap": 3.82,
+   "to": "main:13"
+  },
+  {
+   "cap": 5.4,
+   "to": "main:14",
+   "dur": 0.35
+  },
+  {
+   "cap": 5.62,
+   "to": "main:15"
+  },
+  {
+   "cap": 5.84,
+   "to": "main:16"
+  },
+  {
+   "cap": 6.05,
+   "to": "main:17",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 8.15,
+   "to": "main:18"
+  },
+  {
+   "cap": 8.4,
+   "to": "main:19"
+  },
+  {
+   "cap": 8.62,
+   "to": "main:20"
+  },
+  {
+   "cap": 8.84,
+   "to": "main:21",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 9.05,
+   "to": "main:13",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 9.5,
+   "to": "fix:14",
+   "from": "main:13"
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "d1",
+   "to": "d4",
+   "color": "red",
+   "cap": 0,
+   "plus": 0.4,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "c6",
+   "to": "d4",
+   "color": "red",
+   "cap": 4.15,
+   "end": 5.3
+  },
+  {
+   "type": "arrow",
+   "from": "b6",
+   "to": "d4",
+   "color": "red",
+   "cap": 4.3,
+   "end": 5.3
+  },
+  {
+   "type": "arrow",
+   "from": "f3",
+   "to": "d4",
+   "color": "green",
+   "cap": 4.7,
+   "end": 5.3
+  },
+  {
+   "type": "badge",
+   "sq": "d4",
+   "text": "??",
+   "cap": 5.9,
+   "end": 8.8
+  },
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 6.3,
+   "end": 8.1
+  },
+  {
+   "type": "arrow",
+   "from": "d1",
+   "to": "d4",
+   "color": "red",
+   "cap": 7.45,
+   "end": 8.8
+  },
+  {
+   "type": "square",
+   "sq": "d4",
+   "color": "red",
+   "cap": 8.92,
+   "end": 9.02
+  },
+  {
+   "type": "badge",
+   "sq": "d7",
+   "text": "✓",
+   "color": "green",
+   "cap": 9.75
+  },
+  {
+   "type": "square",
+   "sq": "b5",
+   "color": "green",
+   "cap": 10.15
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 11.15,
+  "title": "Free French Defence<br>trainer"
+ }
+}

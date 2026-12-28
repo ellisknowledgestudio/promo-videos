@@ -1,0 +1,210 @@
+{
+ "slug": "short-grunfeld-poisoned-pawn",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  5,
+  9
+ ],
+ "orient": "black",
+ "lines": {
+  "main": "d4 Nf6 c4 g6 Nc3 d5 Bg5 Ne4! Nxd5?? Nxg5! h4 Ne6",
+  "fix": "d4 Nf6 c4 g6 Nc3 d5 Bg5 Ne4 Bh4!"
+ },
+ "captions": [
+  {
+   "say": "White just lost a bishop. On move five.",
+   "show": "A bishop <i>lost</i><br>on move 5"
+  },
+  {
+   "say": "This is the Grünfeld Defence.",
+   "show": "The <b>Grünfeld</b><br>Defence"
+  },
+  {
+   "say": "Black hits the centre with d5.",
+   "show": "Black hits the<br>centre: <b>d5</b>"
+  },
+  {
+   "say": "Bishop g5, eyeing the knight.",
+   "show": "Bishop <b>g5</b><br>eyes the knight"
+  },
+  {
+   "say": "The knight jumps to e4, and hits the bishop.",
+   "show": "Knight e4<br><b>hits the bishop</b>"
+  },
+  {
+   "say": "White ignores it, and grabs d5. Blunder.",
+   "show": "White grabs d5.<br><i>Blunder</i>"
+  },
+  {
+   "say": "Knight takes bishop.",
+   "show": "Knight takes<br><b>bishop</b>"
+  },
+  {
+   "say": "White's knight threatens nothing.",
+   "show": "White’s knight<br><b>threatens nothing</b>"
+  },
+  {
+   "say": "Pawn h4 tries to trap the knight. It steps away.",
+   "show": "h4? The knight<br><u>steps away</u>"
+  },
+  {
+   "say": "Black is a bishop up, for one pawn.",
+   "show": "A <b>bishop</b> up<br>for one pawn"
+  },
+  {
+   "say": "The fix? Bishop back to h4.",
+   "show": "The fix?<br><u>Bishop back to h4</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:10",
+   "from": "main:9",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 2.05,
+   "run": "main:1:6",
+   "step": 0.2
+  },
+  {
+   "cap": 3.25,
+   "to": "main:7"
+  },
+  {
+   "cap": 4.3,
+   "to": "main:8",
+   "dur": 0.4
+  },
+  {
+   "cap": 5.45,
+   "to": "main:9"
+  },
+  {
+   "cap": 6.2,
+   "to": "main:10",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 8.2,
+   "to": "main:11"
+  },
+  {
+   "cap": 8.68,
+   "to": "main:12"
+  },
+  {
+   "cap": 10.05,
+   "to": "main:8",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 10.5,
+   "to": "fix:9",
+   "from": "main:8"
+  }
+ ],
+ "marks": [
+  {
+   "type": "square",
+   "sq": "g5",
+   "color": "red",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "g5",
+   "to": "f6",
+   "color": "red",
+   "cap": 3.55,
+   "end": 4.25
+  },
+  {
+   "type": "arrow",
+   "from": "e4",
+   "to": "g5",
+   "color": "green",
+   "cap": 4.65,
+   "end": 5.4
+  },
+  {
+   "type": "badge",
+   "sq": "e4",
+   "text": "!",
+   "color": "green",
+   "cap": 4.65,
+   "end": 5.4
+  },
+  {
+   "type": "badge",
+   "sq": "d5",
+   "text": "??",
+   "cap": 5.7,
+   "end": 10
+  },
+  {
+   "type": "square",
+   "sq": "g5",
+   "color": "red",
+   "cap": 6.4,
+   "end": 7
+  },
+  {
+   "type": "shake",
+   "sq": "d5",
+   "cap": 7.5
+  },
+  {
+   "type": "arrow",
+   "from": "h4",
+   "to": "g5",
+   "color": "red",
+   "cap": 8.3,
+   "end": 8.66
+  },
+  {
+   "type": "badge",
+   "sq": "h4",
+   "text": "✓",
+   "color": "green",
+   "cap": 10.7
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "e4",
+   "zoom": 1
+  },
+  {
+   "cap": 1,
+   "on": "e4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 11.15,
+  "title": "Free Grünfeld<br>trainer"
+ }
+}
