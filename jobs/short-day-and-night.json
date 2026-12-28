@@ -1,0 +1,36 @@
+{
+ "slug": "short-day-and-night",
+ "format": "short",
+ "scene": "daynight",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [1, 4, 5, 8, 10],
+ "captions": [
+  {"say": "The Sun doesn't rise.", "show": "The Sun <i>doesn’t</i> rise"},
+  {"say": "You are spinning towards it.", "show": "<b>You</b> are spinning<br>towards it"},
+  {"say": "Earth turns once about every twenty-four hours, from west to east.", "show": "Earth turns once<br>every <b>24 hours</b>"},
+  {"say": "The half facing the Sun has day.", "show": "The half facing<br>the Sun has <b>day</b>"},
+  {"say": "The other half has night.", "show": "The other half<br>has <i>night</i>"},
+  {"say": "Sunset is just you, carried into the dark.", "show": "Sunset is you, carried<br>into the <i>dark</i>"},
+  {"say": "And it's fast.", "show": "And it’s <b>fast</b>"},
+  {"say": "The UK moves at about a thousand kilometres an hour.", "show": "The UK moves at<br>about <b>1,000 km/h</b>"},
+  {"say": "At the equator, it's nearly seventeen hundred.", "show": "At the equator,<br>nearly <b>1,700</b>"},
+  {"say": "So why can't you feel it?", "show": "So why can’t<br>you <i>feel</i> it?"},
+  {"say": "Because the ground, the sea and the air all move with you.", "show": "Because everything<br><u>moves with you</u>"},
+  {"say": "Try it yourself, free, at Ellis Knowledge.", "show": "Try it yourself,<br><b>free</b>"}
+ ],
+ "labels": {
+  "uk": "UK",
+  "eq": "Equator",
+  "day": "DAY",
+  "night": "NIGHT",
+  "sunrise": "sunrise",
+  "sunset": "sunset",
+  "hours": "hours",
+  "v1": "1,000 km/h",
+  "v2": "1,670 km/h"
+ },
+ "endcard": {
+  "title": "Free day and<br>night tool"
+ }
+}

@@ -1,0 +1,70 @@
+<!doctype html><meta charset=utf8><base href="../"><link rel=stylesheet href=short.css><script src=assets/land.js></script><script src=lib.js></script>
+<style>@font-face{font-family:Baloo;font-weight:400 800;src:url(assets/baloo-2-latin-wght-normal.woff2)}body{background:#050a1c}canvas{position:absolute;left:0;top:0;width:540px;height:960px}
+#cap{top:84px}#end{position:absolute;inset:0;background:linear-gradient(#050a1c00 18%,#050a1ce8 40%,#050a1ce8 62%,#050a1c00 84%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:40}
+#end img{width:170px;margin-bottom:22px}#end h1{font:800 50px/1.05 Baloo,Inter;color:#fff;padding:0 24px}#end p{font:700 23px Inter;color:#F4B942;margin-top:16px}</style>
+<canvas id=c width=1080 height=1920></canvas><div id=cap><div></div></div><div id=end><img src="assets/logo_a.png"><h1></h1><p>classroom.ellisknowledgestudio.com</p></div>
+<script>
+const C=$('#c').getContext('2d'),TW=2880,TH=1440,D=Math.PI/180,CX=462,CY=1030,R=410,EL=58*D,LAT=52.5*D,LON=-1.5;let TX,K,DK,stars=[],buf=document.createElement('canvas'),bx,img;
+function rnd(s){return()=>(s=s*16807%2147483647)/2147483647}
+function textures(){const mkc=()=>{const c=document.createElement('canvas');c.width=TW;c.height=TH;return c};const land=mkc(),l=land.getContext('2d',{willReadFrequently:true});l.fillStyle='#fff';
+ HistoryLand.forEach(p=>{l.beginPath();const q=p.points;for(let i=0;i<q.length;i+=2)l[i?'lineTo':'moveTo']((q[i]+180)/360*TW,(90-q[i+1])/180*TH);l.fill()});
+ const L=l.getImageData(0,0,TW,TH).data;const r=rnd(7),G=64,g=new Float32Array(G*G).map(()=>r());const H=(i,j)=>g[(i*31+j*57+(i*j%53)*17)%(G*G)],no=(u,v,f)=>{const x=u*f*2,y=v*f,i=Math.floor(x),j=Math.floor(y),a=x-i,b=y-j,s=a*a*(3-2*a),w=b*b*(3-2*b),i0=i%(f*2),i1=(i+1)%(f*2);return mix(mix(H(i0,j),H(i1,j),s),mix(H(i0,j+1),H(i1,j+1),s),w)},fb=(u,v,f)=>.5*no(u,v,f)+.26*no(u,v,f*2)+.15*no(u,v,f*4)+.09*no(u,v,f*8);
+ const out=[new Uint8Array(TW*TH*3),new Uint8Array(TW*TH*3)];
+ for(let y=0;y<TH;y++){const lat=90-y/TH*180,al=Math.abs(lat);for(let x=0;x<TW;x++){const u=x/TW,v=y/TH,i=(y*TW+x),n=fb(u,v,16),m=L[i*4]/255,lon=u*360-180;
+  let o=[18+14*n,74+34*n,150+46*n],e;const des=cl(1-Math.abs(al-23)/11)*cl((lon>-18&&lon<75&&lat>0?1.25:lon>112&&lon<150&&lat<0?1.1:.25)+n*.5-.2);
+  e=[mix(54,206,des)+30*n,mix(128,172,des)+26*n,mix(58,104,des)+16*n];const bor=cl((al-55)/14);e=[mix(e[0],112,bor*.6),mix(e[1],128,bor*.6),mix(e[2],92,bor*.6)];
+  const cloud=cl((fb(u,v,9)-.53)*4.5)*.6*cl((fb(u,v,40)-.2)*2.2);
+  for(let k=0;k<2;k++){const ice=lat<-66?1:lon>-58&&lon<-18&&lat>60?1:cl((al-70)/5);const line=k==0?44:66,sn=lat>0?cl((lat-line-6*(n-.5))/7):0;const w=Math.max(ice,sn*.93);
+   for(let c=0;c<3;c++){let q=mix(o[c],mix(e[c],[238,244,252][c],w),m);if(m<.5&&al>78)q=mix(q,[225,236,248][c],cl((al-78)/4));out[k][i*3+c]=mix(q,250,cloud)}}}}
+ return out}
+
+function init(job,tm){JOB=job;TM=tm;TX=textures();const r=rnd(99);for(let i=0;i<260;i++)stars.push([r()*1080,r()*1920,r()*1.6+.5,r()]);const c=cue;
+ K={spin:c(2,.05),spun:c(2.88),day:c(3.15),night:c(4.15),set:c(5.5),fast:c(6,.02),v1:c(7.08),v2:c(8.08),off:c(9,-.1),end:c(11.45)};
+ // DK = [time, degrees the UK has turned since sunrise]; 0 sunrise, 90 midday, 180 sunset
+ DK=[[-1,-18],[0,-7],[K.spin,52],[K.spun,412],[c(5),492],[K.set,540],[K.fast,556],[K.fast+.85,712],[c(9),752],[K.end+3,850]];
+ $('#end h1').innerHTML=job.endcard.title;if(job.lang=='el')$('#end h1').style.fontFamily='Inter';seek(0);
+ return{sounds:[[K.spin,'whoosh',.3],[K.day,'pop',.25],[K.night,'pop',.25],[K.set,'knock',.2],[K.fast,'whoosh',.35],[K.v1,'pop',.25],[K.v2,'pop',.25]]}}
+function turn0(t){let i=1;while(i<DK.length-1&&t>DK[i][0])i++;const a=DK[i-1],b=DK[i];return mix(a[1],b[1],(t-a[0])/(b[0]-a[0]))}
+function turn(t){let s=0;for(let i=-4;i<=4;i++)s+=turn0(t+i*.07);return s/9}
+function globe(cx,cy,R,L,e,lon,snow){const r=Math.ceil(R)+2,n=2*r;if(buf.width!=n){buf.width=buf.height=n;bx=buf.getContext('2d');img=bx.createImageData(n,n)}const d=img.data,ce=Math.cos(e),se=Math.sin(e),ct=1,st=0,T0=TX[0],T1=TX[1],l0=lon*D;
+ for(let j=0,o=0;j<n;j++){const y=(r-j-.5)/R;for(let i=0;i<n;i++,o+=4){const x=(i+.5-r)/R,q=x*x+y*y;if(q>1.02){d[o+3]=0;continue}const rr=Math.sqrt(q),z=q<1?Math.sqrt(1-q):0;
+  const wy=y*ce+z*se,wz=-y*se+z*ce;const ay=x*st+wy*ct,ax=x*ct-wy*st;let lo=Math.atan2(ax,wz)+l0,la=Math.asin(Math.max(-1,Math.min(1,ay)));lo=lo/(2*Math.PI)+.5;lo-=Math.floor(lo);
+  const fx=lo*TW,fy=Math.min(TH-1.01,Math.max(0,(.5-la/Math.PI)*TH)),X=fx|0,Y=fy|0,u=fx-X,v=fy-Y,X1=(X+1)%TW,a=(Y*TW+X%TW)*3,b=(Y*TW+X1)*3,c=a+(Y<TH-1?TW*3:0),f=b+(Y<TH-1?TW*3:0);
+  const dl=x*L[0]+y*L[1]+z*L[2];let day=(dl+.07)/.24;day=day<0?0:day>1?1:day;day=day*day*(3-2*day);const li=.13+day*(.5+.55*Math.max(0,dl)),rim=Math.pow(1-z,3)*(.12+.75*day);
+  for(let k=0;k<3;k++){const p0=(T0[a+k]*(1-u)+T0[b+k]*u)*(1-v)+(T0[c+k]*(1-u)+T0[f+k]*u)*v,p1=snow>.999?0:(T1[a+k]*(1-u)+T1[b+k]*u)*(1-v)+(T1[c+k]*(1-u)+T1[f+k]*u)*v;let w=snow>.999?p0:p0*snow+p1*(1-snow);w=w*li*(k==2?1+.35*(1-day):1);d[o+k]=w+(k==0?90:k==1?160:255)*rim*.8}
+  d[o+3]=255*cl((1-rr)*R+.5)}}bx.putImageData(img,0,0);const g=C.createRadialGradient(cx,cy,R*.97,cx,cy,R*1.12);g.addColorStop(0,'rgba(110,180,255,.42)');g.addColorStop(1,'rgba(110,180,255,0)');C.fillStyle=g;C.beginPath();C.arc(cx,cy,R*1.12,0,7);C.fill();C.drawImage(buf,cx-r,cy-r)}
+function sun(x,y,r){const g=C.createRadialGradient(x,y,r*.8,x,y,r*2.6);g.addColorStop(0,'rgba(255,190,60,.75)');g.addColorStop(.35,'rgba(255,150,30,.25)');g.addColorStop(1,'rgba(255,120,0,0)');C.fillStyle=g;C.fillRect(x-r*3,y-r*3,r*6,r*6);const h=C.createRadialGradient(x-r*.2,y-r*.2,0,x,y,r);h.addColorStop(0,'#FFF8D8');h.addColorStop(.55,'#FFD95A');h.addColorStop(1,'#FFA31F');C.fillStyle=h;C.beginPath();C.arc(x,y,r,0,7);C.fill()}
+const txt=(s,x,y,z,c,al)=>{C.font='800 '+z+'px Inter';C.textAlign=al||'center';C.textBaseline='middle';C.lineWidth=z*.22;C.lineJoin='round';C.strokeStyle='rgba(5,10,28,.85)';C.strokeText(s,x,y);C.fillStyle=c;C.fillText(s,x,y)};
+
+const fade=(t,a,b)=>cl((t-a)/.3)*(b==null?1:cl((b-t)/.25));
+// a place at latitude la that has turned d degrees past the sunrise line -> [x, y, depth]
+function at(la,d){const ax=Math.cos(la)*Math.sin(d*D),wy=Math.sin(la),wz=Math.cos(la)*Math.cos(d*D);return[CX+R*ax,CY-R*(wy*Math.cos(EL)-wz*Math.sin(EL)),wy*Math.sin(EL)+wz*Math.cos(EL)]}
+function dot(p,a,rad){C.save();C.globalAlpha=a;C.fillStyle='#FF5A4F';C.strokeStyle='#fff';C.lineWidth=5;C.beginPath();C.arc(p[0],p[1],rad||15,0,7);C.fill();C.stroke();C.restore()}
+function arrow(la,d0,len,col,a){if(len<2)return;C.save();C.globalAlpha=a;C.strokeStyle=col;C.fillStyle=col;C.lineWidth=13;C.lineCap='round';C.lineJoin='round';C.shadowColor='rgba(5,10,28,.9)';C.shadowBlur=14;C.beginPath();let p,q;for(let i=0;i<=24;i++){q=p;p=at(la,d0+len*i/24);C[i?'lineTo':'moveTo'](p[0],p[1])}C.stroke();
+ const an=Math.atan2(p[1]-q[1],p[0]-q[0]);C.translate(p[0],p[1]);C.rotate(an);C.beginPath();C.moveTo(30,0);C.lineTo(-12,-24);C.lineTo(-12,24);C.fill();C.restore()}
+function seek(t){C.fillStyle='#050a1c';C.fillRect(0,0,1080,1920);const bg=C.createRadialGradient(CX,CY,100,CX,CY,1100);bg.addColorStop(0,'#13224f');bg.addColorStop(1,'#050a1c');C.fillStyle=bg;C.fillRect(0,0,1080,1920);
+ stars.forEach(q=>{C.globalAlpha=.35+.45*q[3]*(.7+.3*Math.sin(t*2+q[0]));C.fillStyle='#fff';C.beginPath();C.arc(q[0],q[1],q[2],0,7);C.fill()});C.globalAlpha=1;
+ const lb=JOB.labels,d=turn(t),G='#F4B942';
+ // the Sun, far off to the right, and its light
+ sun(1262,CY,250);C.save();C.strokeStyle='#FFD65A';C.lineWidth=7;C.lineCap='round';C.globalAlpha=.75;for(let i=-2;i<=2;i++){const y=CY+i*150,xe=CX+Math.sqrt(R*R-(i*150)**2)+22,u=((t*150+i*61)%120+120)%120,a=1010-u,b=a-74;if(b>xe){C.globalAlpha=.75*cl((120-u)/30)*cl(u/20);C.beginPath();C.moveTo(a,y);C.lineTo(b,y);C.lineTo(b+18,y-12);C.moveTo(b,y);C.lineTo(b+18,y+12);C.stroke()}}C.restore();
+ globe(CX,CY,R,[1,0,0],EL,LON-d,0);
+ // the line between night and day
+ C.save();C.globalAlpha=.5;C.strokeStyle='#fff';C.lineWidth=3;C.setLineDash([10,14]);C.beginPath();C.moveTo(CX,CY-R+6);C.lineTo(CX,CY+R-6);C.stroke();C.restore();
+ // axis and spin arrow
+ const ax=fade(t,K.spin-.15,K.day-.1);if(ax>0){C.save();C.globalAlpha=ax;const n=at(90*D,0),g=io((t-K.spin+.15)/.5);C.strokeStyle='#fff';C.lineWidth=9;C.lineCap='round';C.beginPath();C.moveTo(n[0],n[1]);C.lineTo(n[0],n[1]-R*.34*g);C.stroke();C.fillStyle='#fff';C.beginPath();C.arc(n[0],n[1],11,0,7);C.fill();C.restore();arrow(76*D,-70,150*g,'#fff',ax)}
+ // hours counter while it turns once
+ const ha=fade(t,K.spin-.1,K.day+.9);if(ha>0){C.globalAlpha=ha;const h=Math.round(24*cl((t-K.spin)/(K.spun-K.spin)));txt(h+' '+lb.hours,CX+30,CY+R+92,70,G);C.globalAlpha=1}
+ // day and night
+ const da=fade(t,K.day,K.fast-.15),na=fade(t,K.night,K.fast-.15);if(da>0){C.globalAlpha=da;txt(lb.day,CX+R*.5,CY+R*.5,74,G);C.globalAlpha=1}if(na>0){C.globalAlpha=na;txt(lb.night,CX-R*.5,CY+R*.5,74,'#9fd0ff');C.globalAlpha=1}
+ // sunrise (front) and sunset (back) points
+ const s0=at(LAT,0),s1=at(LAT,180),ra=fade(t,-1,cue(2,-.1)),sa=fade(t,cue(5,.1),K.fast-.1);
+ if(ra>0){C.save();C.globalAlpha=ra;C.strokeStyle=G;C.lineWidth=6;C.beginPath();C.arc(s0[0],s0[1],30,0,7);C.stroke();C.beginPath();C.moveTo(s0[0],s0[1]+30);C.lineTo(s0[0],s0[1]+92);C.stroke();txt(lb.sunrise,s0[0],s0[1]+128,54,G);C.restore()}
+ if(sa>0){C.save();C.globalAlpha=sa;C.strokeStyle='#FF8A5A';C.lineWidth=6;C.beginPath();C.arc(s1[0],s1[1],30,0,7);C.stroke();txt(lb.sunset,s1[0],CY-R-104,54,'#FF8A5A');C.restore()}
+ // speed arrows: the same turn, but a bigger circle at the equator
+ const a1=fade(t,K.v1,K.off),a2=fade(t,K.v2,K.off),uk=at(LAT,d),eq=at(0,d);
+ if(a1>0){arrow(LAT,d+5,38*io((t-K.v1)/.45),G,a1);C.globalAlpha=a1;const m=at(LAT,d+43);txt(lb.v1,Math.min(740,(uk[0]+m[0])/2-20),m[1]-78,60,G);C.globalAlpha=1}
+ if(a2>0){arrow(0,d+5,38*io((t-K.v2)/.45),'#6BD98A',a2);dot(eq,a2,13);C.globalAlpha=a2;const m=at(0,d+22);txt(lb.eq,eq[0]-30,eq[1]-6,42,'#fff','right');txt(lb.v2,Math.min(740,m[0]),CY+R+62,60,'#6BD98A');C.globalAlpha=1}
+ // the UK
+ const pulse=1+.5*Math.max(0,1-t/.6);dot(uk,1,15*pulse);const up=uk[1]<CY-R*.72?1:-1;txt(lb.uk,uk[0],uk[1]+(a1>0?62:-58)*(up>0&&!(a1>0)?-1:1),46,'#fff');
+ caption(t);$('#end').style.opacity=io((t-K.end)/.45)}
+</script>
