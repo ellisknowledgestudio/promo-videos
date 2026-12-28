@@ -1,0 +1,7 @@
+{
+ "slug": "short-day-and-night",
+ "status": "failed",
+ "job": "jobs/short-day-and-night.json",
+ "log": "ElevenLabs said 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 61682. You have 71 credits remaining, while 207 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"5335f5f0a7563550a9fc6b2e3f179b77\"}}\nTraceback (most recent call last):\n  File \"/home/runner/work/promo-videos/promo-videos/make_reel.py\", line 287, in <module>\n    main()\n    ~~~~^^\n  File \"/home/runner/work/promo-videos/promo-videos/make_reel.py\", line 265, in main\n    sh([sys.executable, os.path.join(here, \"shorts\", \"make_short.py\"), a.job, \"--out\", a.out] + ([\"--silent\"] if a.silent else []))\n    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/promo-videos/promo-videos/make_reel.py\", line 33, in sh\n    subprocess.run(cmd, check=True)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/usr/bin/python', '/home/runner/work/promo-videos/promo-videos/shorts/make_short.py', 'jobs/short-day-and-night.json', '--out', 'out/short-day-and-night.mp4']' returned non-zero exit status 1.\n",
+ "built": "2026-12-28T18:45:20.028024Z"
+}
