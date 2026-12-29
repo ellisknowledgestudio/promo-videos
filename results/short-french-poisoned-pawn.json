@@ -1,7 +1,71 @@
 {
  "slug": "short-french-poisoned-pawn",
- "status": "failed",
+ "status": "ok",
+ "tag": "reel-short-french-poisoned-pawn-20261229-091532",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-french-poisoned-pawn-20261229-091532.mp4",
  "job": "jobs/short-french-poisoned-pawn.json",
- "log": "ElevenLabs said 403: {\"detail\":{\"type\":\"authorization_error\",\"code\":\"subscription_required\",\"message\":\"Professional voices require a Creator tier subscription or above.\",\"status\":\"only_for_creator+\",\"request_id\":\"a212bcdff60af9e8cf4de10b8f8166d0\"}}\nTraceback (most recent call last):\n  File \"/home/runner/work/promo-videos/promo-videos/make_reel.py\", line 287, in <module>\n    main()\n    ~~~~^^\n  File \"/home/runner/work/promo-videos/promo-videos/make_reel.py\", line 265, in main\n    sh([sys.executable, os.path.join(here, \"shorts\", \"make_short.py\"), a.job, \"--out\", a.out] + ([\"--silent\"] if a.silent else []))\n    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/promo-videos/promo-videos/make_reel.py\", line 33, in sh\n    subprocess.run(cmd, check=True)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/usr/bin/python', '/home/runner/work/promo-videos/promo-videos/shorts/make_short.py', 'jobs/short-french-poisoned-pawn.json', '--out', 'out/short-french-poisoned-pawn.mp4']' returned non-zero exit status 1.\n",
- "built": "2026-12-29T09:06:38.921524Z"
+ "built": "2026-12-29T09:17:04.275467Z",
+ "seconds": 33.9,
+ "captions": [
+  [
+   "Check. And Black's queen is lost.",
+   0,
+   3.13
+  ],
+  [
+   "This is the French Defence.",
+   3.47,
+   4.98
+  ],
+  [
+   "Black piles up on d4.",
+   5.34,
+   7.57
+  ],
+  [
+   "Bishop d3, and pawns come off.",
+   8.05,
+   11.02
+  ],
+  [
+   "Now d4 is attacked twice, defended once.",
+   11.38,
+   14.73
+  ],
+  [
+   "So Black takes it. Knight, knight, queen.",
+   14.93,
+   18.16
+  ],
+  [
+   "Bishop b5, check!",
+   18.49,
+   20.52
+  ],
+  [
+   "Now White's queen attacks Black's.",
+   20.82,
+   22.53
+  ],
+  [
+   "Black must answer the check, so the queen goes.",
+   22.72,
+   25.69
+  ],
+  [
+   "The fix? Bishop to d7 first.",
+   26.03,
+   28.46
+  ],
+  [
+   "Now there's no check on b5.",
+   28.87,
+   30.58
+  ],
+  [
+   "Follow me for a new trap every day.",
+   30.88,
+   33.2
+  ]
+ ]
 }
