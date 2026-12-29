@@ -1,0 +1,56 @@
+{
+ "slug": "short-thunder",
+ "status": "ok",
+ "tag": "reel-short-thunder-20261229-184639",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-thunder-20261229-184639.mp4",
+ "job": "jobs/short-thunder.json",
+ "built": "2026-12-29T18:47:49.956326Z",
+ "seconds": 29.3,
+ "captions": [
+  [
+   "Lightning is five times hotter than the Sun's surface.",
+   0,
+   3.24
+  ],
+  [
+   "It makes the air explode. That's thunder.",
+   3.41,
+   6.31
+  ],
+  [
+   "You see the flash at once.",
+   6.64,
+   8.26
+  ],
+  [
+   "But sound takes about three seconds to go one kilometre.",
+   8.61,
+   12.7
+  ],
+  [
+   "So after a flash, count.",
+   13.02,
+   14.91
+  ],
+  [
+   "One, two, three, four, five, six.",
+   15.27,
+   19.44
+  ],
+  [
+   "Six seconds? Two kilometres away.",
+   19.86,
+   22.58
+  ],
+  [
+   "Count getting shorter? The storm is coming.",
+   22.91,
+   25.39
+  ],
+  [
+   "Try it yourself, free, at Ellis Knowledge.",
+   25.8,
+   28.6
+  ]
+ ]
+}
