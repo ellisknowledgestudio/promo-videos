@@ -1,0 +1,33 @@
+{
+ "slug": "short-thunder",
+ "format": "short",
+ "scene": "thunder",
+ "lang": "en",
+ "voice_id": "onwK4e9ZLuTAKqWW03F9",
+ "pauses": [1, 3, 6],
+ "captions": [
+  {"say": "Lightning is five times hotter than the Sun's surface.", "show": "Lightning is <b>5× hotter</b><br>than the Sun’s surface"},
+  {"say": "It makes the air explode. That's thunder.", "show": "The air <i>explodes</i>.<br>That’s <b>thunder</b>"},
+  {"say": "You see the flash at once.", "show": "You see the flash<br><b>at once</b>"},
+  {"say": "But sound takes about three seconds to go one kilometre.", "show": "Sound: about <b>3 seconds</b><br>per kilometre"},
+  {"say": "So after a flash, count.", "show": "So after a flash,<br><b>count</b>"},
+  {"say": "One, two, three, four, five, six.", "show": "One, two, three,<br>four, five, <b>six</b>"},
+  {"say": "Six seconds? Two kilometres away.", "show": "Six seconds?<br><b>Two kilometres</b> away"},
+  {"say": "Count getting shorter? The storm is coming.", "show": "Count getting shorter?<br>The storm is <i>coming</i>"},
+  {"say": "Try it yourself, free, at Ellis Knowledge.", "show": "Try it yourself,<br><b>free</b>"}
+ ],
+ "labels": {
+  "hot": "30,000 °C",
+  "sun": "Sun’s surface",
+  "sunT": "5,500 °C",
+  "light": "light: instant",
+  "sound": "sound",
+  "sec": "sec",
+  "you": "you",
+  "km1": "1 km",
+  "km2": "2 km"
+ },
+ "endcard": {
+  "title": "Free sound lab"
+ }
+}
