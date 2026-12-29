@@ -1,0 +1,220 @@
+{
+ "slug": "short-accelerated-dragon-queen-trap",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "onwK4e9ZLuTAKqWW03F9",
+ "pauses": [
+  0,
+  3,
+  7
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 g6 Nc3 Bg7 Be3 Nf6 Bc4 O-O Bb3 Na5 e5! Ne8?? Bxf7+! Kxf7 Ne6! dxe6 Qxd8",
+  "fix": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 g6 Nc3 Bg7 Be3 Nf6 Bc4 O-O Bb3 Na5 e5 Nxb3!"
+ },
+ "captions": [
+  {
+   "say": "This knight wins Black's queen.",
+   "show": "This knight<br><i>wins the queen</i>"
+  },
+  {
+   "say": "It's an Accelerated Dragon.",
+   "show": "An <b>Accelerated Dragon</b>"
+  },
+  {
+   "say": "Black chases the bishop.",
+   "show": "Black chases<br>the bishop: <b>Knight a5</b>"
+  },
+  {
+   "say": "Pawn e5! The knight retreats.",
+   "show": "e5! The knight<br><i>retreats</i>"
+  },
+  {
+   "say": "Bishop takes f7, check!",
+   "show": "Bishop takes f7.<br><b>Check!</b>"
+  },
+  {
+   "say": "King takes. Knight e6!",
+   "show": "King takes.<br><b>Knight e6!</b>"
+  },
+  {
+   "say": "Take it? Forced mate.",
+   "show": "Take it?<br><i>Forced mate</i>"
+  },
+  {
+   "say": "Pawn takes, and the queen falls.",
+   "show": "Pawn takes...<br>the <i>queen falls</i>"
+  },
+  {
+   "say": "The fix? Take the bishop.",
+   "show": "The fix?<br><u>Take the bishop</u>"
+  },
+  {
+   "say": "You keep your queen.",
+   "show": "Worse, but you<br><u>keep your queen</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:21",
+   "from": "main:20",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 1.25,
+   "run": "main:1:15",
+   "step": 0.13
+  },
+  {
+   "cap": 2.55,
+   "to": "main:16"
+  },
+  {
+   "cap": 3.15,
+   "to": "main:17"
+  },
+  {
+   "cap": 3.65,
+   "to": "main:18"
+  },
+  {
+   "cap": 4.1,
+   "to": "main:19",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 5.1,
+   "to": "main:20"
+  },
+  {
+   "cap": 5.5,
+   "to": "main:21",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 7.2,
+   "to": "main:22"
+  },
+  {
+   "cap": 7.6,
+   "to": "main:23",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 8.05,
+   "to": "main:17",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 8.5,
+   "to": "fix:18",
+   "from": "main:17"
+  }
+ ],
+ "marks": [
+  {
+   "type": "arrow",
+   "from": "e6",
+   "to": "d8",
+   "color": "red",
+   "cap": 0,
+   "plus": 0.3,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "a5",
+   "to": "b3",
+   "color": "red",
+   "cap": 2.8,
+   "end": 3.1
+  },
+  {
+   "type": "arrow",
+   "from": "e5",
+   "to": "f6",
+   "color": "red",
+   "cap": 3.3,
+   "end": 3.62
+  },
+  {
+   "type": "badge",
+   "sq": "e8",
+   "text": "??",
+   "cap": 3.85,
+   "end": 8
+  },
+  {
+   "type": "glow",
+   "sq": "g8",
+   "cap": 4.3,
+   "end": 5.05
+  },
+  {
+   "type": "arrow",
+   "from": "e6",
+   "to": "d8",
+   "color": "red",
+   "cap": 5.8,
+   "end": 7.15
+  },
+  {
+   "type": "arrow",
+   "from": "f7",
+   "to": "e6",
+   "color": "red",
+   "cap": 6.1,
+   "end": 7
+  },
+  {
+   "type": "glow",
+   "sq": "f7",
+   "cap": 6.5,
+   "end": 7
+  },
+  {
+   "type": "square",
+   "sq": "d8",
+   "color": "red",
+   "cap": 7.85,
+   "end": 8
+  },
+  {
+   "type": "badge",
+   "sq": "b3",
+   "text": "✓",
+   "color": "green",
+   "cap": 8.75
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "d4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 10.15,
+  "title": "Free Accelerated<br>Dragon trainer"
+ }
+}
