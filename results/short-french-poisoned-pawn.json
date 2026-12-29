@@ -1,71 +1,61 @@
 {
  "slug": "short-french-poisoned-pawn",
  "status": "ok",
- "tag": "reel-short-french-poisoned-pawn-20261229-092058",
- "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-french-poisoned-pawn-20261229-092058.mp4",
+ "tag": "reel-short-french-poisoned-pawn-20261229-094548",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-french-poisoned-pawn-20261229-094548.mp4",
  "job": "jobs/short-french-poisoned-pawn.json",
- "built": "2026-12-29T09:22:11.979882Z",
- "seconds": 34.47,
+ "built": "2026-12-29T09:46:56.049119Z",
+ "seconds": 31.13,
  "captions": [
   [
    "Check. And Black's queen is lost.",
    0,
-   2.66
+   3.32
   ],
   [
-   "This is the French Defence.",
-   2.98,
-   4.61
-  ],
-  [
-   "Black piles up on d4.",
-   5.02,
-   6.85
+   "In the French, Black piles up on d4.",
+   3.66,
+   6.36
   ],
   [
    "Bishop d3, and pawns come off.",
-   7.26,
-   10.05
+   6.77,
+   9.31
   ],
   [
    "d4: attacked twice, defended once.",
-   10.7,
-   14.09
+   9.67,
+   12.85
   ],
   [
    "So Black takes. Knight, knight, queen.",
-   14.4,
-   17.78
+   13.04,
+   16.73
   ],
   [
    "Bishop b5, check!",
-   18.15,
-   19.81
-  ],
-  [
-   "Queen attacks queen.",
-   20.23,
-   21.69
+   17.05,
+   18.96
   ],
   [
    "Black is in check, so the queen goes.",
-   22.05,
-   24.83
+   19.43,
+   21.93
   ],
   [
    "The fix? Bishop to d7 first.",
-   25.15,
-   27.93
+   22.25,
+   24.88
   ],
   [
    "Now there's no check on b5.",
-   28.34,
-   30.41
+   25.18,
+   27.04
   ],
   [
    "Follow me for a new trap every day.",
-   31.06,
-   33.77
+   27.45,
+   30.43
   ]
  ]
 }
