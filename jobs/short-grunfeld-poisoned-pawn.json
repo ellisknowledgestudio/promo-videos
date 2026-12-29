@@ -20,23 +20,23 @@
    "show": "A bishop <i>lost</i><br>on move 5"
   },
   {
-   "say": "This is the Grünfeld Defence.",
+   "say": "This is the Grünfeld.",
    "show": "The <b>Grünfeld</b><br>Defence"
   },
   {
-   "say": "Black hits the centre with d5.",
-   "show": "Black hits the<br>centre: <b>d5</b>"
+   "say": "Black strikes with d5.",
+   "show": "Black strikes<br>with <b>d5</b>"
   },
   {
    "say": "Bishop g5, eyeing the knight.",
    "show": "Bishop <b>g5</b><br>eyes the knight"
   },
   {
-   "say": "The knight jumps to e4, and hits the bishop.",
+   "say": "Knight to e4 hits the bishop.",
    "show": "Knight e4<br><b>hits the bishop</b>"
   },
   {
-   "say": "White ignores it, and grabs d5. Blunder.",
+   "say": "White grabs d5 instead. Blunder.",
    "show": "White grabs d5.<br><i>Blunder</i>"
   },
   {
@@ -48,12 +48,12 @@
    "show": "White’s knight<br><b>threatens nothing</b>"
   },
   {
-   "say": "Pawn h4 tries to trap the knight. It steps away.",
+   "say": "Pawn h4 attacks the knight. It steps away.",
    "show": "h4? The knight<br><u>steps away</u>"
   },
   {
-   "say": "Black is a bishop up, for one pawn.",
-   "show": "A <b>bishop</b> up<br>for one pawn"
+   "say": "Black is a bishop up for a pawn.",
+   "show": "A <b>bishop</b> up<br>for a pawn"
   },
   {
    "say": "The fix? Bishop back to h4.",

@@ -32,11 +32,11 @@
    "show": "Bishop d3.<br>Pawns come off"
   },
   {
-   "say": "Now d4 is attacked twice, defended once.",
+   "say": "d4: attacked twice, defended once.",
    "show": "Attacked <b>twice</b>,<br>defended <b>once</b>"
   },
   {
-   "say": "So Black takes it. Knight, knight, queen.",
+   "say": "So Black takes. Knight, knight, queen.",
    "show": "So Black<br><i>takes it</i>"
   },
   {
@@ -44,11 +44,11 @@
    "show": "Bishop b5.<br><b>Check!</b>"
   },
   {
-   "say": "Now White's queen attacks Black's.",
+   "say": "Queen attacks queen.",
    "show": "Queen attacks<br><i>queen</i>"
   },
   {
-   "say": "Black must answer the check, so the queen goes.",
+   "say": "Black is in check, so the queen goes.",
    "show": "Answer the check,<br><i>lose the queen</i>"
   },
   {
