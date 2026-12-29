@@ -1,71 +1,71 @@
 {
  "slug": "short-grunfeld-poisoned-pawn",
  "status": "ok",
- "tag": "reel-short-grunfeld-poisoned-pawn-20261229-091704",
- "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-grunfeld-poisoned-pawn-20261229-091704.mp4",
+ "tag": "reel-short-grunfeld-poisoned-pawn-20261229-092212",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-grunfeld-poisoned-pawn-20261229-092212.mp4",
  "job": "jobs/short-grunfeld-poisoned-pawn.json",
- "built": "2026-12-29T09:18:20.043747Z",
- "seconds": 34.77,
+ "built": "2026-12-29T09:23:12.832123Z",
+ "seconds": 33.6,
  "captions": [
   [
    "White just lost a bishop. On move five.",
    0,
-   2.83
+   3.56
   ],
   [
-   "This is the Gr\u00fcnfeld Defence.",
-   3.17,
-   5.0
+   "This is the Gr\u00fcnfeld.",
+   3.87,
+   5.15
   ],
   [
-   "Black hits the centre with d5.",
-   5.31,
-   7.3
+   "Black strikes with d5.",
+   5.51,
+   7.41
   ],
   [
    "Bishop g5, eyeing the knight.",
-   7.95,
-   10.43
+   7.82,
+   10.05
   ],
   [
-   "The knight jumps to e4, and hits the bishop.",
-   10.84,
-   13.57
+   "Knight to e4 hits the bishop.",
+   10.41,
+   12.53
   ],
   [
-   "White ignores it, and grabs d5. Blunder.",
-   13.93,
-   17.58
+   "White grabs d5 instead. Blunder.",
+   12.79,
+   15.74
   ],
   [
    "Knight takes bishop.",
-   17.94,
-   19.07
+   16.1,
+   17.33
   ],
   [
    "White's knight threatens nothing.",
-   19.55,
-   21.06
+   17.69,
+   19.32
   ],
   [
-   "Pawn h4 tries to trap the knight. It steps away.",
-   21.42,
-   24.81
+   "Pawn h4 attacks the knight. It steps away.",
+   19.89,
+   23.89
   ],
   [
-   "Black is a bishop up, for one pawn.",
-   25.29,
-   27.85
+   "Black is a bishop up for a pawn.",
+   24.3,
+   26.52
   ],
   [
    "The fix? Bishop back to h4.",
-   28.25,
-   30.69
+   26.89,
+   29.73
   ],
   [
    "Follow me for a new trap every day.",
-   31.1,
-   34.07
+   30.14,
+   32.9
   ]
  ]
 }
