@@ -1,0 +1,197 @@
+{
+ "slug": "short-scotch-loose-bishop",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  4,
+  7
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Nf6?? Nxc6! bxc6 Bxc5",
+  "fix": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6!"
+ },
+ "captions": [
+  {
+   "say": "Black just lost a bishop. On move seven.",
+   "show": "A bishop lost<br><i>on move 7</i>"
+  },
+  {
+   "say": "It's a Scotch Game.",
+   "show": "A <b>Scotch Game</b>"
+  },
+  {
+   "say": "Black's bishop attacks the knight.",
+   "show": "The bishop<br><b>attacks the knight</b>"
+  },
+  {
+   "say": "White defends it with the bishop.",
+   "show": "White defends:<br><b>Bishop e3</b>"
+  },
+  {
+   "say": "Black develops. Natural, and wrong.",
+   "show": "Black develops.<br><i>Natural... and wrong</i>"
+  },
+  {
+   "say": "Knight takes knight! It hits the queen,",
+   "show": "Knight takes!<br>It <b>hits the queen</b>"
+  },
+  {
+   "say": "and uncovers the bishop on c5.",
+   "show": "...and <b>uncovers</b><br>the bishop on c5"
+  },
+  {
+   "say": "Pawn takes, bishop takes. A piece up.",
+   "show": "Bishop takes.<br><b>A piece up</b>"
+  },
+  {
+   "say": "The fix? Queen to f6 first.",
+   "show": "The fix?<br><u>Queen f6 first</u>"
+  },
+  {
+   "say": "Now knight takes knight wins nothing.",
+   "show": "Now the trick<br><u>wins nothing</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:13",
+   "from": "main:12",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 1.25,
+   "run": "main:1:7",
+   "step": 0.15
+  },
+  {
+   "cap": 2.15,
+   "to": "main:8"
+  },
+  {
+   "cap": 3.3,
+   "to": "main:9"
+  },
+  {
+   "cap": 4.2,
+   "to": "main:10"
+  },
+  {
+   "cap": 5.1,
+   "to": "main:11",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 7.1,
+   "to": "main:12"
+  },
+  {
+   "cap": 7.45,
+   "to": "main:13",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 8.05,
+   "to": "main:9",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 8.5,
+   "to": "fix:10",
+   "from": "main:9"
+  }
+ ],
+ "marks": [
+  {
+   "type": "square",
+   "sq": "c5",
+   "color": "red",
+   "cap": 0,
+   "plus": 0.3,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "c5",
+   "to": "d4",
+   "color": "red",
+   "cap": 2.4,
+   "end": 3
+  },
+  {
+   "type": "arrow",
+   "from": "e3",
+   "to": "d4",
+   "color": "green",
+   "cap": 3.55,
+   "end": 4
+  },
+  {
+   "type": "badge",
+   "sq": "f6",
+   "text": "??",
+   "cap": 4.6,
+   "end": 8
+  },
+  {
+   "type": "arrow",
+   "from": "c6",
+   "to": "d8",
+   "color": "red",
+   "cap": 5.5,
+   "end": 7.05
+  },
+  {
+   "type": "arrow",
+   "from": "e3",
+   "to": "c5",
+   "color": "red",
+   "cap": 6.2,
+   "end": 7.05
+  },
+  {
+   "type": "badge",
+   "sq": "f6",
+   "text": "✓",
+   "color": "green",
+   "cap": 8.75
+  },
+  {
+   "type": "arrow",
+   "from": "f6",
+   "to": "d4",
+   "color": "green",
+   "cap": 9.2
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "d4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 10.15,
+  "title": "Free Scotch Game<br>trainer"
+ }
+}

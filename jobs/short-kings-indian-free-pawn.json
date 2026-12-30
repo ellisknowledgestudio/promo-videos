@@ -1,0 +1,188 @@
+{
+ "slug": "short-kings-indian-free-pawn",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  4,
+  7
+ ],
+ "orient": "black",
+ "lines": {
+  "main": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 dxe5 dxe5 Qxd8 Rxd8 Nxe5 Nxe4! Nxf7?? Bxc3+! bxc3 Kxf7",
+  "fix": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 dxe5 dxe5 Qxd8 Rxd8 Nxe5 Nxe4 Nxe4! Bxe5"
+ },
+ "captions": [
+  {
+   "say": "White has taken two pawns. And now loses a knight.",
+   "show": "Two pawns taken...<br><i>and a knight lost</i>"
+  },
+  {
+   "say": "It's a King's Indian, the Exchange line.",
+   "show": "King's Indian<br><b>Exchange line</b>"
+  },
+  {
+   "say": "White swaps queens, and takes on e5.",
+   "show": "Queens off.<br>White <b>takes e5</b>"
+  },
+  {
+   "say": "Black takes back on e4.",
+   "show": "Black takes<br>back on <b>e4</b>"
+  },
+  {
+   "say": "Now White gets greedy. Knight takes f7.",
+   "show": "White gets greedy:<br><i>Knight takes f7</i>"
+  },
+  {
+   "say": "It hits the rook. But check comes first!",
+   "show": "It hits the rook, but...<br><b>check comes first!</b>"
+  },
+  {
+   "say": "Pawn takes, and the king takes the knight.",
+   "show": "Pawn takes.<br><b>King takes knight</b>"
+  },
+  {
+   "say": "Black is a piece up.",
+   "show": "Black is<br><b>a piece up</b>"
+  },
+  {
+   "say": "The fix? Just take the knight on e4.",
+   "show": "The fix? Take the<br><u>knight on e4</u>"
+  },
+  {
+   "say": "Bishop takes back, and it's level.",
+   "show": "Bishop takes back.<br><u>Level game</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:20",
+   "from": "main:19",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 1.25,
+   "run": "main:1:12",
+   "step": 0.13
+  },
+  {
+   "cap": 2.05,
+   "run": "main:13:16",
+   "step": 0.2
+  },
+  {
+   "cap": 2.7,
+   "to": "main:17"
+  },
+  {
+   "cap": 3.3,
+   "to": "main:18"
+  },
+  {
+   "cap": 4.55,
+   "to": "main:19"
+  },
+  {
+   "cap": 5.6,
+   "to": "main:20",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 6.1,
+   "to": "main:21"
+  },
+  {
+   "cap": 6.6,
+   "to": "main:22",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 8.05,
+   "to": "main:18",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 8.5,
+   "to": "fix:19",
+   "from": "main:18"
+  },
+  {
+   "cap": 9.1,
+   "to": "fix:20"
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "e1",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "g7",
+   "to": "e5",
+   "color": "green",
+   "cap": 3.6,
+   "end": 4
+  },
+  {
+   "type": "badge",
+   "sq": "f7",
+   "text": "??",
+   "cap": 4.8,
+   "end": 6.55
+  },
+  {
+   "type": "arrow",
+   "from": "f7",
+   "to": "d8",
+   "color": "red",
+   "cap": 5.05,
+   "end": 5.55
+  },
+  {
+   "type": "glow",
+   "sq": "e1",
+   "cap": 5.8,
+   "end": 6.1
+  },
+  {
+   "type": "badge",
+   "sq": "e4",
+   "text": "✓",
+   "color": "green",
+   "cap": 8.75
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "d4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 10.15,
+  "title": "Free King's Indian<br>trainer"
+ }
+}
