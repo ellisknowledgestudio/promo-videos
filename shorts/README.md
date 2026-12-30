@@ -54,7 +54,7 @@ All languages share the same accounts, so a translation posted straight after th
 
 ## Other languages
 Copy the English job, translate say/show (same number of captions, same order, same colours), labels and endcard title, set lang and voice_id.
-Spanish Beatriz lGu3I0dvQCUf83ah6SoC · French Lucie YxrwjAKoUKULGd0g8K9Y · Greek Christina TaxceJVmw8PImjbbbz3w · English: Daniel onwK4e9ZLuTAKqWW03F9 (temporary, James, 29 Dec 2026: the James voice uf4Zsx78fMgPxfa98cUf is a professional voice and ElevenLabs blocks it on the Starter plan, so use Daniel in every new English job until James says otherwise, even though the older jobs still carry the James ID; Daniel reads more slowly, about 11 characters a second, so keep all the "say" text of a Short under about 350 characters to stay inside 32 seconds).
+Spanish Beatriz lGu3I0dvQCUf83ah6SoC · French Lucie YxrwjAKoUKULGd0g8K9Y · Greek Christina TaxceJVmw8PImjbbbz3w · English: James uf4Zsx78fMgPxfa98cUf (back in use from 30 Dec 2026: his ElevenLabs account is on Creator again. Use it in every new English job; the few jobs from 29 Dec 2026 that carry Daniel onwK4e9ZLuTAKqWW03F9 were a stopgap, so don't copy their voice_id).
 Moves on the board stay in English letters (Nf3), as on the website; say piece names in the language. English voice spellings: say "Nighdorf", "Rooie Lopez" (spell them normally in "show").
 
 ## Making a new classroom scene
