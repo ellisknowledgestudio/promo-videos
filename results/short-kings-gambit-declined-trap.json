@@ -1,66 +1,66 @@
 {
  "slug": "short-kings-gambit-declined-trap",
  "status": "ok",
- "tag": "reel-short-kings-gambit-declined-trap-20261229-191914",
- "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-kings-gambit-declined-trap-20261229-191914.mp4",
+ "tag": "reel-short-kings-gambit-declined-trap-20261230-101846",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-kings-gambit-declined-trap-20261230-101846.mp4",
  "job": "jobs/short-kings-gambit-declined-trap.json",
- "built": "2026-12-29T19:20:36.720913Z",
- "seconds": 31.25,
+ "built": "2026-12-30T10:19:41.515854Z",
+ "seconds": 24.27,
  "captions": [
   [
    "Check. And White's rook is lost.",
    0,
-   2.66
+   1.77
   ],
   [
    "The King's Gambit: pawn f4.",
-   2.98,
-   5.43
+   2.15,
+   3.94
   ],
   [
    "Black declines. Bishop c5.",
-   5.78,
-   8.31
+   4.05,
+   6.31
   ],
   [
    "e5 looks free, so White takes.",
-   8.72,
-   11.47
+   6.46,
+   8.79
   ],
   [
    "Queen h4, check!",
-   11.79,
-   13.51
+   9.11,
+   10.37
   ],
   [
    "King e2 is mate, so g3 blocks.",
-   13.77,
-   16.5
+   10.54,
+   12.79
   ],
   [
    "Queen takes e4, check. A fork!",
-   16.81,
-   20.05
+   13.2,
+   15.72
   ],
   [
    "White blocks, and the rook falls.",
-   20.46,
-   22.85
+   15.78,
+   17.56
   ],
   [
    "The fix? Knight f3 first.",
-   23.18,
-   25.7
+   17.89,
+   20.08
   ],
   [
    "Now h4 is covered.",
-   26.18,
-   27.55
+   20.16,
+   21.47
   ],
   [
    "Follow me for a new trap every day.",
-   28.03,
-   30.55
+   21.58,
+   23.57
   ]
  ]
 }
