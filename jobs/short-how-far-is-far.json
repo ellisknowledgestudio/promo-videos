@@ -1,0 +1,34 @@
+{
+ "slug": "short-how-far-is-far",
+ "format": "short",
+ "scene": "sunlight",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [1, 2, 4, 7],
+ "captions": [
+  {"say": "The Sun you see right now is eight minutes old.", "show": "The Sun you see is<br><b>8 minutes old</b>"},
+  {"say": "If it vanished this second, you'd still see it shining.", "show": "If it <i>vanished</i> now,<br>you’d still see it"},
+  {"say": "Because light takes time to travel.", "show": "Light takes <b>time</b><br>to travel"},
+  {"say": "From the Moon, just over a second.", "show": "From the Moon:<br>just over <b>a second</b>"},
+  {"say": "From the Sun, eight minutes.", "show": "From the Sun:<br><b>8 minutes</b>"},
+  {"say": "And the stars? Even longer.", "show": "And the stars?<br>Even <b>longer</b>"},
+  {"say": "The nearest star: four years.", "show": "The nearest star:<br><b>4 years</b>"},
+  {"say": "The Andromeda galaxy: two and a half million years.", "show": "Andromeda:<br><b>2.5 million years</b>"},
+  {"say": "So when you look up, you're looking into the past.", "show": "Look up, and you see<br>the <u>past</u>"},
+  {"say": "Try it yourself, free, at Ellis Knowledge.", "show": "Try it yourself,<br><b>free</b>"}
+ ],
+ "labels": {
+  "km": "150 million km",
+  "old": "8 minutes for light",
+  "still": "Earth still lit",
+  "dark": "now it goes dark",
+  "moon": "Moon",
+  "s13": "1.3 s",
+  "trip": "Sun to Earth",
+  "star": "Proxima Centauri",
+  "y4": "4.2 years ago",
+  "andro": "Andromeda galaxy",
+  "y25": "2.5 million years ago"
+ },
+ "endcard": {"title": "Free space<br>journey"}
+}
