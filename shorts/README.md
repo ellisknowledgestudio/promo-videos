@@ -14,6 +14,13 @@ Why: the template reels lost 86% of viewers in the first seconds (logo, web addr
 5. On-screen text is the caption ("show"): at most 2 short lines, one word or phrase coloured. `<b>` gold = key, `<i>` red = danger, `<u>` green = the fix. It may be shorter than what is said.
 6. Title for YouTube: the trap or the question, under 60 characters. Never "Free ... interactive tool" or #Shorts.
 7. Facts and moves must be right. Chess lines come from the site's own pages, are replayed by the builder (an illegal move or false # stops the build) and the "fix" is engine-checked.
+8. **CHESS: the mistake must be one a real player of that opening would make (James, 31 Dec 2026).** He deleted the Grünfeld "poisoned pawn" Short after bad reactions: White's bishop was attacked, White ignored it and took a pawn, and Black simply took the bishop. Nobody who plays the Grünfeld does that. An engine check only proves that a move is bad, not that anyone would play it. All three must be true before you write the job:
+   - **A good reason to play it.** Say in one sentence what a 1400-1800 player would be thinking (a natural developing move, a routine recapture, a pawn or queen that really does look free). "Didn't notice the piece was attacked" is not a reason.
+   - **A punishment that has to be found.** A discovered attack, fork, pin, trapped piece, sacrifice or mate. If the answer is just "take the piece" (it was already attacked, or it landed on a defended square), it is a blunder, not a trap.
+   - **The right level.** Beginner mistakes only in beginner openings (Italian, Petroff, Scotch, King's Gambit). In the Grünfeld, King's Indian, Nimzo, Catalan, Najdorf and other openings of stronger players the mistake must be one that club players there really make; a named trap or a known game is the best evidence.
+   Being on the site's TRAPS list is not proof. Put the reason in the queue row's Notes ("Why it's believable: ..."). If one of the three is only a maybe, use another trap; if you make it anyway, its Status is "Ready to review", never "Approved". Fewer Shorts is better than a weak one.
+   Refused already, don't make or remake: Grünfeld 4.Bg5 Ne4 5.Nxd5, King's Indian Exchange 10.Nxf7 (White just gives a knight to the king; made 30 Dec, held back), Scheveningen Keres 6.g4 Nxg4 (the queen simply takes the knight).
+   The builder stops a job where the reply to a "??" move just takes a piece that was already hanging. It can't judge the rest: that is your job.
 
 ## Making one
 `jobs/short-<topic>.json` (English) or `jobs/short-<topic>-es|fr|el.json`, with `"format": "short"`. Pushing it builds the video like any other job

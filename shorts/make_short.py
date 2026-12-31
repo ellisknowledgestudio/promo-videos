@@ -15,6 +15,12 @@ def need(mod, pkg=None):
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", pkg or mod], check=True); return __import__(mod)
 np = need("numpy"); SR = 48000; FPS = 30
 
+def already_hanging(chess, b, m):
+    """Squares of the mover's pieces that were attacked and undefended before the mistake m, and that m does nothing about."""
+    after = b.copy(); after.push(m); me = b.turn
+    return {q for q, pc in b.piece_map().items() if pc.color == me and pc.piece_type not in (chess.PAWN, chess.KING) and q != m.from_square
+            and b.attackers(not me, q) and not b.attackers(me, q) and after.attackers(not me, q) and not after.attackers(me, q)}
+
 def chess_nodes(job):
     """Replays every line (so an illegal move stops the build) and works out where each piece is after each move."""
     chess = need("chess"); ids = None; out = {}
@@ -22,6 +28,7 @@ def chess_nodes(job):
         b = chess.Board(); at = {s: i for i, s in enumerate(chess.SquareSet(b.occupied))}
         sq0 = list(chess.SquareSet(b.occupied)); ids = [("w" if b.color_at(s) else "b") + b.piece_at(s).symbol().upper() for s in sq0]
         pos = [chess.square_name(s) for s in sq0]; nodes = [{"p": pos[:]}]
+        ignored = set()
         for n, san in enumerate(line.split()):
             m = b.parse_san(san.rstrip("?!")); cap = m.to_square
             if b.is_en_passant(m): cap = chess.square(chess.square_file(m.to_square), chess.square_rank(m.from_square))
@@ -31,7 +38,11 @@ def chess_nodes(job):
             if b.is_castling(m):
                 r = chess.square_rank(m.from_square); k = b.is_kingside_castling(m)
                 f, t = chess.square(7 if k else 0, r), chess.square(5 if k else 3, r); j = at.pop(f); at[t] = j; pos[j] = chess.square_name(t)
-            clean = b.san(m); b.push(m); mark = san[len(san.rstrip("?!")):]
+            if ignored and m.to_square in ignored and b.is_capture(m) and not b.gives_check(m):
+                raise SystemExit(f"{san} in {name} just takes a piece that was already hanging before the mistake. Club players don't miss that: pick another trap (shorts/README.md, rule 8)")
+            clean = b.san(m); mark = san[len(san.rstrip("?!")):]
+            ignored = already_hanging(chess, b, m) if mark == "??" else set()
+            b.push(m)
             if san.rstrip("?!").endswith("#") and not b.is_checkmate(): raise SystemExit(f"{san} in {name} is not checkmate")
             nodes.append({"p": pos[:], "m": [chess.square_name(m.from_square), chess.square_name(m.to_square)], "l": f"{n//2+1}{'...' if n % 2 else '.'}{clean}{mark}"})
         for nd, e in zip(nodes, job.get("evals", {}).get(name, [])): nd["e"] = e
