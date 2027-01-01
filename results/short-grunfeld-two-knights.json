@@ -1,0 +1,66 @@
+{
+ "slug": "short-grunfeld-two-knights",
+ "status": "ok",
+ "tag": "reel-short-grunfeld-two-knights-20270101-191918",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-grunfeld-two-knights-20270101-191918.mp4",
+ "job": "jobs/short-grunfeld-two-knights.json",
+ "built": "2027-01-01T19:20:39.144597Z",
+ "seconds": 28.52,
+ "captions": [
+  [
+   "One quiet pawn move. Two knights attacked.",
+   0,
+   2.25
+  ],
+  [
+   "A Gr\u00fcnfeld, with bishop g5.",
+   2.65,
+   5.09
+  ],
+  [
+   "Knight e4 hits the bishop.",
+   5.12,
+   7.1
+  ],
+  [
+   "It's defended, so d5 looks free.",
+   7.24,
+   9.52
+  ],
+  [
+   "White takes. Mistake.",
+   9.62,
+   11.02
+  ],
+  [
+   "Black swaps on g5. Then pawn to e6!",
+   11.36,
+   14.43
+  ],
+  [
+   "Pawn hits one knight, queen hits the other.",
+   14.79,
+   16.88
+  ],
+  [
+   "Black wins a knight.",
+   16.99,
+   18.06
+  ],
+  [
+   "Take on e4 instead? The pawn retakes, hits the knight, and d4 falls.",
+   18.37,
+   22.94
+  ],
+  [
+   "The fix? Bishop back to f4.",
+   23.31,
+   25.37
+  ],
+  [
+   "Follow me for a new trap every day.",
+   25.73,
+   27.82
+  ]
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "short-sveshnikov-qa4",
+ "status": "ok",
+ "tag": "reel-short-sveshnikov-qa4-20270101-192039",
+ "video_url": "https://raw.githubusercontent.com/ellisknowledgestudio/promo-videos/main/videos/reel-short-sveshnikov-qa4-20270101-192039.mp4",
+ "job": "jobs/short-sveshnikov-qa4.json",
+ "built": "2027-01-01T19:22:01.868872Z",
+ "seconds": 31.3,
+ "captions": [
+  [
+   "Checkmate. With one knight, on move eleven.",
+   0,
+   3.97
+  ],
+  [
+   "It's a Sveshnikov Sicilian.",
+   4.38,
+   6.1
+  ],
+  [
+   "White's knight sits on b5, backed by a pawn.",
+   6.26,
+   8.96
+  ],
+  [
+   "So Black kicks it with a6. Automatic.",
+   9.07,
+   11.75
+  ],
+  [
+   "But queen to a4 pins that pawn to the rook.",
+   12.1,
+   14.8
+  ],
+  [
+   "Take the knight, and the rook falls.",
+   15.16,
+   17.04
+  ],
+  [
+   "Bishop to d7 instead? Knight takes d6 is mate.",
+   17.1,
+   20.59
+  ],
+  [
+   "The king is boxed in by its own pieces.",
+   20.64,
+   22.74
+  ],
+  [
+   "The fix? Knight to g6 first.",
+   23.12,
+   25.18
+  ],
+  [
+   "Now the bishop guards d6, and there's no mate.",
+   25.54,
+   28.16
+  ],
+  [
+   "Follow me for a new trap every day.",
+   28.51,
+   30.6
+  ]
+ ]
+}
