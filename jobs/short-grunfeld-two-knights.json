@@ -1,0 +1,258 @@
+{
+ "slug": "short-grunfeld-two-knights",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  4,
+  7,
+  8
+ ],
+ "orient": "black",
+ "lines": {
+  "main": "d4 Nf6 c4 g6 Nc3 d5 Nf3 Bg7 Bg5 Ne4 Nxd5?? Nxg5 Nxg5 e6! Nf3 exd5",
+  "take": "d4 Nf6 c4 g6 Nc3 d5 Nf3 Bg7 Bg5 Ne4 Nxe4 dxe4",
+  "fix": "d4 Nf6 c4 g6 Nc3 d5 Nf3 Bg7 Bg5 Ne4 Bf4!"
+ },
+ "captions": [
+  {
+   "say": "One quiet pawn move. Two knights attacked.",
+   "show": "One quiet pawn move.<br><i>Two knights hit</i>"
+  },
+  {
+   "say": "A Grünfeld, with bishop g5.",
+   "show": "A <b>Grünfeld</b><br>with Bishop g5"
+  },
+  {
+   "say": "Knight e4 hits the bishop.",
+   "show": "Knight e4<br><b>hits the bishop</b>"
+  },
+  {
+   "say": "It's defended, so d5 looks free.",
+   "show": "It's defended, so<br>d5 <b>looks free</b>"
+  },
+  {
+   "say": "White takes. Mistake.",
+   "show": "White takes.<br><i>Mistake</i>"
+  },
+  {
+   "say": "Black swaps on g5. Then pawn to e6!",
+   "show": "A swap on g5...<br>then <b>pawn to e6!</b>"
+  },
+  {
+   "say": "Pawn hits one knight, queen hits the other.",
+   "show": "Pawn hits one,<br><b>queen hits the other</b>"
+  },
+  {
+   "say": "Black wins a knight.",
+   "show": "Black wins<br><b>a knight</b>"
+  },
+  {
+   "say": "Take on e4 instead? The pawn retakes, hits the knight, and d4 falls.",
+   "show": "Take on e4?<br>Then <i>d4 falls</i>"
+  },
+  {
+   "say": "The fix? Bishop back to f4.",
+   "show": "The fix?<br><u>Bishop back to f4</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "main:14",
+   "from": "main:13",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 1.25,
+   "run": "main:1:8",
+   "step": 0.15
+  },
+  {
+   "cap": 1.75,
+   "to": "main:9"
+  },
+  {
+   "cap": 2.3,
+   "to": "main:10"
+  },
+  {
+   "cap": 4.15,
+   "to": "main:11",
+   "dur": 0.4
+  },
+  {
+   "cap": 5.1,
+   "to": "main:12"
+  },
+  {
+   "cap": 5.35,
+   "to": "main:13"
+  },
+  {
+   "cap": 5.65,
+   "to": "main:14",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 7.05,
+   "to": "main:15"
+  },
+  {
+   "cap": 7.45,
+   "to": "main:16",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 8.03,
+   "to": "main:10",
+   "dur": 0.45,
+   "quiet": true
+  },
+  {
+   "cap": 8.3,
+   "to": "take:11",
+   "from": "main:10"
+  },
+  {
+   "cap": 8.5,
+   "to": "take:12"
+  },
+  {
+   "cap": 9.05,
+   "to": "main:10",
+   "from": "take:12",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 9.5,
+   "to": "fix:11",
+   "from": "main:10"
+  }
+ ],
+ "marks": [
+  {
+   "type": "arrow",
+   "from": "e6",
+   "to": "d5",
+   "color": "red",
+   "cap": 0,
+   "plus": 0.3,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "d8",
+   "to": "g5",
+   "color": "red",
+   "cap": 0,
+   "plus": 0.3,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "e4",
+   "to": "g5",
+   "color": "red",
+   "cap": 2.55,
+   "end": 3
+  },
+  {
+   "type": "arrow",
+   "from": "f3",
+   "to": "g5",
+   "color": "green",
+   "cap": 3.2,
+   "end": 4
+  },
+  {
+   "type": "square",
+   "sq": "d5",
+   "color": "green",
+   "cap": 3.6,
+   "end": 4.1
+  },
+  {
+   "type": "badge",
+   "sq": "d5",
+   "text": "??",
+   "cap": 4.5,
+   "end": 5.6
+  },
+  {
+   "type": "badge",
+   "sq": "e6",
+   "text": "!",
+   "color": "green",
+   "cap": 5.85,
+   "end": 7
+  },
+  {
+   "type": "arrow",
+   "from": "e6",
+   "to": "d5",
+   "color": "red",
+   "cap": 6.1,
+   "end": 7.05
+  },
+  {
+   "type": "arrow",
+   "from": "d8",
+   "to": "g5",
+   "color": "red",
+   "cap": 6.55,
+   "end": 7.05
+  },
+  {
+   "type": "arrow",
+   "from": "e4",
+   "to": "f3",
+   "color": "red",
+   "cap": 8.6,
+   "end": 9
+  },
+  {
+   "type": "arrow",
+   "from": "d8",
+   "to": "d4",
+   "color": "red",
+   "cap": 8.8,
+   "end": 9
+  },
+  {
+   "type": "badge",
+   "sq": "f4",
+   "text": "✓",
+   "color": "green",
+   "cap": 9.75
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "e4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 10.15,
+  "title": "Free Grünfeld<br>trainer"
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "slug": "short-sveshnikov-qa4",
+ "format": "short",
+ "scene": "chess",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [
+  0,
+  3,
+  7,
+  9
+ ],
+ "orient": "white",
+ "lines": {
+  "main": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6 Nd5 Nxd5 exd5 Ne7 c4 a6?? Qa4! axb5 Qxa8",
+  "mate": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6 Nd5 Nxd5 exd5 Ne7 c4 a6 Qa4 Bd7 Nxd6#",
+  "fix": "e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6 Nd5 Nxd5 exd5 Ne7 c4 Ng6!"
+ },
+ "captions": [
+  {
+   "say": "Checkmate. With one knight, on move eleven.",
+   "show": "<i>CHECKMATE</i><br>on move 11"
+  },
+  {
+   "say": "It's a Sveshnikov Sicilian.",
+   "show": "A <b>Sveshnikov</b><br>Sicilian"
+  },
+  {
+   "say": "White's knight sits on b5, backed by a pawn.",
+   "show": "A knight on <b>b5</b>,<br>backed by a pawn"
+  },
+  {
+   "say": "So Black kicks it with a6. Automatic.",
+   "show": "Black kicks it: <b>a6</b><br>Automatic..."
+  },
+  {
+   "say": "But queen to a4 pins that pawn to the rook.",
+   "show": "<b>Queen a4!</b><br>The pawn is <i>pinned</i>"
+  },
+  {
+   "say": "Take the knight, and the rook falls.",
+   "show": "Take the knight?<br><i>The rook falls</i>"
+  },
+  {
+   "say": "Bishop to d7 instead? Knight takes d6 is mate.",
+   "show": "Bishop d7? <b>Knight d6</b><br>is <i>checkmate</i>"
+  },
+  {
+   "say": "The king is boxed in by its own pieces.",
+   "show": "Boxed in by<br><b>its own pieces</b>"
+  },
+  {
+   "say": "The fix? Knight to g6 first.",
+   "show": "The fix?<br><u>Knight g6 first</u>"
+  },
+  {
+   "say": "Now the bishop guards d6, and there's no mate.",
+   "show": "Now the bishop<br><u>guards d6</u>"
+  },
+  {
+   "say": "Follow me for a new trap every day.",
+   "show": "Follow for a new<br><b>trap every day</b>"
+  }
+ ],
+ "play": [
+  {
+   "cap": 0,
+   "to": "mate:21",
+   "from": "mate:20",
+   "plus": -0.12,
+   "dur": 0.42,
+   "hit": true
+  },
+  {
+   "cap": 1,
+   "to": "main:0",
+   "dur": 0.6,
+   "quiet": true
+  },
+  {
+   "cap": 1.3,
+   "run": "main:1:11",
+   "step": 0.14
+  },
+  {
+   "cap": 2.5,
+   "run": "main:12:17",
+   "step": 0.16
+  },
+  {
+   "cap": 3.35,
+   "to": "main:18"
+  },
+  {
+   "cap": 4.2,
+   "to": "main:19",
+   "dur": 0.4
+  },
+  {
+   "cap": 5.2,
+   "to": "main:20"
+  },
+  {
+   "cap": 5.55,
+   "to": "main:21",
+   "dur": 0.4,
+   "hit": true
+  },
+  {
+   "cap": 6.03,
+   "to": "main:19",
+   "dur": 0.4,
+   "quiet": true
+  },
+  {
+   "cap": 6.25,
+   "to": "mate:20",
+   "from": "main:19"
+  },
+  {
+   "cap": 6.6,
+   "to": "mate:21",
+   "dur": 0.4,
+   "hit": true,
+   "quake": 2.0
+  },
+  {
+   "cap": 8.05,
+   "to": "main:17",
+   "from": "mate:21",
+   "dur": 0.5,
+   "quiet": true
+  },
+  {
+   "cap": 8.5,
+   "to": "fix:18",
+   "from": "main:17"
+  }
+ ],
+ "marks": [
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 0,
+   "plus": 0.28,
+   "end": 1
+  },
+  {
+   "type": "arrow",
+   "from": "c4",
+   "to": "b5",
+   "color": "green",
+   "cap": 2.75,
+   "end": 3.3
+  },
+  {
+   "type": "arrow",
+   "from": "a6",
+   "to": "b5",
+   "color": "red",
+   "cap": 3.55,
+   "end": 4.15
+  },
+  {
+   "type": "badge",
+   "sq": "a6",
+   "text": "??",
+   "cap": 3.7,
+   "end": 5.2
+  },
+  {
+   "type": "arrow",
+   "from": "a4",
+   "to": "a8",
+   "color": "red",
+   "cap": 4.6,
+   "end": 5.2
+  },
+  {
+   "type": "glow",
+   "sq": "e8",
+   "cap": 6.8,
+   "end": 8
+  },
+  {
+   "type": "badge",
+   "sq": "g6",
+   "text": "✓",
+   "color": "green",
+   "cap": 8.75
+  },
+  {
+   "type": "arrow",
+   "from": "f8",
+   "to": "d6",
+   "color": "green",
+   "cap": 9.15
+  },
+  {
+   "type": "square",
+   "sq": "d6",
+   "color": "green",
+   "cap": 9.3
+  }
+ ],
+ "cam": [
+  {
+   "cap": 0,
+   "on": "d6",
+   "zoom": 1.2
+  },
+  {
+   "cap": 1,
+   "on": "d4",
+   "zoom": 1
+  },
+  {
+   "cap": 6.5,
+   "on": "d6",
+   "zoom": 1.2
+  },
+  {
+   "cap": 8,
+   "on": "d4",
+   "zoom": 1
+  }
+ ],
+ "endcard": {
+  "cap": 10.15,
+  "title": "Free Sveshnikov<br>trainer"
+ }
+}
