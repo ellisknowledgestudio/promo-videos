@@ -1,0 +1,35 @@
+{
+ "slug": "short-blood-never-blue",
+ "format": "short",
+ "scene": "blood",
+ "lang": "en",
+ "voice_id": "uf4Zsx78fMgPxfa98cUf",
+ "pauses": [1, 4, 5, 8, 9],
+ "captions": [
+  {"say": "Your blood is never blue.", "show": "Your blood is<br><i>never</i> blue"},
+  {"say": "So why do your veins look blue?", "show": "So why do your veins<br>look <b>blue</b>?"},
+  {"say": "Your heart pumps out bright red blood, full of oxygen.", "show": "Your heart pumps out<br><b>bright red</b> blood"},
+  {"say": "Your body uses some of the oxygen, and the blood turns dark red.", "show": "Less oxygen?<br>It turns <b>dark red</b>"},
+  {"say": "Still red. Never blue.", "show": "Still red.<br><i>Never</i> blue"},
+  {"say": "The blue is a trick of the light.", "show": "The blue is a<br><b>trick of the light</b>"},
+  {"say": "Red light sinks deep into your skin, and your blood soaks it up.", "show": "Red light sinks deep.<br>Blood <i>soaks it up</i>"},
+  {"say": "Blue light bounces straight back out.", "show": "Blue light<br><b>bounces back</b>"},
+  {"say": "So the vein looks blue.", "show": "So the vein<br><b>looks</b> blue"},
+  {"say": "And your heart beats about a hundred thousand times a day.", "show": "About <b>100,000</b><br>heartbeats a day"},
+  {"say": "Try it yourself, free, at Ellis Knowledge.", "show": "Try it yourself,<br><b>free</b>"}
+ ],
+ "labels": {
+  "rich": "full of oxygen",
+  "poor": "less oxygen",
+  "o2": "oxygen",
+  "skin": "skin",
+  "vein": "vein",
+  "red": "red light",
+  "blue": "blue light",
+  "count": "100,000",
+  "beats": "beats a day"
+ },
+ "endcard": {
+  "title": "Free heart and<br>blood tool"
+ }
+}
